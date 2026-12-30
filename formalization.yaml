@@ -1,0 +1,163 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Super-Polylogarithmic Leaves for Comparison Trees"
+  description: "We count all leaves of finite binary trees with pairwise coordinate tests and affine outputs on real inputs. For each dimension d ≥ 2, continuity and nonseparability force at least d (log₂ d)^(1/4) 2^(√(log₂ d)/2) / 8 leaves. The minimum is exactly 2^(d−1) in each of the convex and concave nonseparable continuous classes. For disjoint cone-gated functions with t hub coordinates, we prove a lower bound that adds up over the cones, and at least (2/9)(d−t)² leaves. If there are N ≥ 4 cones with one private coordinate each, at least N² √(log₂(N/2)) / 16 leaves are needed. We also give a polynomial construction for the unrestricted continuous nonseparable class. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/super-polylogarithmic-leaves-for-comparison-trees"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["cs.CC", "math.CO", "cs.LG"]
+  msc2020: ["68Q17", "05D05", "68T05"]
+
+sources:
+  - title: "Super-Polylogarithmic Leaves for Comparison Trees"
+    authors: ["Tyler B. Hughes"]
+    id: "https://doi.org/10.5281/zenodo.25786716"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25786716"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion paper on the leaf bounds, interaction components and constructions. Companion page: https://mathdiscoveries.org/results/super-polylogarithmic-leaves-for-comparison-trees."
+  - title: "On generalized graphs"
+    authors: ["Béla Bollobás"]
+    id: "https://doi.org/10.1007/BF01904851"
+    type: paper
+    location: "https://doi.org/10.1007/BF01904851"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "The two-families inequality is proved by deletion in ComparisonTree.two_families for the two cone bounds."
+  - title: "An Exponential Lower Bound on the Size of Algebraic Decision Trees for MAX"
+    authors: ["Dima Grigoriev", "Marek Karpinski", "Andrew Chi-Chih Yao"]
+    id: "https://theory.informatik.uni-bonn.de/marek/publications/MAX.pdf"
+    type: paper
+    location: "Remark 1"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Remark 1 records the linear MAX count for almost all inputs. ComparisonTree.component_bound and ComparisonTree.extremizers recover the count in the pairwise model with affine outputs correct on every input and extend the lower bound to other convex nonseparable continuous functions in that model."
+  - title: "Depth-Bounds for Neural Networks via the Braid Arrangement"
+    authors:
+      - "Moritz Grillo"
+      - "Christoph Hertrich"
+      - "Georg Loho"
+    id: "arXiv:2502.09324"
+    type: paper
+    location: "https://arxiv.org/abs/2502.09324"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The braid arrangement also occurs in this study of neural network depth (doi:10.52202/085713-4257)."
+  - title: "Linear decision trees, subspace arrangements and Möbius functions"
+    authors:
+      - "Anders Björner"
+      - "László Lovász"
+    id: "doi:10.1090/s0894-0347-1994-1243770-0"
+    type: paper
+    location: "https://doi.org/10.1090/s0894-0347-1994-1243770-0"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "This work studies linear decision trees and subspace arrangements."
+  - title: "Linear decision trees: volume estimates and topological bounds"
+    authors: ["Anders Björner", "László Lovász", "Andrew Chi-Chih Yao"]
+    id: "doi:10.1145/129712.129730"
+    type: paper
+    location: "https://doi.org/10.1145/129712.129730"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The abstract describes the k-equal decision problem."
+  - title: "Expressivity and complexity of ReLU neural networks"
+    authors: ["Moritz Grillo"]
+    id: "doi:10.14279/depositonce-25109"
+    type: paper
+    location: "https://doi.org/10.14279/depositonce-25109"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background on braid conformity and the Lovász extension."
+  - title: "Topological lower bounds in complexity theory"
+    authors: ["Erik Larsson"]
+    id: "https://kth.diva-portal.org/smash/get/diva2:793555/FULLTEXT01"
+    type: paper
+    location: "https://kth.diva-portal.org/smash/get/diva2:793555/FULLTEXT01"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The abstract describes methods for the k-equal problem."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "SuperPolylogarithmicLeafLowerBoundNonseparable"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "SuperPolylogarithmicLeafLowerBoundNonseparable/Verify.lean"
+  sanity_file: "SuperPolylogarithmicLeafLowerBoundNonseparable/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 13
+  exact_claims: 13
+  total_claims: 13
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All 13 compared statements under their stated hypotheses."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean elaboration and kernel checking with explicit axiom queries."
+      prompting_notes: "Translate the statements and supply proofs, examples and counterexamples."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Coordinates start at zero. The proofs follow the weighted subset count and the merging of coordinate groups in the paper. The two-families inequality is proved by deletion where the paper uses a random ordering, and disjointness of the gate families by adding values on a common path."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "ComparisonTree"
+  theorems:
+    - name: "lambda_superpolylog"
+      informal: "C1. Lower bound for each tree."
+    - name: "lambda_omega"
+      informal: "C2. Growth above every fixed positive logarithmic power."
+    - name: "components_blocks"
+      informal: "C3. Components and additive blocks."
+    - name: "component_bound"
+      informal: "C4. Lower bound at fixed block count."
+    - name: "component_attainment"
+      informal: "C5. Attainment at each block count."
+    - name: "convex_concave_minima"
+      informal: "C6. Exact convex and concave minima."
+    - name: "extremizers"
+      informal: "C7. Named extremizers."
+    - name: "decomposition_barrier"
+      informal: "C8. Linear combinations."
+    - name: "cone_bounds"
+      informal: "C9. Per-cone and quadratic bounds."
+    - name: "single_private_bound"
+      informal: "C10. Single private coordinates."
+    - name: "polynomial_construction"
+      informal: "C11. Polynomial construction."
+    - name: "lambda_bounds"
+      informal: "C12. Unrestricted minimum and gap."
+    - name: "nonseparable_iff_one_block"
+      informal: "C13. Binary splitting and block count for arbitrary functions."

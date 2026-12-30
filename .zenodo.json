@@ -1,0 +1,69 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Super-Polylogarithmic Leaves for Comparison Trees",
+  "description": "We count all leaves of finite binary trees with pairwise coordinate tests and affine outputs on real inputs. For each dimension d ≥ 2, continuity and nonseparability force at least d (log₂ d)^(1/4) 2^(√(log₂ d)/2) / 8 leaves. The minimum is exactly 2^(d−1) in each of the convex and concave nonseparable continuous classes. For disjoint cone-gated functions with t hub coordinates, we prove a lower bound that adds up over the cones, and at least (2/9)(d−t)² leaves. If there are N ≥ 4 cones with one private coordinate each, at least N² √(log₂(N/2)) / 16 leaves are needed. We also give a polynomial construction for the unrestricted continuous nonseparable class. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "comparison trees",
+    "leaf complexity",
+    "submodularity",
+    "cs.CC",
+    "math.CO",
+    "MSC 2020: 68Q17",
+    "MSC 2020: 05D05"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25786716",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/super-polylogarithmic-leaves-for-comparison-trees",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/BF01904851",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://theory.informatik.uni-bonn.de/marek/publications/MAX.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2502.09324",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1090/s0894-0347-1994-1243770-0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/129712.129730",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.14279/depositonce-25109",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

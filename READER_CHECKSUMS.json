@@ -1,0 +1,54 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "27e28057509503122d091174e18b230a82c9423a8e34eed2d47116844006acd5",
+      "source_lines": 10,
+      "reader_sha256": "6fa8398552c54c41a20a9661feaa106679adf20a035ed51a2b84a7597e9736dc",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "2631c0421c03a2968af5115acce90e230670dd1328d004ce32847bcb2d19cfac",
+      "source_lines": 46,
+      "reader_sha256": "849e88bbc1a90d29a04d6b9a361fa0b9cb60decead81764e54fdab45f92f4ce6",
+      "reader_lines": 48,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SuperPolylogarithmicLeafLowerBoundNonseparable/fidelity-packet-record.json",
+      "source_sha256": "2efe59607397826d0fa6e32c0e50d121928eeeac188f861ab55a4e950629062b",
+      "source_lines": 225,
+      "reader_sha256": "259542099a0ed97347ed8fad41699a5bb856db5b038b88f2e867d7735956e11f",
+      "reader_lines": 220,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SuperPolylogarithmicLeafLowerBoundNonseparable/fidelity.json",
+      "source_sha256": "ce5f9744ee43175e1e478cea15078c8bf2d0d76d60ffa91be6b7811cb090bcb0",
+      "source_lines": 474,
+      "reader_sha256": "57e7c94f284b364d510bd6a1d323e85f945d0916e99d5cbffe23b00b6a7f851a",
+      "reader_lines": 444,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "SuperPolylogarithmicLeafLowerBoundNonseparable/receipt.json",
+      "source_sha256": "ddb4960e07142706da4b66bc94f1d24b8a897c522a311d39b062b6c440dae1f8",
+      "source_lines": 3184,
+      "reader_sha256": "1309ffa59a84748de0987fdc013bbc497746237f36cfeba5593626483ad28fcc",
+      "reader_lines": 2866,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "ba6dd70cca60e12d8d14d644679c6d2fdb39776ca673f49199bd7ad5c60407c7",
+      "source_lines": 163,
+      "reader_sha256": "55f4b12c434632c43264bae9d4eedcc9ea739a434b74b83e28295560f65e1eee",
+      "reader_lines": 163,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

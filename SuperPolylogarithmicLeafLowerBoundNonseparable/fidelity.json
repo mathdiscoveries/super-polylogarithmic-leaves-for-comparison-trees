@@ -1,0 +1,444 @@
+{
+  "schema_version": 2,
+  "discipline": "stat-ml",
+  "sources_sha256": "8e8bf23d7739a8069efda75de11ad2e3200eff561a2da3c586bbf360a47a11b7",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 220,
+    "specification_definitions": 25,
+    "compared_theorems": 13,
+    "supporting": 207,
+    "note": "SuperPolylogarithmicLeafLowerBoundNonseparable/Verify.lean runs #print axioms on 220 declarations: the 13 library theorems that prove the statements compared in Challenge.lean and 207 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. Definitions, constructors and any helper without a query of its own are not queried separately. specification_definitions and compared_theorems are the items the receipt records as compared between the specification and the solution. supporting is the rest of the queried declarations after the compared theorems."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "informal_statement": "C1. Lower bound for each tree.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.lambda_superpolylog",
+      "lean_statement_sha256": "8d6f3ba831c58677b26531818df070bab406e849c53f98fcd5706aae6336fa97",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.lambda_superpolylog_nonvacuous",
+      "justification": "The statement takes any d with 2 ≤ d, any tree whose evaluation is continuous and not separable, and proves the displayed bound with the same constant 1/8, exponent 1/4 and factor 1/2, for the leaf count that includes unreachable leaves. The binary logarithm is at least 1 in this range, so the root and the powers have their ordinary values."
+    },
+    {
+      "id": "C2",
+      "informal_statement": "C2. Growth above every fixed positive logarithmic power.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.lambda_omega",
+      "lean_statement_sha256": "b0727e07bf243f2be9ae2e46107316f654665f29ea05c0d0c83d073431207217",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.lambda_omega_nonvacuous",
+      "justification": "For every real k > 0 the ratio of the unrestricted minimum to d (log₂ d)^k tends to positive infinity as d grows through the natural numbers. This is the ω statement. The undefined-looking ratios at d = 0 and d = 1 do not affect the limit."
+    },
+    {
+      "id": "C3",
+      "informal_statement": "C3. Components and additive blocks.",
+      "is_main": false,
+      "lean_theorem": "ComparisonTree.components_blocks",
+      "lean_statement_sha256": "115a4964b8aea30a6d19039b7995a27d10a0b050ab3027b5bcff59cc9f96a39c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.components_blocks_nonvacuous",
+      "justification": "For every continuous tree in dimension at least two, the largest number of additive blocks equals the number of connected components of the interaction graph. The graph joins distinct coordinates when a kink is nonzero on some set omitting both, as in the quotation. The theorem also gives two equivalent forms of nonseparability."
+    },
+    {
+      "id": "C4",
+      "informal_statement": "C4. Lower bound at fixed block count.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.component_bound",
+      "lean_statement_sha256": "bd94176ccbb8c772beabe315f6a0e82c90def8e81a906bb185d1b1d4695fa01e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.component_bound_nonvacuous",
+      "justification": "The hypothesis allows a convex or a concave continuous tree output. The two conjuncts give the bound with the component count and with the block count. Equality of the two exponents is components_blocks, whose hypotheses hold here. Every function in the quotation is the evaluation of its tree, so stating the result for the tree evaluation loses nothing."
+    },
+    {
+      "id": "C5",
+      "informal_statement": "C5. Attainment at each block count.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.component_attainment",
+      "lean_statement_sha256": "18dd08dd9e5c6c3ddfa1f49ce070339e1192500258d9009b86bbea84c2133a1d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.component_attainment_nonvacuous",
+      "justification": "For every c with 1 ≤ c ≤ d the theorem gives a convex tree and a concave tree, both continuous, with block count exactly c and exactly 2^(d − c) leaves."
+    },
+    {
+      "id": "C6",
+      "informal_statement": "C6. Exact convex and concave minima.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.convex_concave_minima",
+      "lean_statement_sha256": "2cc9e0a403fa3da7da6b416b42488358a976acaf47c03d5afd9ad5274aa44048",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.convex_concave_minima_nonvacuous",
+      "justification": "The two minima are taken over continuous nonseparable trees whose evaluation is convex, respectively concave, and each equals 2^(d − 1) for d ≥ 2. The value is positive, so neither set of leaf counts is empty and the infimum is a minimum."
+    },
+    {
+      "id": "C7",
+      "informal_statement": "C7. Named extremizers.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.extremizers",
+      "lean_statement_sha256": "a1a61a2ab52b813baa61ef248da20776267f982f24a08ff0f87c6268cc475d04",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.extremizers_nonvacuous",
+      "justification": "The function is either the largest coordinate or the sum of absolute adjacent differences. For each one the theorem gives a continuous nonseparable convex tree computing it with 2^(d − 1) leaves, and a concave tree computing its negative with the same number. These values are the minima by convex_concave_minima."
+    },
+    {
+      "id": "C8",
+      "informal_statement": "C8. Linear combinations.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.decomposition_barrier",
+      "lean_statement_sha256": "9572516c5a74691ccdb7c06a914873b4ba715464a27ffb35e1fbe064b8dd2bd9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.decomposition_barrier_nonvacuous",
+      "justification": "The coefficients are arbitrary reals and each tree output is separately convex or concave. The theorem gives the product bound and an index r whose leaf count is at least 2^((d − 1)/k) with real division. Such an index exists exactly when the maximum over r obeys that bound."
+    },
+    {
+      "id": "C9",
+      "informal_statement": "C9. Per-cone and quadratic bounds.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.cone_bounds",
+      "lean_statement_sha256": "dbcb54a29cf739bf40d29ffda9d8cdf5469d2f8a916e0f8baa49f39b5a3eac85",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.cone_bounds_nonvacuous",
+      "justification": "The hypotheses are 2 ≤ t < d, N ≥ 1 and all conditions of the cone model. The first conjunct is the per-cone sum and the second is the bound (2/9)(d − t)² over the reals. All groups are nonempty, so the natural subtractions in the exponents do not truncate."
+    },
+    {
+      "id": "C10",
+      "informal_statement": "C10. Single private coordinates.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.single_private_bound",
+      "lean_statement_sha256": "5105694c58ff500e7cdadc2cfd63159c3ec595ad5499804eb20fe973dba8d73e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.single_private_bound_nonvacuous",
+      "justification": "With one private coordinate in each group and N ≥ 4, the theorem proves both N = d − t and the bound (1/16) N² √(log₂(N/2)). The logarithm is at least 1 in this range. The equality with M in the quotation follows from the partition of the private coordinates."
+    },
+    {
+      "id": "C11",
+      "informal_statement": "C11. Polynomial construction.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.polynomial_construction",
+      "lean_statement_sha256": "bdc033b43e88c7751340de34f594fc9815f51dfe06cfab9a20b7d453b83cae9e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.polynomial_construction_nonvacuous",
+      "justification": "For every d ≥ 2 the theorem gives a continuous nonseparable tree with at most 48 d^(log₁₀ 320) leaves and proves the strict comparison with 48 d^2.5052."
+    },
+    {
+      "id": "C12",
+      "informal_statement": "C12. Unrestricted minimum and gap.",
+      "is_main": true,
+      "lean_theorem": "ComparisonTree.lambda_bounds",
+      "lean_statement_sha256": "52d8a7a920ef4e8c74a0e136a98a96ba10f354a485ab919169cb315baad11683",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.lambda_bounds_nonvacuous",
+      "justification": "The two conjuncts are the lower and upper bounds on the unrestricted minimum, with the quoted constants, for every d ≥ 2. The source lists a second item after this one. Its upper bound on λ(d) is the second conjunct here, and its equalities for the convex and concave minima are proved by convex_concave_minima, graded in row C6. Lean has no single theorem joining the two, and this row does not credit lambda_bounds with those equalities."
+    },
+    {
+      "id": "C13",
+      "informal_statement": "C13. Binary splitting and block count for arbitrary functions.",
+      "is_main": false,
+      "lean_theorem": "ComparisonTree.nonseparable_iff_one_block",
+      "lean_statement_sha256": "97961dd43d97e8f92e763967e22aa176f644b1ed4f8dc18acbf4ba584abe4ad6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComparisonTree.Sanity.nonseparable_iff_one_block_nonvacuous",
+      "justification": "The function is arbitrary, with no tree and no regularity assumed, and d is at least two. The theorem states the quoted equivalence between nonseparability and block count one."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "ComparisonTree.blockCount",
+      "kind": "junk_value_api",
+      "justification": "The set of admissible block numbers is bounded by d. For d ≥ 1 it contains 1, so the supremum is its maximum. For d = 0 it is empty and the value is 0, but every theorem about the block count assumes d ≥ 2."
+    },
+    {
+      "declaration": "ComparisonTree.component_attainment",
+      "kind": "nat_truncating_sub",
+      "justification": "The hypothesis c ≤ d prevents truncation in d − c."
+    },
+    {
+      "declaration": "ComparisonTree.component_bound",
+      "kind": "junk_value_api",
+      "justification": "The components of a graph on Fin d are finite in number, so Nat.card is their true number."
+    },
+    {
+      "declaration": "ComparisonTree.component_bound",
+      "kind": "nat_truncating_sub",
+      "justification": "Both the number of components and the block count are at most d, so neither exponent truncates."
+    },
+    {
+      "declaration": "ComparisonTree.components_blocks",
+      "kind": "junk_value_api",
+      "justification": "The graph has vertex set Fin d, so it has finitely many components and Nat.card is their true number."
+    },
+    {
+      "declaration": "ComparisonTree.cone_bounds",
+      "kind": "division_operator",
+      "justification": "The only division is the real constant 2/9."
+    },
+    {
+      "declaration": "ComparisonTree.cone_bounds",
+      "kind": "nat_truncating_sub",
+      "justification": "Each private group is nonempty, so its size minus one does not truncate. Each A and each B is nonempty, so the sum of their sizes minus two does not truncate. The difference d − t in the quadratic bound is taken in the reals."
+    },
+    {
+      "declaration": "ComparisonTree.convex_concave_minima",
+      "kind": "nat_truncating_sub",
+      "justification": "The hypothesis 2 ≤ d prevents truncation in d − 1."
+    },
+    {
+      "declaration": "ComparisonTree.cube",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction is between real numbers, so nothing truncates."
+    },
+    {
+      "declaration": "ComparisonTree.decomposition_barrier",
+      "kind": "division_operator",
+      "justification": "The division by k is in the reals and k ≥ 1 is assumed."
+    },
+    {
+      "declaration": "ComparisonTree.decomposition_barrier",
+      "kind": "nat_truncating_sub",
+      "justification": "The hypothesis 2 ≤ d prevents truncation in the natural exponent d − 1. The exponent in the second conjunct subtracts reals."
+    },
+    {
+      "declaration": "ComparisonTree.extremizers",
+      "kind": "junk_value_api",
+      "justification": "The supremum is over the coordinates of one point. This set is finite, and nonempty because d ≥ 2, so the supremum is the maximum."
+    },
+    {
+      "declaration": "ComparisonTree.extremizers",
+      "kind": "nat_truncating_sub",
+      "justification": "The hypothesis 2 ≤ d prevents truncation in d − 1."
+    },
+    {
+      "declaration": "ComparisonTree.gated",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction is between real numbers, inside a maximum with zero that belongs to the written formula."
+    },
+    {
+      "declaration": "ComparisonTree.kink",
+      "kind": "nat_truncating_sub",
+      "justification": "All subtractions are between real numbers, so nothing truncates."
+    },
+    {
+      "declaration": "ComparisonTree.lambda_bounds",
+      "kind": "division_operator",
+      "justification": "The divisions are the real constants 1/8, 1/4 and 1/2."
+    },
+    {
+      "declaration": "ComparisonTree.lambda_bounds",
+      "kind": "junk_value_api",
+      "justification": "d ≥ 2 gives a binary logarithm of at least 1. The logarithm of 320 to base 10 is an ordinary value."
+    },
+    {
+      "declaration": "ComparisonTree.lambda_omega",
+      "kind": "division_operator",
+      "justification": "The denominator is zero at d = 0 and d = 1, where Lean gives the ratio the value 0. The statement is a limit as d grows, so these two values have no effect."
+    },
+    {
+      "declaration": "ComparisonTree.lambda_omega",
+      "kind": "junk_value_api",
+      "justification": "The logarithm is at least 1 from d = 2 on. Its values at d = 0 and d = 1 do not affect the limit."
+    },
+    {
+      "declaration": "ComparisonTree.lambda_superpolylog",
+      "kind": "division_operator",
+      "justification": "The divisions are the real constants 1/8, 1/4 and 1/2."
+    },
+    {
+      "declaration": "ComparisonTree.lambda_superpolylog",
+      "kind": "junk_value_api",
+      "justification": "d ≥ 2 gives a binary logarithm of at least 1, so the square root and the real power have positive arguments."
+    },
+    {
+      "declaration": "ComparisonTree.leastLeaves",
+      "kind": "junk_value_api",
+      "justification": "The infimum of an empty set of naturals is 0. The theorems convex_concave_minima and lambda_bounds assume d ≥ 2, where trees of the required kind exist, so the infimum is attained. In lambda_omega only large d matter."
+    },
+    {
+      "declaration": "ComparisonTree.pathVariation",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference inside the absolute value is between real coordinates. The index is only increased by one, under a bound check."
+    },
+    {
+      "declaration": "ComparisonTree.polynomial_construction",
+      "kind": "junk_value_api",
+      "justification": "The logarithm of 320 to base 10 has a valid base and a positive argument."
+    },
+    {
+      "declaration": "ComparisonTree.single_private_bound",
+      "kind": "division_operator",
+      "justification": "The divisions are the real constant 1/16 and N/2 in the reals, both with nonzero denominators."
+    },
+    {
+      "declaration": "ComparisonTree.single_private_bound",
+      "kind": "junk_value_api",
+      "justification": "N ≥ 4 gives N/2 ≥ 2, so the binary logarithm is at least 1 and the square root is taken of a positive number."
+    },
+    {
+      "declaration": "ComparisonTree.single_private_bound",
+      "kind": "nat_truncating_sub",
+      "justification": "The hypothesis t < d prevents truncation in N = d − t."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "ComparisonTree.CTree.leaves",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 1 (Comparison tree and continuity). Related published decision trees: Grigoriev, Karpinski and Yao, An Exponential Lower Bound on the Size of Algebraic Decision Trees for MAX (1995 report, Remark 1).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A leaf counts one and a node counts the sum over its two subtrees. The count is taken from the tree as written, so leaves reached by no input are included."
+    },
+    {
+      "decl": "ComparisonTree.CTree",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 1 (Comparison tree and continuity). Related published decision trees: Grigoriev, Karpinski and Yao, An Exponential Lower Bound on the Size of Algebraic Decision Trees for MAX (1995 report, Remark 1).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A tree is a leaf with a real weight vector and a real constant, or a node with two distinct coordinate indices and an ordered pair of subtrees. The dimension d is any natural number. Continuity of the computed function is not part of the type. The theorems about trees assume it or prove it separately."
+    },
+    {
+      "decl": "ComparisonTree.Separable",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 2 (Separability, additive block count).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The function is a sum of one function of the coordinates in A and one function of the coordinates outside A, for some set A with A and its complement both nonempty. The two summands are arbitrary real functions with no regularity assumed. The dimension is not bounded below. For d = 0 or d = 1 no such A exists, so every function there fails the property."
+    },
+    {
+      "decl": "ComparisonTree.CTree.eval",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 1 (Comparison tree and continuity). Related published decision trees: Grigoriev, Karpinski and Yao, An Exponential Lower Bound on the Size of Algebraic Decision Trees for MAX (1995 report, Remark 1).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "At a node with indices i and j the input goes to the left subtree when x i < x j and to the right subtree otherwise, so ties go right. A leaf returns the weighted sum of the coordinates plus its constant. The definition does not assert that the resulting function is continuous."
+    },
+    {
+      "decl": "ComparisonTree.leastLeaves",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 2, as the minima λ, λ_conv and λ_conc.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "This is the natural infimum of the leaf counts of trees whose evaluation is continuous, not separable and satisfies P. The predicate P is arbitrary. The value is 0 if no such tree exists. The definition assumes nothing about d. The theorems convex_concave_minima and lambda_bounds assume d ≥ 2."
+    },
+    {
+      "decl": "ComparisonTree.interactionGraph",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 3 (Kinks and interaction graph).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A simple graph on the coordinates. Two distinct coordinates i and j are adjacent when some set S omitting both has a nonzero kink, tested in either order of i and j. There are no loops. The function f is arbitrary."
+    },
+    {
+      "decl": "ComparisonTree.kink",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 3 (Kinks and interaction graph).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "This is the real number F(S ∪ {i}) + F(S ∪ {j}) − F(S) − F(S ∪ {i, j}), with F given by cube f. The definition does not assume that i and j differ or that S omits them, so it also has a value in those cases. The definition interactionGraph imposes both conditions."
+    },
+    {
+      "decl": "ComparisonTree.cube",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 3 (Kinks and interaction graph), as the set function F.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The value at a set S is f at the zero-one indicator vector of S minus f at the origin, in the reals. The function f is arbitrary, and the value at the empty set is 0."
+    },
+    {
+      "decl": "ComparisonTree.blockCount",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 2 (Separability, additive block count).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "This is the natural supremum of the numbers c with 1 ≤ c ≤ d for which some map from the coordinates onto c labels lets f be written as a sum of one arbitrary function for each label class. The function f is arbitrary. The definition assumes nothing about d. For d = 0 the set is empty and the value is 0. The theorem nonseparable_iff_one_block assumes d ≥ 2."
+    },
+    {
+      "decl": "ComparisonTree.pathVariation",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Theorem 2(2), as the sum of absolute adjacent differences.",
+      "restrictions": [],
+      "stated_in": [
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The sum over the coordinates i of |x i − x (i + 1)| when i + 1 is still an index, and of 0 for the last coordinate. The definition assumes nothing about d. For d = 0 and d = 1 the value is 0."
+    },
+    {
+      "decl": "ComparisonTree.gated",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 4 (Disjoint cone-gated function).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The sum over all a and all y in Y a of the larger of 0 and min(x y, least coordinate over A a) minus the greatest coordinate over B a, in the reals. The argument h, a proof of DisjointGates, supplies the nonemptiness of A a and B a needed for the least and greatest values. For N = 0 the sum is empty and the value is 0. The definition assumes nothing about N. The theorem cone_bounds assumes N ≥ 1."
+    },
+    {
+      "decl": "ComparisonTree.DisjointGates",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work, Section 1, Definition 4 (Disjoint cone-gated function).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For each a the sets A a and B a are nonempty, disjoint and contained in the coordinates with index below t, and Y a is nonempty. A coordinate has index at least t exactly when it lies in some Y a, and the sets Y a are pairwise disjoint. For two different labels no real vector satisfies both strict gate conditions, where the gate of a says that every coordinate in A a exceeds every coordinate in B a. The definition does not itself state 2 ≤ t, t < d or N ≥ 1. The theorem cone_bounds assumes all three."
+    }
+  ],
+  "shipped_source_files": 38
+}

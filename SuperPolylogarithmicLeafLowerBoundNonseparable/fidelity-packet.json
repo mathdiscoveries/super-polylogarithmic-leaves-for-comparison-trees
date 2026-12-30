@@ -1,0 +1,424 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "w",
+              "type": "Fin d → ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "b",
+              "type": "ℝ"
+            }
+          ],
+          "name": "ComparisonTree.CTree.leaf",
+          "type": "{d : ℕ} → (Fin d → ℝ) → ℝ → ComparisonTree.CTree d"
+        },
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "i",
+              "type": "Fin d"
+            },
+            {
+              "binder": "explicit",
+              "name": "j",
+              "type": "Fin d"
+            },
+            {
+              "binder": "explicit",
+              "name": "hne",
+              "type": "i ≠ j"
+            },
+            {
+              "binder": "explicit",
+              "name": "left",
+              "type": "ComparisonTree.CTree d"
+            },
+            {
+              "binder": "explicit",
+              "name": "right",
+              "type": "ComparisonTree.CTree d"
+            }
+          ],
+          "name": "ComparisonTree.CTree.node",
+          "type": "{d : ℕ} → (i j : Fin d) → i ≠ j → ComparisonTree.CTree d → ComparisonTree.CTree d → ComparisonTree.CTree d"
+        }
+      ],
+      "kind": "inductive",
+      "name": "ComparisonTree.CTree",
+      "type": "ℕ → Type"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComparisonTree.CTree.eval.eq_1",
+          "statement": "∀ {d : ℕ} (x w : Fin d → ℝ) (b : ℝ), (ComparisonTree.CTree.leaf w b).eval x = ∑ i : Fin d, w i * x i + b"
+        },
+        {
+          "name": "ComparisonTree.CTree.eval.eq_2",
+          "statement": "∀ {d : ℕ} (x : Fin d → ℝ) (i j : Fin d) (hne : i ≠ j) (l r : ComparisonTree.CTree d), (ComparisonTree.CTree.node i j hne l r).eval x = if x i < x j then l.eval x else r.eval x"
+        }
+      ],
+      "kind": "def",
+      "name": "ComparisonTree.CTree.eval",
+      "type": "{d : ℕ} → ComparisonTree.CTree d → (Fin d → ℝ) → ℝ",
+      "value": "fun {d : ℕ} (x : ComparisonTree.CTree d) (x_1 : Fin d → ℝ) =>\n  ComparisonTree.CTree.brecOn (motive := fun (x : ComparisonTree.CTree d) => (Fin d → ℝ) → ℝ) x\n    ComparisonTree.CTree.eval._f x_1"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComparisonTree.CTree.leaves.eq_1",
+          "statement": "∀ {d : ℕ} (w : Fin d → ℝ) (b : ℝ), (ComparisonTree.CTree.leaf w b).leaves = 1"
+        },
+        {
+          "name": "ComparisonTree.CTree.leaves.eq_2",
+          "statement": "∀ {d : ℕ} (i j : Fin d) (hne : i ≠ j) (l r : ComparisonTree.CTree d), (ComparisonTree.CTree.node i j hne l r).leaves = l.leaves + r.leaves"
+        }
+      ],
+      "kind": "def",
+      "name": "ComparisonTree.CTree.leaves",
+      "type": "{d : ℕ} → ComparisonTree.CTree d → ℕ",
+      "value": "fun {d : ℕ} (x : ComparisonTree.CTree d) => ComparisonTree.CTree.brecOn x ComparisonTree.CTree.leaves._f"
+    },
+    {
+      "kind": "def",
+      "name": "ComparisonTree.DisjointGates",
+      "type": "{d N : ℕ} → ℕ → (Fin N → Finset (Fin d)) → (Fin N → Finset (Fin d)) → (Fin N → Finset (Fin d)) → Prop",
+      "value": "fun {d N : ℕ} (t : ℕ) (A B Y : Fin N → Finset (Fin d)) =>\n  (∀ (a : Fin N), (A a).Nonempty ∧ (B a).Nonempty ∧ Disjoint (A a) (B a) ∧ (∀ i ∈ A a ∪ B a, ↑i < t) ∧ (Y a).Nonempty) ∧\n    (∀ (i : Fin d), t ≤ ↑i ↔ ∃ (a : Fin N), i ∈ Y a) ∧\n      (∀ (a b : Fin N), a ≠ b → Disjoint (Y a) (Y b)) ∧\n        ∀ (a b : Fin N), a ≠ b → ∀ (x : Fin d → ℝ), (∀ i ∈ A a, ∀ j ∈ B a, x j < x i) → ¬∀ i ∈ A b, ∀ j ∈ B b, x j < x i",
+      "value_typed": "fun {d N : ℕ} (t : ℕ) (A B Y : Fin N → Finset (Fin d)) =>\n  (∀ (a : Fin N),\n      (A a).Nonempty ∧ (B a).Nonempty ∧ Disjoint (A a) (B a) ∧ (∀ i ∈ A a ∪ B a, (↑i : ℕ) < t) ∧ (Y a).Nonempty) ∧\n    (∀ (i : Fin d), t ≤ (↑i : ℕ) ↔ ∃ (a : Fin N), i ∈ Y a) ∧\n      (∀ (a b : Fin N), a ≠ b → Disjoint (Y a) (Y b)) ∧\n        ∀ (a b : Fin N), a ≠ b → ∀ (x : Fin d → ℝ), (∀ i ∈ A a, ∀ j ∈ B a, x j < x i) → ¬∀ i ∈ A b, ∀ j ∈ B b, x j < x i"
+    },
+    {
+      "kind": "def",
+      "name": "ComparisonTree.Separable",
+      "type": "{d : ℕ} → ((Fin d → ℝ) → ℝ) → Prop",
+      "value": "fun {d : ℕ} (f : (Fin d → ℝ) → ℝ) =>\n  ∃ (A : Finset (Fin d)),\n    A.Nonempty ∧\n      Aᶜ.Nonempty ∧\n        ∃ (g : (↥A → ℝ) → ℝ) (h : (↥Aᶜ → ℝ) → ℝ),\n          ∀ (x : Fin d → ℝ), f x = (g fun (i : ↥A) => x ↑i) + h fun (i : ↥Aᶜ) => x ↑i",
+      "value_typed": "fun {d : ℕ} (f : (Fin d → ℝ) → ℝ) =>\n  ∃ (A : Finset (Fin d)),\n    A.Nonempty ∧\n      Aᶜ.Nonempty ∧\n        ∃ (g : (↥A → ℝ) → ℝ) (h : (↥Aᶜ → ℝ) → ℝ),\n          ∀ (x : Fin d → ℝ), f x = (g fun (i : ↥A) => x (↑i : Fin d)) + h fun (i : ↥Aᶜ) => x (↑i : Fin d)"
+    },
+    {
+      "kind": "def",
+      "name": "ComparisonTree.blockCount",
+      "type": "{d : ℕ} → ((Fin d → ℝ) → ℝ) → ℕ",
+      "value": "fun {d : ℕ} (f : (Fin d → ℝ) → ℝ) =>\n  sSup\n    {c : ℕ |\n      1 ≤ c ∧\n        c ≤ d ∧\n          ∃ (b : Fin d → Fin c),\n            Function.Surjective b ∧\n              ∃ (g : (r : Fin c) → ({ i : Fin d // b i = r } → ℝ) → ℝ),\n                ∀ (x : Fin d → ℝ), f x = ∑ r : Fin c, g r fun (i : { i : Fin d // b i = r }) => x ↑i}",
+      "value_typed": "fun {d : ℕ} (f : (Fin d → ℝ) → ℝ) =>\n  sSup\n    {c : ℕ |\n      1 ≤ c ∧\n        c ≤ d ∧\n          ∃ (b : Fin d → Fin c),\n            Function.Surjective b ∧\n              ∃ (g : (r : Fin c) → ({ i : Fin d // b i = r } → ℝ) → ℝ),\n                ∀ (x : Fin d → ℝ), f x = ∑ r : Fin c, g r fun (i : { i : Fin d // b i = r }) => x (↑i : Fin d)}"
+    },
+    {
+      "kind": "def",
+      "name": "ComparisonTree.cube",
+      "type": "{d : ℕ} → ((Fin d → ℝ) → ℝ) → Finset (Fin d) → ℝ",
+      "value": "fun {d : ℕ} (f : (Fin d → ℝ) → ℝ) (S : Finset (Fin d)) => (f fun (i : Fin d) => if i ∈ S then 1 else 0) - f 0"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComparisonTree.gated.eq_1",
+          "statement": "∀ {d N : ℕ} (t : ℕ) (A B Y : Fin N → Finset (Fin d)) (h : ComparisonTree.DisjointGates t A B Y) (x : Fin d → ℝ), ComparisonTree.gated t A B Y h x = ∑ a : Fin N, ∑ y ∈ Y a, max 0 (min (x y) ((A a).inf' ⋯ x) - (B a).sup' ⋯ x)"
+        }
+      ],
+      "kind": "def",
+      "name": "ComparisonTree.gated",
+      "type": "{d N : ℕ} → (t : ℕ) → (A B Y : Fin N → Finset (Fin d)) → ComparisonTree.DisjointGates t A B Y → (Fin d → ℝ) → ℝ",
+      "value": "fun {d N : ℕ} (t : ℕ) (A B Y : Fin N → Finset (Fin d)) (h : ComparisonTree.DisjointGates t A B Y) (x : Fin d → ℝ) =>\n  ∑ a : Fin N, ∑ y ∈ Y a, max 0 (min (x y) ((A a).inf' ⋯ x) - (B a).sup' ⋯ x)"
+    },
+    {
+      "kind": "def",
+      "name": "ComparisonTree.interactionGraph",
+      "type": "{d : ℕ} → ((Fin d → ℝ) → ℝ) → SimpleGraph (Fin d)",
+      "value": "fun {d : ℕ} (f : (Fin d → ℝ) → ℝ) =>\n  SimpleGraph.fromRel fun (i j : Fin d) => ∃ (S : Finset (Fin d)), i ∉ S ∧ j ∉ S ∧ ComparisonTree.kink f i j S ≠ 0"
+    },
+    {
+      "kind": "def",
+      "name": "ComparisonTree.kink",
+      "type": "{d : ℕ} → ((Fin d → ℝ) → ℝ) → Fin d → Fin d → Finset (Fin d) → ℝ",
+      "value": "fun {d : ℕ} (f : (Fin d → ℝ) → ℝ) (i j : Fin d) (S : Finset (Fin d)) =>\n  ComparisonTree.cube f (insert i S) + ComparisonTree.cube f (insert j S) - ComparisonTree.cube f S -\n    ComparisonTree.cube f (insert i (insert j S))"
+    },
+    {
+      "kind": "def",
+      "name": "ComparisonTree.leastLeaves",
+      "type": "(d : ℕ) → (((Fin d → ℝ) → ℝ) → Prop) → ℕ",
+      "value": "fun (d : ℕ) (P : ((Fin d → ℝ) → ℝ) → Prop) =>\n  sInf\n    {n : ℕ |\n      ∃ (T : ComparisonTree.CTree d), Continuous T.eval ∧ ¬ComparisonTree.Separable T.eval ∧ P T.eval ∧ T.leaves = n}"
+    },
+    {
+      "kind": "def",
+      "name": "ComparisonTree.pathVariation",
+      "type": "{d : ℕ} → (Fin d → ℝ) → ℝ",
+      "value": "fun {d : ℕ} (x : Fin d → ℝ) => ∑ i : Fin d, if h : ↑i + 1 < d then |x i - x ⟨↑i + 1, h⟩| else 0",
+      "value_typed": "fun {d : ℕ} (x : Fin d → ℝ) => ∑ i : Fin d, if h : (↑i : ℕ) + 1 < d then |x i - x ⟨(↑i : ℕ) + 1, h⟩| else 0"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "ComparisonTree.blockCount",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.component_attainment",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ComparisonTree.component_bound",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.component_bound",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ComparisonTree.components_blocks",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.cone_bounds",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ComparisonTree.cone_bounds",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ComparisonTree.convex_concave_minima",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ComparisonTree.decomposition_barrier",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ComparisonTree.decomposition_barrier",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ComparisonTree.extremizers",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.extremizers",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ComparisonTree.lambda_bounds",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ComparisonTree.lambda_bounds",
+      "details": [
+        "Real.logb",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.lambda_omega",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ComparisonTree.lambda_omega",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.lambda_superpolylog",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ComparisonTree.lambda_superpolylog",
+      "details": [
+        "Real.logb",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.leastLeaves",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.polynomial_construction",
+      "details": [
+        "Real.logb"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.single_private_bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ComparisonTree.single_private_bound",
+      "details": [
+        "Real.logb",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComparisonTree.single_private_bound",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "ComparisonTree.component_attainment",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ∀ (c : ℕ), 1 ≤ c → c ≤ d → (∃ (T : ComparisonTree.CTree d), Continuous T.eval ∧ ConvexOn ℝ Set.univ T.eval ∧ ComparisonTree.blockCount T.eval = c ∧ T.leaves = 2 ^ (d - c)) ∧ ∃ (T : ComparisonTree.CTree d), Continuous T.eval ∧ ConcaveOn ℝ Set.univ T.eval ∧ ComparisonTree.blockCount T.eval = c ∧ T.leaves = 2 ^ (d - c)",
+      "statement_sha256": "18dd08dd9e5c6c3ddfa1f49ce070339e1192500258d9009b86bbea84c2133a1d"
+    },
+    {
+      "name": "ComparisonTree.component_bound",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → ConvexOn ℝ Set.univ T.eval ∨ ConcaveOn ℝ Set.univ T.eval → 2 ^ (d - Nat.card (ComparisonTree.interactionGraph T.eval).ConnectedComponent) ≤ T.leaves ∧ 2 ^ (d - ComparisonTree.blockCount T.eval) ≤ T.leaves",
+      "statement_sha256": "bd94176ccbb8c772beabe315f6a0e82c90def8e81a906bb185d1b1d4695fa01e"
+    },
+    {
+      "name": "ComparisonTree.components_blocks",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → ComparisonTree.blockCount T.eval = Nat.card (ComparisonTree.interactionGraph T.eval).ConnectedComponent ∧ (¬ComparisonTree.Separable T.eval ↔ (ComparisonTree.interactionGraph T.eval).Connected) ∧ (¬ComparisonTree.Separable T.eval ↔ ComparisonTree.blockCount T.eval = 1)",
+      "statement_sha256": "115a4964b8aea30a6d19039b7995a27d10a0b050ab3027b5bcff59cc9f96a39c"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ComparisonTree.cone_bounds",
+      "statement": "∀ (d t N : ℕ), 2 ≤ t → t < d → 1 ≤ N → ∀ (A B Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (T : ComparisonTree.CTree d), Continuous T.eval → T.eval = ComparisonTree.gated t A B Y hg → ∑ a : Fin N, 2 ^ ((Y a).card - 1) * 2 ^ ((A a).card + (B a).card - 2) ≤ T.leaves ∧ 2 / 9 * (↑d - ↑t) ^ 2 ≤ ↑T.leaves",
+      "statement_sha256": "dbcb54a29cf739bf40d29ffda9d8cdf5469d2f8a916e0f8baa49f39b5a3eac85",
+      "statement_typed": "∀ (d t N : ℕ), 2 ≤ t → t < d → 1 ≤ N → ∀ (A B Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (T : ComparisonTree.CTree d), Continuous T.eval → T.eval = ComparisonTree.gated t A B Y hg → ∑ a : Fin N, 2 ^ ((Y a).card - 1) * 2 ^ ((A a).card + (B a).card - 2) ≤ T.leaves ∧ 2 / 9 * ((↑d : ℝ) - (↑t : ℝ)) ^ 2 ≤ (↑T.leaves : ℝ)"
+    },
+    {
+      "name": "ComparisonTree.convex_concave_minima",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ComparisonTree.leastLeaves d (ConvexOn ℝ Set.univ) = 2 ^ (d - 1) ∧ ComparisonTree.leastLeaves d (ConcaveOn ℝ Set.univ) = 2 ^ (d - 1)",
+      "statement_sha256": "2cc9e0a403fa3da7da6b416b42488358a976acaf47c03d5afd9ad5274aa44048"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ComparisonTree.decomposition_barrier",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ∀ (k : ℕ), 1 ≤ k → ∀ (α : Fin k → ℝ) (T : Fin k → ComparisonTree.CTree d), (∀ (r : Fin k), Continuous (T r).eval) → (∀ (r : Fin k), ConvexOn ℝ Set.univ (T r).eval ∨ ConcaveOn ℝ Set.univ (T r).eval) → (¬ComparisonTree.Separable fun (x : Fin d → ℝ) => ∑ r : Fin k, α r * (T r).eval x) → 2 ^ (d - 1) ≤ ∏ r : Fin k, (T r).leaves ∧ ∃ (r : Fin k), 2 ^ ((↑d - 1) / ↑k) ≤ ↑(T r).leaves",
+      "statement_sha256": "9572516c5a74691ccdb7c06a914873b4ba715464a27ffb35e1fbe064b8dd2bd9",
+      "statement_typed": "∀ (d : ℕ), 2 ≤ d → ∀ (k : ℕ), 1 ≤ k → ∀ (α : Fin k → ℝ) (T : Fin k → ComparisonTree.CTree d), (∀ (r : Fin k), Continuous (T r).eval) → (∀ (r : Fin k), ConvexOn ℝ Set.univ (T r).eval ∨ ConcaveOn ℝ Set.univ (T r).eval) → (¬ComparisonTree.Separable fun (x : Fin d → ℝ) => ∑ r : Fin k, α r * (T r).eval x) → 2 ^ (d - 1) ≤ ∏ r : Fin k, (T r).leaves ∧ ∃ (r : Fin k), 2 ^ (((↑d : ℝ) - 1) / (↑k : ℝ)) ≤ (↑(T r).leaves : ℝ)"
+    },
+    {
+      "name": "ComparisonTree.extremizers",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ∀ (f : (Fin d → ℝ) → ℝ), (f = fun (x : Fin d → ℝ) => sSup (Set.range x)) ∨ f = ComparisonTree.pathVariation → (∃ (T : ComparisonTree.CTree d), T.eval = f ∧ Continuous T.eval ∧ ¬ComparisonTree.Separable T.eval ∧ ConvexOn ℝ Set.univ T.eval ∧ T.leaves = 2 ^ (d - 1)) ∧ ∃ (T : ComparisonTree.CTree d), T.eval = -f ∧ Continuous T.eval ∧ ¬ComparisonTree.Separable T.eval ∧ ConcaveOn ℝ Set.univ T.eval ∧ T.leaves = 2 ^ (d - 1)",
+      "statement_sha256": "a1a61a2ab52b813baa61ef248da20776267f982f24a08ff0f87c6268cc475d04"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ComparisonTree.lambda_bounds",
+      "statement": "∀ (d : ℕ), 2 ≤ d → 1 / 8 * ↑d * Real.logb 2 ↑d ^ (1 / 4) * 2 ^ (1 / 2 * √(Real.logb 2 ↑d)) ≤ ↑(ComparisonTree.leastLeaves d fun (x : (Fin d → ℝ) → ℝ) => True) ∧ ↑(ComparisonTree.leastLeaves d fun (x : (Fin d → ℝ) → ℝ) => True) ≤ 48 * ↑d ^ Real.logb 10 320",
+      "statement_sha256": "52d8a7a920ef4e8c74a0e136a98a96ba10f354a485ab919169cb315baad11683",
+      "statement_typed": "∀ (d : ℕ), 2 ≤ d → 1 / 8 * (↑d : ℝ) * Real.logb 2 (↑d : ℝ) ^ (1 / 4) * 2 ^ (1 / 2 * √(Real.logb 2 (↑d : ℝ))) ≤ (↑(ComparisonTree.leastLeaves d fun (x : (Fin d → ℝ) → ℝ) => True) : ℝ) ∧ (↑(ComparisonTree.leastLeaves d fun (x : (Fin d → ℝ) → ℝ) => True) : ℝ) ≤ 48 * (↑d : ℝ) ^ Real.logb 10 320"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ComparisonTree.lambda_omega",
+      "statement": "∀ (k : ℝ), 0 < k → Filter.Tendsto (fun (d : ℕ) => ↑(ComparisonTree.leastLeaves d fun (x : (Fin d → ℝ) → ℝ) => True) / (↑d * Real.logb 2 ↑d ^ k)) Filter.atTop Filter.atTop",
+      "statement_sha256": "b0727e07bf243f2be9ae2e46107316f654665f29ea05c0d0c83d073431207217",
+      "statement_typed": "∀ (k : ℝ), 0 < k → Filter.Tendsto (fun (d : ℕ) => (↑(ComparisonTree.leastLeaves d fun (x : (Fin d → ℝ) → ℝ) => True) : ℝ) / ((↑d : ℝ) * Real.logb 2 (↑d : ℝ) ^ k)) Filter.atTop Filter.atTop"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ComparisonTree.lambda_superpolylog",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → ¬ComparisonTree.Separable T.eval → 1 / 8 * ↑d * Real.logb 2 ↑d ^ (1 / 4) * 2 ^ (1 / 2 * √(Real.logb 2 ↑d)) ≤ ↑T.leaves",
+      "statement_sha256": "8d6f3ba831c58677b26531818df070bab406e849c53f98fcd5706aae6336fa97",
+      "statement_typed": "∀ (d : ℕ), 2 ≤ d → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → ¬ComparisonTree.Separable T.eval → 1 / 8 * (↑d : ℝ) * Real.logb 2 (↑d : ℝ) ^ (1 / 4) * 2 ^ (1 / 2 * √(Real.logb 2 (↑d : ℝ))) ≤ (↑T.leaves : ℝ)"
+    },
+    {
+      "name": "ComparisonTree.nonseparable_iff_one_block",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ∀ (f : (Fin d → ℝ) → ℝ), ¬ComparisonTree.Separable f ↔ ComparisonTree.blockCount f = 1",
+      "statement_sha256": "97961dd43d97e8f92e763967e22aa176f644b1ed4f8dc18acbf4ba584abe4ad6"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ComparisonTree.polynomial_construction",
+      "statement": "∀ (d : ℕ), 2 ≤ d → ∃ (T : ComparisonTree.CTree d), Continuous T.eval ∧ ¬ComparisonTree.Separable T.eval ∧ ↑T.leaves ≤ 48 * ↑d ^ Real.logb 10 320 ∧ 48 * ↑d ^ Real.logb 10 320 < 48 * ↑d ^ 2.5052",
+      "statement_sha256": "bdc033b43e88c7751340de34f594fc9815f51dfe06cfab9a20b7d453b83cae9e",
+      "statement_typed": "∀ (d : ℕ), 2 ≤ d → ∃ (T : ComparisonTree.CTree d), Continuous T.eval ∧ ¬ComparisonTree.Separable T.eval ∧ (↑T.leaves : ℝ) ≤ 48 * (↑d : ℝ) ^ Real.logb 10 320 ∧ 48 * (↑d : ℝ) ^ Real.logb 10 320 < 48 * (↑d : ℝ) ^ 2.5052"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ComparisonTree.single_private_bound",
+      "statement": "∀ (d t N : ℕ), 2 ≤ t → t < d → 4 ≤ N → ∀ (A B Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y), (∀ (a : Fin N), (Y a).card = 1) → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → T.eval = ComparisonTree.gated t A B Y hg → N = d - t ∧ 1 / 16 * ↑N ^ 2 * √(Real.logb 2 (↑N / 2)) ≤ ↑T.leaves",
+      "statement_sha256": "5105694c58ff500e7cdadc2cfd63159c3ec595ad5499804eb20fe973dba8d73e",
+      "statement_typed": "∀ (d t N : ℕ), 2 ≤ t → t < d → 4 ≤ N → ∀ (A B Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y), (∀ (a : Fin N), (Y a).card = 1) → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → T.eval = ComparisonTree.gated t A B Y hg → N = d - t ∧ 1 / 16 * (↑N : ℝ) ^ 2 * √(Real.logb 2 ((↑N : ℝ) / 2)) ≤ (↑T.leaves : ℝ)"
+    }
+  ]
+}

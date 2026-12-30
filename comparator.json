@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ComparisonTree.lambda_superpolylog",
+    "ComparisonTree.lambda_omega",
+    "ComparisonTree.components_blocks",
+    "ComparisonTree.component_bound",
+    "ComparisonTree.component_attainment",
+    "ComparisonTree.convex_concave_minima",
+    "ComparisonTree.extremizers",
+    "ComparisonTree.decomposition_barrier",
+    "ComparisonTree.cone_bounds",
+    "ComparisonTree.single_private_bound",
+    "ComparisonTree.polynomial_construction",
+    "ComparisonTree.lambda_bounds",
+    "ComparisonTree.nonseparable_iff_one_block"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

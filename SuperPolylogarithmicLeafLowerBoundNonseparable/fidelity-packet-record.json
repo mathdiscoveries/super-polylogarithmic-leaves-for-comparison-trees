@@ -1,0 +1,220 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "db0ddb20ee7484610fe37e0fcc71d5bb4e8ad49c5918678cbeda3c7d778cf6da",
+    "lake-manifest.json": "c118db0644844aa602cf0ca43b0adf177b0fee11516d1c406a483982c4eb7e13",
+    "lakefile.toml": "aef050fb57c5d09437b1e98b207be70556f0505b1b769797e63c79997b7975a9",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "bf5271bb4fa1b8c5cbc81293ce36dfb774dd9637eff74763ce1172d7554e4954",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "ComparisonTree.blockCount",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.component_attainment",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ComparisonTree.component_bound",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.component_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ComparisonTree.components_blocks",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.cone_bounds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ComparisonTree.cone_bounds",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ComparisonTree.convex_concave_minima",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ComparisonTree.decomposition_barrier",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ComparisonTree.decomposition_barrier",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ComparisonTree.extremizers",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.extremizers",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_bounds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_bounds",
+        "details": [
+          "Real.logb",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_omega",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_omega",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_superpolylog",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_superpolylog",
+        "details": [
+          "Real.logb",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.leastLeaves",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.polynomial_construction",
+        "details": [
+          "Real.logb"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.single_private_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ComparisonTree.single_private_bound",
+        "details": [
+          "Real.logb",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ComparisonTree.single_private_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      }
+    ],
+    "nonvacuity": {
+      "ComparisonTree.component_attainment": "∃ (d : ℕ) (_ : 2 ≤ d) (c : ℕ) (_ : 1 ≤ c) (_ : c ≤ d), True",
+      "ComparisonTree.component_bound": "∃ (d : ℕ) (_ : 2 ≤ d) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : ConvexOn ℝ Set.univ T.eval ∨ ConcaveOn ℝ Set.univ T.eval), True",
+      "ComparisonTree.components_blocks": "∃ (d : ℕ) (_ : 2 ≤ d) (T : ComparisonTree.CTree d) (_ : Continuous T.eval), True",
+      "ComparisonTree.cone_bounds": "∃ (d : ℕ) (t : ℕ) (N : ℕ) (_ : 2 ≤ t) (_ : t < d) (_ : 1 ≤ N) (A : Fin N → Finset (Fin d)) (B : Fin N → Finset (Fin d)) (Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : T.eval = ComparisonTree.gated t A B Y hg), True",
+      "ComparisonTree.convex_concave_minima": "∃ (d : ℕ) (_ : 2 ≤ d), True",
+      "ComparisonTree.decomposition_barrier": "∃ (d : ℕ) (_ : 2 ≤ d) (k : ℕ) (_ : 1 ≤ k) (α : Fin k → ℝ) (T : Fin k → ComparisonTree.CTree d) (_ : ∀ (r : Fin k), Continuous (T r).eval) (_ : ∀ (r : Fin k), ConvexOn ℝ Set.univ (T r).eval ∨ ConcaveOn ℝ Set.univ (T r).eval) (_ : ¬ComparisonTree.Separable fun (x : Fin d → ℝ) => ∑ r : Fin k, α r * (T r).eval x), True",
+      "ComparisonTree.extremizers": "∃ (d : ℕ) (_ : 2 ≤ d) (f : (Fin d → ℝ) → ℝ) (_ : (f = fun (x : Fin d → ℝ) => sSup (Set.range x)) ∨ f = ComparisonTree.pathVariation), True",
+      "ComparisonTree.lambda_bounds": "∃ (d : ℕ) (_ : 2 ≤ d), True",
+      "ComparisonTree.lambda_omega": "∃ (k : ℝ) (_ : 0 < k), True",
+      "ComparisonTree.lambda_superpolylog": "∃ (d : ℕ) (_ : 2 ≤ d) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : ¬ComparisonTree.Separable T.eval), True",
+      "ComparisonTree.nonseparable_iff_one_block": "∃ (d : ℕ) (_ : 2 ≤ d) (f : (Fin d → ℝ) → ℝ), True",
+      "ComparisonTree.polynomial_construction": "∃ (d : ℕ) (_ : 2 ≤ d), True",
+      "ComparisonTree.single_private_bound": "∃ (d : ℕ) (t : ℕ) (N : ℕ) (_ : 2 ≤ t) (_ : t < d) (_ : 4 ≤ N) (A : Fin N → Finset (Fin d)) (B : Fin N → Finset (Fin d)) (Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (_ : ∀ (a : Fin N), (Y a).card = 1) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : T.eval = ComparisonTree.gated t A B Y hg), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "ComparisonTree.component_attainment": "18dd08dd9e5c6c3ddfa1f49ce070339e1192500258d9009b86bbea84c2133a1d",
+      "ComparisonTree.component_bound": "bd94176ccbb8c772beabe315f6a0e82c90def8e81a906bb185d1b1d4695fa01e",
+      "ComparisonTree.components_blocks": "115a4964b8aea30a6d19039b7995a27d10a0b050ab3027b5bcff59cc9f96a39c",
+      "ComparisonTree.cone_bounds": "dbcb54a29cf739bf40d29ffda9d8cdf5469d2f8a916e0f8baa49f39b5a3eac85",
+      "ComparisonTree.convex_concave_minima": "2cc9e0a403fa3da7da6b416b42488358a976acaf47c03d5afd9ad5274aa44048",
+      "ComparisonTree.decomposition_barrier": "9572516c5a74691ccdb7c06a914873b4ba715464a27ffb35e1fbe064b8dd2bd9",
+      "ComparisonTree.extremizers": "a1a61a2ab52b813baa61ef248da20776267f982f24a08ff0f87c6268cc475d04",
+      "ComparisonTree.lambda_bounds": "52d8a7a920ef4e8c74a0e136a98a96ba10f354a485ab919169cb315baad11683",
+      "ComparisonTree.lambda_omega": "b0727e07bf243f2be9ae2e46107316f654665f29ea05c0d0c83d073431207217",
+      "ComparisonTree.lambda_superpolylog": "8d6f3ba831c58677b26531818df070bab406e849c53f98fcd5706aae6336fa97",
+      "ComparisonTree.nonseparable_iff_one_block": "97961dd43d97e8f92e763967e22aa176f644b1ed4f8dc18acbf4ba584abe4ad6",
+      "ComparisonTree.polynomial_construction": "bdc033b43e88c7751340de34f594fc9815f51dfe06cfab9a20b7d453b83cae9e",
+      "ComparisonTree.single_private_bound": "5105694c58ff500e7cdadc2cfd63159c3ec595ad5499804eb20fe973dba8d73e"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SuperPolylogarithmicLeafLowerBoundNonseparable"
+}

@@ -1,0 +1,2866 @@
+{
+  "status": "PASS",
+  "verify_file": "SuperPolylogarithmicLeafLowerBoundNonseparable/Verify.lean",
+  "print_axioms_statements": 220,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 50,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.blockCount",
+      "api": "sSup",
+      "snippet": "sSup {c : ℕ | 1 ≤ c ∧ c ≤ d ∧",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 132,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.component_attainment",
+      "snippet": "blockCount T.eval = c ∧ T.leaves = 2 ^ (d - c)) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 125,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.component_bound",
+      "api": "Nat.card",
+      "snippet": "2 ^ (d - Nat.card (interactionGraph T.eval).ConnectedComponent) ≤ T.leaves ∧",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 125,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.component_bound",
+      "snippet": "2 ^ (d - Nat.card (interactionGraph T.eval).ConnectedComponent) ≤ T.leaves ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 115,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.components_blocks",
+      "api": "Nat.card",
+      "snippet": "blockCount T.eval = Nat.card (interactionGraph T.eval).ConnectedComponent ∧",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 171,
+      "kind": "division_operator",
+      "declaration": "ComparisonTree.cone_bounds",
+      "snippet": "(2 / 9 : ℝ) * ((d : ℝ) - t) ^ 2 ≤ T.leaves",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 170,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.cone_bounds",
+      "snippet": "(∑ a, 2 ^ ((Y a).card - 1) * 2 ^ ((A a).card + (B a).card - 2)) ≤ T.leaves ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 140,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.convex_concave_minima",
+      "snippet": "leastLeaves d (ConvexOn ℝ Set.univ) = 2 ^ (d - 1) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 57,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.cube",
+      "snippet": "f (fun i => if i ∈ S then 1 else 0) - f 0",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 162,
+      "kind": "division_operator",
+      "declaration": "ComparisonTree.decomposition_barrier",
+      "snippet": "∃ r, (2 : ℝ) ^ (((d : ℝ) - 1) / k) ≤ (T r).leaves",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 161,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.decomposition_barrier",
+      "snippet": "2 ^ (d - 1) ≤ ∏ r, (T r).leaves ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 147,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.extremizers",
+      "api": "sSup",
+      "snippet": "(hf : f = (fun x => sSup (Set.range x)) ∨ f = pathVariation) :",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.extremizers",
+      "snippet": "ConvexOn ℝ Set.univ T.eval ∧ T.leaves = 2 ^ (d - 1)) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 92,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.gated",
+      "snippet": "(min (x y) ((A a).inf' (h.1 a).1 x) - (B a).sup' (h.1 a).2.1 x)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 61,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.kink",
+      "snippet": "cube f (insert i S) + cube f (insert j S) - cube f S - cube f (insert i (insert j S))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 196,
+      "kind": "division_operator",
+      "declaration": "ComparisonTree.lambda_bounds",
+      "snippet": "(1 / 8 : ℝ) * d * (Real.logb 2 d) ^ ((1 : ℝ) / 4) *",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 196,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.lambda_bounds",
+      "api": "Real.logb",
+      "snippet": "(1 / 8 : ℝ) * d * (Real.logb 2 d) ^ ((1 : ℝ) / 4) *",
+      "details": [
+        "Real.logb",
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 107,
+      "kind": "division_operator",
+      "declaration": "ComparisonTree.lambda_omega",
+      "snippet": "(leastLeaves d (fun _ => True) : ℝ) / ((d : ℝ) * (Real.logb 2 d) ^ k))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 107,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.lambda_omega",
+      "api": "Real.logb",
+      "snippet": "(leastLeaves d (fun _ => True) : ℝ) / ((d : ℝ) * (Real.logb 2 d) ^ k))",
+      "details": [
+        "Real.logb"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 98,
+      "kind": "division_operator",
+      "declaration": "ComparisonTree.lambda_superpolylog",
+      "snippet": "(1 / 8 : ℝ) * d * (Real.logb 2 d) ^ ((1 : ℝ) / 4) *",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 98,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.lambda_superpolylog",
+      "api": "Real.logb",
+      "snippet": "(1 / 8 : ℝ) * d * (Real.logb 2 d) ^ ((1 : ℝ) / 4) *",
+      "details": [
+        "Real.logb",
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 70,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.leastLeaves",
+      "api": "sInf",
+      "snippet": "sInf {n : ℕ | ∃ T : CTree d, Continuous T.eval ∧ ¬ Separable T.eval ∧ P T.eval ∧ T.leaves = n}",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 74,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.pathVariation",
+      "snippet": "∑ i : Fin d, if h : i.val + 1 < d then |x i - x ⟨i.val + 1, h⟩| else 0",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 188,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.polynomial_construction",
+      "api": "Real.logb",
+      "snippet": "(T.leaves : ℝ) ≤ 48 * (d : ℝ) ^ (Real.logb 10 320) ∧",
+      "details": [
+        "Real.logb"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 180,
+      "kind": "division_operator",
+      "declaration": "ComparisonTree.single_private_bound",
+      "snippet": "N = d - t ∧ (1 / 16 : ℝ) * (N : ℝ) ^ 2 *",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 181,
+      "kind": "junk_value_api",
+      "declaration": "ComparisonTree.single_private_bound",
+      "api": "Real.sqrt",
+      "snippet": "Real.sqrt (Real.logb 2 ((N : ℝ) / 2)) ≤ T.leaves",
+      "details": [
+        "Real.sqrt",
+        "Real.logb"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 180,
+      "kind": "nat_truncating_sub",
+      "declaration": "ComparisonTree.single_private_bound",
+      "snippet": "N = d - t ∧ (1 / 16 : ℝ) * (N : ℝ) ^ 2 *",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 13,
+    "exact_lean_claims": 13,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 13,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "SuperPolylogarithmicLeafLowerBoundNonseparable",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "SuperPolylogarithmicLeafLowerBoundNonseparable/Sanity.lean",
+  "source_files": 38,
+  "sources_sha256": "8e8bf23d7739a8069efda75de11ad2e3200eff561a2da3c586bbf360a47a11b7",
+  "per_file_sha256": {
+    "SuperPolylogarithmicLeafLowerBoundNonseparable.lean": "6f0d6ee748067938891d4ee518eddbef423ffbd31cbe529bde0ea03332c629c4",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Active.lean": "d9ce220734c5ce6ca726b77de962fc0e2520179c2deb9cd9348c0d8d40af7b1a",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Attainment.lean": "242cc7a9d53610b2b78f4e5e10e85f4d9b15bbda54a6e1c9a14b4afe84794763",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Barrier.lean": "a8ed76358d3e43b2060ea7f1833a21a8008fa38cecbcfadf4e60cc570b168a52",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Binomial.lean": "a14dfb4308b806fd0c3a7c54d7c4715e4d590837ac510873b7e63319a8e031cf",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Blocks.lean": "5f9b72dacf7d7dfbd99ae3f44eae634e44a8796fb1a09b8e7789cd8a79ccb870",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Budget.lean": "49ad9b3d9338e61fbe2b45f9f9b962ec3587945e8b5d2e3a3a7d4dffbc798aae",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Certificate.lean": "8289a45f0843a80c3d3fbfc4da97fb64b213d6b3d998561f900fbf4ffba1cd55",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Chambers.lean": "83ed09abfe532b5e7ce730aebcc5336d8a818f39f7ea04e3f44d4d8d55f4a72a",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Components.lean": "197f00a06e8474f2a402a93b15b3e3a8cbbb3879a880e2193defdd646fd9ea85",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Cones.lean": "a2cf9e18ae00791e89d5dae38dff9333a7bd67375621aa792b1d30df4bb7c2d5",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Convex.lean": "3ac62ed60c8ee2f5a0cfc576b9b7d47b5f95a5a8967c7f53857034232e0ecc3a",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Definitions.lean": "72e0076c53c1d1ddbdf0d99041f40aa5bc0b1e421a82aa99c7c68e31065c28b4",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Estimates.lean": "d65327f231dcb82a02a58e7e358326f6da663dc7afa79de3f0454577eff59876",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Families.lean": "60e3cb7b422f9ce81d46bc94ccb0734b1b8d70a2d3eaf9b2ca85c339df41f496",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Five.lean": "a39620ed6e602734aa822c7f92064bb0d115ec3207a546a3e91e0848ebf5331a",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Forced.lean": "74a192d8a28cbfb740c55b1bda7854ca6dc00e1ad9d5b6604a1defc37bc5b292",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateCuts.lean": "a0310826a802305d2ebfca382c9d2b396317e3cfe21a8f6be92e32114d328d7e",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateExample.lean": "11449d6a7fac6b3011ba1001b16c696890fbf6cd7677a4a2c0bc883ba228fe91",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateRank.lean": "4961f5c1c9f5fc3a9c6a7db8f158dc945aa3437dcc6ffd3c2f9e539998982a6c",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateSum.lean": "e6d90693cb84af9dddd7a4650897359072704ad11aba424734f6a784df2cee01",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateValues.lean": "d9ea88b9e0e528bf355fc3d1bf618a791cbd88dd15b8ef91cde6c32a109d599b",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Growth.lean": "94c8ef4fa8676dc5c803a55e42d406b5e2fcef2cc2284e190ad242890262184d",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Lower.lean": "3fa89b42a0a5fa30d5e93f166bfee12e9db4db2d2673f8dc0e8ac300e9412961",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Main.lean": "b1f17c9633f57e989ce509608b624a8781d0f91cec1c7e3686f48b2e7fb57b0f",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Maximum.lean": "2355054eb156c35c3004fcc8c6c4cbdba03eda951c3d71f5008bebc48759369f",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Minimal.lean": "60e864597d22641d1626ce449f6fe1aadf5a059990a3d42222e3e63890781e06",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Polynomial.lean": "4c1817730234824e9efac34f595c4f5ab093617473c35ca1922cace9c4117fd9",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Routing.lean": "36ea1661750643f4ce89ee04fe1773624306697c0cae7a668e4c7503d30fcf88",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Sanity.lean": "341e0b35d9d79e91a2073e753d07e4a86ebc8638bf422338c24ec2c70cb24b3c",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Selection.lean": "f9a987282b4a1938713e171d4a4996fecdb6798d6487e74a199ff51baef62447",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Selector.lean": "ef6d3802c6691517b8e9236530432e377d40400ce5481a7a1c98ea94c472be54",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Slices.lean": "192d5ddf0fa24f41af5dc3bfce369c5252f92de1db40df601a6c9b31b0a90638",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Sparse.lean": "074a10146fa678dd4c6c67f04fda9c894c7ec1d2a78b4b83bab006286e9ead66",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/UpperEstimates.lean": "ccb10ae95505826cfefd27fa57f82dfea700c0849b44f57e19676b1260a509fb",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Variation.lean": "eee11bfcd4a77ffafce8e97fadcfcc057c3be260fb73ee56853cb148b7ddf0a2",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Verify.lean": "989082e8523f0c5c20ff0a18be2718e001be43f6dd09ed6bf2f8400894a9f864",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Words.lean": "fa3a97d53bb3994565501becb0f0a988ad2b0166897c7798b84295dca9939671"
+  },
+  "inputs_sha256": {
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Verify.lean": "989082e8523f0c5c20ff0a18be2718e001be43f6dd09ed6bf2f8400894a9f864",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable.lean": "6f0d6ee748067938891d4ee518eddbef423ffbd31cbe529bde0ea03332c629c4",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Active.lean": "d9ce220734c5ce6ca726b77de962fc0e2520179c2deb9cd9348c0d8d40af7b1a",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Attainment.lean": "242cc7a9d53610b2b78f4e5e10e85f4d9b15bbda54a6e1c9a14b4afe84794763",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Barrier.lean": "a8ed76358d3e43b2060ea7f1833a21a8008fa38cecbcfadf4e60cc570b168a52",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Binomial.lean": "a14dfb4308b806fd0c3a7c54d7c4715e4d590837ac510873b7e63319a8e031cf",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Blocks.lean": "5f9b72dacf7d7dfbd99ae3f44eae634e44a8796fb1a09b8e7789cd8a79ccb870",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Budget.lean": "49ad9b3d9338e61fbe2b45f9f9b962ec3587945e8b5d2e3a3a7d4dffbc798aae",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Certificate.lean": "8289a45f0843a80c3d3fbfc4da97fb64b213d6b3d998561f900fbf4ffba1cd55",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Chambers.lean": "83ed09abfe532b5e7ce730aebcc5336d8a818f39f7ea04e3f44d4d8d55f4a72a",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Components.lean": "197f00a06e8474f2a402a93b15b3e3a8cbbb3879a880e2193defdd646fd9ea85",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Cones.lean": "a2cf9e18ae00791e89d5dae38dff9333a7bd67375621aa792b1d30df4bb7c2d5",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Convex.lean": "3ac62ed60c8ee2f5a0cfc576b9b7d47b5f95a5a8967c7f53857034232e0ecc3a",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Definitions.lean": "72e0076c53c1d1ddbdf0d99041f40aa5bc0b1e421a82aa99c7c68e31065c28b4",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Estimates.lean": "d65327f231dcb82a02a58e7e358326f6da663dc7afa79de3f0454577eff59876",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Families.lean": "60e3cb7b422f9ce81d46bc94ccb0734b1b8d70a2d3eaf9b2ca85c339df41f496",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Five.lean": "a39620ed6e602734aa822c7f92064bb0d115ec3207a546a3e91e0848ebf5331a",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Forced.lean": "74a192d8a28cbfb740c55b1bda7854ca6dc00e1ad9d5b6604a1defc37bc5b292",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateCuts.lean": "a0310826a802305d2ebfca382c9d2b396317e3cfe21a8f6be92e32114d328d7e",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateExample.lean": "11449d6a7fac6b3011ba1001b16c696890fbf6cd7677a4a2c0bc883ba228fe91",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateRank.lean": "4961f5c1c9f5fc3a9c6a7db8f158dc945aa3437dcc6ffd3c2f9e539998982a6c",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateSum.lean": "e6d90693cb84af9dddd7a4650897359072704ad11aba424734f6a784df2cee01",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateValues.lean": "d9ea88b9e0e528bf355fc3d1bf618a791cbd88dd15b8ef91cde6c32a109d599b",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Growth.lean": "94c8ef4fa8676dc5c803a55e42d406b5e2fcef2cc2284e190ad242890262184d",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Lower.lean": "3fa89b42a0a5fa30d5e93f166bfee12e9db4db2d2673f8dc0e8ac300e9412961",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Main.lean": "b1f17c9633f57e989ce509608b624a8781d0f91cec1c7e3686f48b2e7fb57b0f",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Maximum.lean": "2355054eb156c35c3004fcc8c6c4cbdba03eda951c3d71f5008bebc48759369f",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Minimal.lean": "60e864597d22641d1626ce449f6fe1aadf5a059990a3d42222e3e63890781e06",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Polynomial.lean": "4c1817730234824e9efac34f595c4f5ab093617473c35ca1922cace9c4117fd9",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Routing.lean": "36ea1661750643f4ce89ee04fe1773624306697c0cae7a668e4c7503d30fcf88",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Sanity.lean": "341e0b35d9d79e91a2073e753d07e4a86ebc8638bf422338c24ec2c70cb24b3c",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Selection.lean": "f9a987282b4a1938713e171d4a4996fecdb6798d6487e74a199ff51baef62447",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Selector.lean": "ef6d3802c6691517b8e9236530432e377d40400ce5481a7a1c98ea94c472be54",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Slices.lean": "192d5ddf0fa24f41af5dc3bfce369c5252f92de1db40df601a6c9b31b0a90638",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Sparse.lean": "074a10146fa678dd4c6c67f04fda9c894c7ec1d2a78b4b83bab006286e9ead66",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/UpperEstimates.lean": "ccb10ae95505826cfefd27fa57f82dfea700c0849b44f57e19676b1260a509fb",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Variation.lean": "eee11bfcd4a77ffafce8e97fadcfcc057c3be260fb73ee56853cb148b7ddf0a2",
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Words.lean": "fa3a97d53bb3994565501becb0f0a988ad2b0166897c7798b84295dca9939671",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c118db0644844aa602cf0ca43b0adf177b0fee11516d1c406a483982c4eb7e13"
+  },
+  "per_file_code_signatures": {
+    "SuperPolylogarithmicLeafLowerBoundNonseparable.lean": {
+      "code_sha256": "ada2b2738b76384299508cad0e36e9ec658dab8ffe25c064a31f9ad2deb7d39a",
+      "code_lines": 3,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Active.lean": {
+      "code_sha256": "40e9e6b49aa41945cb3d0d7e944d89cb24671d49ab267e687493dd36565d07f0",
+      "code_lines": 148,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Attainment.lean": {
+      "code_sha256": "8af6ee18fc489c42d33e1c6301aa4f5f652ffaa9d97970363fb8aab5e08499ff",
+      "code_lines": 91,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Barrier.lean": {
+      "code_sha256": "f988f42de76ecd9723d6eef140546c3e70fdd270945f4e54b2806ec26c80d7b0",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Binomial.lean": {
+      "code_sha256": "810f75e6b824508d8638cef97841795b8bfc215412f49c633345171fda0efc64",
+      "code_lines": 65,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Blocks.lean": {
+      "code_sha256": "4e89c8e6589212cbc1d8e0dd624a913f7026de89ffc5786604eaec6f571d0435",
+      "code_lines": 89,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Budget.lean": {
+      "code_sha256": "15466819dd4a60f8d96bbab7a2d4d0463b03233941ca2a69f2e81f1a9d15c0e1",
+      "code_lines": 78,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Certificate.lean": {
+      "code_sha256": "c4604ef49e570dd3a7dcc71570ef9cb1cfa2c9853baa78f9dafb4da64ca3c361",
+      "code_lines": 159,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Chambers.lean": {
+      "code_sha256": "d1086960a846b8a3462a9dd4546189417bd39b1fcfb058dbe82bea6a066bf965",
+      "code_lines": 106,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Components.lean": {
+      "code_sha256": "f15088042da451eef499a86064219285532278d6cf42fa9f2d25ac49e9bf0aa9",
+      "code_lines": 138,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Cones.lean": {
+      "code_sha256": "9473bb199204b60bfdeb3c00713212c54531c3887665a3c9ce73251194a6c35d",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Convex.lean": {
+      "code_sha256": "a5cb559bbf9b4112d27affa8b75380a9bd73bc1822818d03e71bb698f8394403",
+      "code_lines": 126,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Definitions.lean": {
+      "code_sha256": "37224f93cf30dc034be1dbbe151d47b0df43fbb9352aca654ca1881722bbc37c",
+      "code_lines": 47,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Estimates.lean": {
+      "code_sha256": "0e6d030897e9676ba03ca5c57badc01beb1137aa59d95d2576a12302afbdc1b1",
+      "code_lines": 94,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Families.lean": {
+      "code_sha256": "85bb71f4477011f05af635df9b84bf768358e60103fe784de76ae4b2873ad8b5",
+      "code_lines": 106,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Five.lean": {
+      "code_sha256": "45a098dea63c1d8af89939513ad3d04f052ffc35e11e235ec569200f06729510",
+      "code_lines": 50,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Forced.lean": {
+      "code_sha256": "1c5d827076880ae088c7a911f87ccfd7b87d21c3c5f1f64e1976aab94626e1af",
+      "code_lines": 95,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateCuts.lean": {
+      "code_sha256": "85f8df143bd68563b4a749c4aeaac14ed2534fac2e3543ac77e2e8d3c3ca2bfb",
+      "code_lines": 112,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateExample.lean": {
+      "code_sha256": "f654ab27ed041be498be9adc7de1d3f9825e3c65352214250b8b7e842e1b2486",
+      "code_lines": 126,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateRank.lean": {
+      "code_sha256": "628b5913f223a06c8afce550d20594cbb05d9a26ce33a6dd655877150acba116",
+      "code_lines": 125,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateSum.lean": {
+      "code_sha256": "70c92293300be232ded57eb133cfa04806c8e763a71138cb2a7930d9ffe11372",
+      "code_lines": 66,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/GateValues.lean": {
+      "code_sha256": "91c7aa2a8e30e2c8ba893f489ab3dab14909ef86ced3fc05a2a87fab43e866e1",
+      "code_lines": 101,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Growth.lean": {
+      "code_sha256": "bc75a7a0f097d7e9adb7b62eb229aafcb07fd044d82a0068566794d5aa02fc2d",
+      "code_lines": 57,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Lower.lean": {
+      "code_sha256": "06b057b73543300b109f1d08668635c9e4f7a2c973f934a3bc535ea2812eddd3",
+      "code_lines": 131,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Main.lean": {
+      "code_sha256": "4f461f46ea1caa665321ee9e8d8449aec3244285ab2ab9406b4df10e926d5926",
+      "code_lines": 28,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Maximum.lean": {
+      "code_sha256": "e1479baf284e0ff86bdafc9700e64ec9f766798f4e1944886f5cedfdae821d79",
+      "code_lines": 107,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Minimal.lean": {
+      "code_sha256": "3041ae58b1f54739c0d05c25786410c09ed5d893190110061bf12b94608608be",
+      "code_lines": 108,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Polynomial.lean": {
+      "code_sha256": "7e6a78beaf7464c8c86138253d7d1013d509c5adef187eae41d698b223bff6c1",
+      "code_lines": 32,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Routing.lean": {
+      "code_sha256": "ad22f683c43e071154bfb5b10bd9d7ea4b6673b5b03d29859a0d26a8408c6ba5",
+      "code_lines": 121,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Sanity.lean": {
+      "code_sha256": "6727fa595aabc59509f1a6bfcd0ff4e3153e73484ee56bfc1d945db74203328f",
+      "code_lines": 162,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Selection.lean": {
+      "code_sha256": "bf79d3f4b1cc026f99af3ffeb7d5923512bde4474470966bd37c4134e452d723",
+      "code_lines": 166,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Selector.lean": {
+      "code_sha256": "1daca23ed3b160215e7bc4e6c0ce6d10d52e9ecd9906c053ba9dc28e8b75dac4",
+      "code_lines": 35,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Slices.lean": {
+      "code_sha256": "2554e4860015f81b9ad6e93e47ae0cf69b25308dab105b79a21854f088580060",
+      "code_lines": 187,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Sparse.lean": {
+      "code_sha256": "cae57320773f51ba03c8023ff7fd3b9fe8e34893ff8627cd9c8ea27cf65a283f",
+      "code_lines": 89,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/UpperEstimates.lean": {
+      "code_sha256": "ab22a63c9eafc31c62f3f6c912cac3fc0ce9c787edd96563d66ab83af1f2933c",
+      "code_lines": 67,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Variation.lean": {
+      "code_sha256": "8d36fc6fe0406fdd64f021cf6e1c59880df23bfc2739eb938895a0a7113b7a0c",
+      "code_lines": 116,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Verify.lean": {
+      "code_sha256": "850ed3a5173bd1a7be63765d4095f22c314215e0455e592e588c55d72e1ccc88",
+      "code_lines": 222,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SuperPolylogarithmicLeafLowerBoundNonseparable/Words.lean": {
+      "code_sha256": "38ae66724c01867693d437c46deb3ab957146c2fc682917e7bdb54c95d7e1c4b",
+      "code_lines": 143,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c118db0644844aa602cf0ca43b0adf177b0fee11516d1c406a483982c4eb7e13",
+    "lakefile.toml": "aef050fb57c5d09437b1e98b207be70556f0505b1b769797e63c79997b7975a9"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "ComparisonTree.Sanity.separable_zero",
+      "ComparisonTree.Sanity.nonseparable_iff_one_block_nonvacuous",
+      "ComparisonTree.Sanity.graph_no_loop",
+      "ComparisonTree.Sanity.components_blocks_nonvacuous",
+      "ComparisonTree.Sanity.tree_node_ne_leaf",
+      "ComparisonTree.Sanity.kink_one",
+      "ComparisonTree.Sanity.single_private_bound_nonvacuous",
+      "ComparisonTree.Sanity.lambda_superpolylog_nonvacuous",
+      "ComparisonTree.Sanity.component_attainment_nonvacuous",
+      "ComparisonTree.Sanity.polynomial_construction_nonvacuous",
+      "ComparisonTree.Sanity.path_one",
+      "ComparisonTree.Sanity.convex_maxTwo",
+      "ComparisonTree.Sanity.nonseparable_maxTwo",
+      "ComparisonTree.Sanity.four_gates",
+      "ComparisonTree.Sanity.leaves_ne_one",
+      "ComparisonTree.Sanity.eval_maxTwo",
+      "ComparisonTree.Sanity.blocks_zero",
+      "ComparisonTree.Sanity.minimum_le_two",
+      "ComparisonTree.Sanity.lambda_bounds_nonvacuous",
+      "ComparisonTree.Sanity.blocks_ne_one",
+      "ComparisonTree.Sanity.lambda_omega_nonvacuous",
+      "ComparisonTree.Sanity.cone_bounds_nonvacuous",
+      "ComparisonTree.Sanity.continuous_maxTwo",
+      "ComparisonTree.Sanity.tree_leaf",
+      "ComparisonTree.Sanity.extremizers_nonvacuous",
+      "ComparisonTree.Sanity.gated_zero",
+      "ComparisonTree.Sanity.leaves_two",
+      "ComparisonTree.Sanity.eval_nonzero",
+      "ComparisonTree.Sanity.path_ne_zero",
+      "ComparisonTree.Sanity.minimum_ne_zero",
+      "ComparisonTree.Sanity.cube_singleton",
+      "ComparisonTree.Sanity.no_empty_groups",
+      "ComparisonTree.Sanity.graph_edge",
+      "ComparisonTree.Sanity.convex_concave_minima_nonvacuous",
+      "ComparisonTree.Sanity.decomposition_barrier_nonvacuous",
+      "ComparisonTree.Sanity.gated_ne_one",
+      "ComparisonTree.Sanity.kink_ne_zero",
+      "ComparisonTree.Sanity.cube_ne_zero",
+      "ComparisonTree.Sanity.component_bound_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 13,
+    "positive_tests": 14,
+    "negative_tests": 12,
+    "errors": []
+  },
+  "declarations_verified": 220,
+  "axioms_stdout_sha256": "3bf8dd49d25c8eca5a0a2767104dcabc146a0c99e2a172abec9927a708c6876a",
+  "kernel_audit": {
+    "custom_definition_count": 107,
+    "ok": true,
+    "spec_comparator_checked": 38,
+    "spec_comparator_definitions_checked": 25,
+    "spec_comparator_theorems_checked": 13,
+    "spec_helpers_compared": [],
+    "spec_mismatches": [],
+    "theorem_types": {
+      "ComparisonTree.Budget.branch": "∀ {d : Nat} {p : (Fin d → Real) → Prop} {n m : Nat} {f : (Fin d → Real) → Real} (i j : Fin d),   ComparisonTree.Budget (fun x => And (p x) (Real.instLT.lt (x i) (x j))) n f →     ComparisonTree.Budget (fun x => And (p x) (Real.instLE.le (x j) (x i))) m f →       ComparisonTree.Budget p (instHAdd.hAdd n m) f",
+      "ComparisonTree.Budget.clip": "∀ {d : Nat} (p : (Fin d → Real) → Prop) (y u v : Fin d),   ComparisonTree.Budget p 4 fun x => Real.instMax.max 0 (instHSub.hSub (Real.instMin.min (x y) (x u)) (x v))",
+      "ComparisonTree.Budget.congr": "∀ {d : Nat} {p : (Fin d → Real) → Prop} {n : Nat} {f g : (Fin d → Real) → Real},   ComparisonTree.Budget p n f → (∀ (x : Fin d → Real), p x → Eq (f x) (g x)) → ComparisonTree.Budget p n g",
+      "ComparisonTree.Budget.diff": "∀ {d : Nat} (p : (Fin d → Real) → Prop) (i j : Fin d), ComparisonTree.Budget p 1 fun x => instHSub.hSub (x i) (x j)",
+      "ComparisonTree.Budget.grow": "∀ {d : Nat} {p : (Fin d → Real) → Prop} {n m : Nat} {f : (Fin d → Real) → Real},   ComparisonTree.Budget p n f → instLENat.le n m → ComparisonTree.Budget p m f",
+      "ComparisonTree.Budget.posdiff": "∀ {d : Nat} (p : (Fin d → Real) → Prop) (i j : Fin d),   ComparisonTree.Budget p 2 fun x => Real.instMax.max 0 (instHSub.hSub (x i) (x j))",
+      "ComparisonTree.Budget.scan": "∀ {d : Nat} {p : (Fin d → Real) → Prop} {n : Nat} {α : Type} (V : Finset α) (u : α → Fin d) (low : Bool) (i : Fin d)   (k : Real → (Fin d → Real) → Real),   (∀ (q : (Fin d → Real) → Prop) (j : Fin d), ComparisonTree.Budget q n fun x => k (x j) x) →     ComparisonTree.Budget p (instHMul.hMul (instHPow.hPow 2 V.card) n) fun x =>       k         (ite (Eq low Bool.true) ((Finset.instInsert.insert i (Finset.image u V)).inf' ⋯ x)           ((Finset.instInsert.insert i (Finset.image u V)).sup' ⋯ x))         x",
+      "ComparisonTree.Budget.zero": "∀ {d : Nat} (p : (Fin d → Real) → Prop), ComparisonTree.Budget p 1 fun x => 0",
+      "ComparisonTree.E_add": "∀ (x y : Real), Eq (ComparisonTree.E (instHAdd.hAdd x y)) (instHMul.hMul (ComparisonTree.E x) (ComparisonTree.E y))",
+      "ComparisonTree.E_budget": "∀ {s l D : Real},   Eq (ComparisonTree.E l) s →     Eq (ComparisonTree.E (instHSub.hSub (instHDiv.hDiv (instHAdd.hAdd s l) 2) 1)) D →       Eq         (instHMul.hMul           (instHMul.hMul             (instHMul.hMul               (ComparisonTree.E                 (instHSub.hSub                   (instHSub.hSub (instHSub.hSub (instHPow.hPow s 2) (instHDiv.hDiv s 2))                     (instHDiv.hDiv (instHMul.hMul 5 l) 2))                   3))               (instHMul.hMul 2 (instHPow.hPow s 2)))             D)           8)         (ComparisonTree.E (instHPow.hPow s 2))",
+      "ComparisonTree.E_five": "Eq (ComparisonTree.E 5) 32",
+      "ComparisonTree.E_le": "∀ {x y : Real}, Iff (Real.instLE.le (ComparisonTree.E x) (ComparisonTree.E y)) (Real.instLE.le x y)",
+      "ComparisonTree.E_one": "Eq (ComparisonTree.E 1) 2",
+      "ComparisonTree.E_pos": "∀ (x : Real), Real.instLT.lt 0 (ComparisonTree.E x)",
+      "ComparisonTree.E_pow": "∀ (x : Real) (n : Nat), Eq (instHPow.hPow (ComparisonTree.E x) n) (ComparisonTree.E (instHMul.hMul x n.cast))",
+      "ComparisonTree.E_three": "Eq (ComparisonTree.E 3) 8",
+      "ComparisonTree.E_two": "Eq (ComparisonTree.E 2) 4",
+      "ComparisonTree.Five.eight": "∀ (A : Finset (Fin 5)),   Eq A.card 2 → Eq (ComparisonTree.Five.price (fun o => ite (Eq A o.pair) 1 0) ComparisonTree.Five.plan) 8",
+      "ComparisonTree.Five.eighty": "Eq (ComparisonTree.Five.price (fun x => 1) ComparisonTree.Five.plan) 80",
+      "ComparisonTree.Five.finish_good": "∀ (x : Fin 5 → Real) (a b c e z : Fin 5),   ComparisonTree.Five.Covers a b c e z →     Real.instLE.le (x a) (x b) →       Real.instLE.le (x b) (x e) →         Real.instLE.le (x c) (x e) →           ComparisonTree.Five.Good x (ComparisonTree.Five.run x (ComparisonTree.Five.finish a b c e z))",
+      "ComparisonTree.Five.good": "∀ (x : Fin 5 → Real), ComparisonTree.Five.Good x (ComparisonTree.Five.run x ComparisonTree.Five.plan)",
+      "ComparisonTree.Five.price_add": "∀ (f g : ComparisonTree.Five.Result → Nat) (p : ComparisonTree.Five.Plan),   Eq (ComparisonTree.Five.price (fun o => instHAdd.hAdd (f o) (g o)) p)     (instHAdd.hAdd (ComparisonTree.Five.price f p) (ComparisonTree.Five.price g p))",
+      "ComparisonTree.Five.price_const": "∀ (n : Nat) (p : ComparisonTree.Five.Plan),   Eq (ComparisonTree.Five.price (fun x => n) p) (instHMul.hMul (ComparisonTree.Five.price (fun x => 1) p) n)",
+      "ComparisonTree.Five.price_filter": "∀ {α : Type} (C : Finset α) (A : α → Finset (Fin 5)),   (∀ (y : α), Eq (A y).card 2) →     ∀ (n : Nat),       Eq         (ComparisonTree.Five.price (fun o => instHMul.hMul (Finset.filter (fun y => Eq (A y) o.pair) C).card n)           ComparisonTree.Five.plan)         (instHMul.hMul C.card (instHMul.hMul 8 n))",
+      "ComparisonTree.Layout.complete_edges": "∀ {d g r : Nat} (L : ComparisonTree.Layout d g r) [inst : NeZero g] (y : Fin r) (m : Fin g) (i : Fin 5),   (ComparisonTree.interactionGraph L.total).Adj (L.priv y) (L.hub m i)",
+      "ComparisonTree.Layout.continuous_total": "∀ {d g r : Nat} (L : ComparisonTree.Layout d g r) [inst : NeZero g], Continuous L.total",
+      "ComparisonTree.Layout.exists_layout": "∀ {d g r : Nat},   Eq d (instHAdd.hAdd (instHMul.hMul 5 g) r) →     instLENat.le r (instHPow.hPow 10 g) → Nonempty (ComparisonTree.Layout d g r)",
+      "ComparisonTree.Layout.finish_budget": "∀ {d g r : Nat} [inst : NeZero g] (L : ComparisonTree.Layout d g r) (p : (Fin d → Real) → Prop) (y : Fin r)   (u v : Fin g → Fin d),   (∀ (x : Fin d → Real), p x → ∀ (m : Fin g), And (Eq (L.high y m x) (x (u m))) (Eq (L.low y m x) (x (v m)))) →     ComparisonTree.Budget p (instHPow.hPow 4 g) (L.term y)",
+      "ComparisonTree.Layout.le_lower": "∀ {d g r : Nat} (L : ComparisonTree.Layout d g r) [inst : NeZero g] (y : Fin r) (x : Fin d → Real) (m : Fin g)   {i : Fin 5}, Not (SetLike.instMembership.mem (L.top y m) i) → Real.instLE.le (x (L.hub m i)) (L.lower y x)",
+      "ComparisonTree.Layout.losers": "∀ {d g r : Nat} (L : ComparisonTree.Layout d g r) (y : Fin r) (m : Fin g),   (Finset.booleanAlgebra.compl (L.top y m)).Nonempty",
+      "ComparisonTree.Layout.mismatch": "∀ {d g r : Nat} [inst : NeZero g] (L : ComparisonTree.Layout d g r) (y : Fin r) (m : Fin g) (x : Fin d → Real)   (o : ComparisonTree.Five.Result),   ComparisonTree.Five.Good (Function.comp x (L.hub m)) o → Ne (L.top y m) o.pair → Eq (L.term y x) 0",
+      "ComparisonTree.Layout.nonsep": "∀ {d g r : Nat} (L : ComparisonTree.Layout d g r) [inst : NeZero g] [NeZero r], Not (ComparisonTree.Separable L.total)",
+      "ComparisonTree.Layout.pair_match": "∀ {d g r : Nat} [NeZero g] (L : ComparisonTree.Layout d g r) (y : Fin r) (m : Fin g) (x : Fin d → Real)   (o : ComparisonTree.Five.Result),   ComparisonTree.Five.Good (Function.comp x (L.hub m)) o →     Eq (L.top y m) o.pair → And (Eq (L.high y m x) (x (L.hub m o.u))) (Eq (L.low y m x) (x (L.hub m o.v)))",
+      "ComparisonTree.Layout.route": "∀ {d g r : Nat} [inst : NeZero g] (L : ComparisonTree.Layout d g r) (V : Finset (Fin g)) (C : Finset (Fin r))   (p : (Fin d → Real) → Prop),   (∀ (y : Fin r),       SetLike.instMembership.mem C y →         ∀ (z : Fin r),           SetLike.instMembership.mem C z →             (∀ (m : Fin g), SetLike.instMembership.mem V m → Eq (L.top y m) (L.top z m)) → Eq y z) →     (∀ (y : Fin r),         SetLike.instMembership.mem C y →           ∀ (m : Fin g),             Not (SetLike.instMembership.mem V m) →               Exists fun u =>                 Exists fun v => ∀ (x : Fin d → Real), p x → And (Eq (L.high y m x) (x u)) (Eq (L.low y m x) (x v))) →       ComparisonTree.Budget p         (instHAdd.hAdd (instHMul.hMul C.card (instHMul.hMul (instHPow.hPow 8 V.card) (instHPow.hPow 4 g)))           (instHPow.hPow 80 V.card))         fun x => C.sum fun y => L.term y x",
+      "ComparisonTree.Layout.total_bit": "∀ {d g r : Nat} (L : ComparisonTree.Layout d g r) [inst : NeZero g] (y : Fin r) (S : Finset (Fin d)),   (∀ (z : Fin r), SetLike.instMembership.mem S (L.priv z) → Eq z y) →     Eq (L.total (ComparisonTree.bit S))       (ite         (And (SetLike.instMembership.mem S (L.priv y))           (∀ (m : Fin g) (i : Fin 5),             Iff (SetLike.instMembership.mem S (L.hub m i)) (SetLike.instMembership.mem (L.top y m) i)))         1 0)",
+      "ComparisonTree.Layout.tree_cost": "∀ {d g r : Nat} [inst : NeZero g] (L : ComparisonTree.Layout d g r),   Exists fun T =>     And (Eq T.eval L.total)       (instLENat.le T.leaves (instHAdd.hAdd (instHMul.hMul r (instHPow.hPow 32 g)) (instHPow.hPow 80 g)))",
+      "ComparisonTree.Layout.upper_le": "∀ {d g r : Nat} (L : ComparisonTree.Layout d g r) [inst : NeZero g] (y : Fin r) (x : Fin d → Real) (m : Fin g)   {i : Fin 5}, SetLike.instMembership.mem (L.top y m) i → Real.instLE.le (L.upper y x) (x (L.hub m i))",
+      "ComparisonTree.Layout.winners": "∀ {d g r : Nat} (L : ComparisonTree.Layout d g r) (y : Fin r) (m : Fin g), (L.top y m).Nonempty",
+      "ComparisonTree.Sanity.blocks_ne_one": "Ne (ComparisonTree.blockCount fun x => 0) 1",
+      "ComparisonTree.Sanity.blocks_zero": "Eq (ComparisonTree.blockCount fun x => 0) 2",
+      "ComparisonTree.Sanity.branch": "∀ {d : Nat} (i j : Fin d) {f g : (Fin d → Real) → Real},   ComparisonTree.Sanity.Realized f →     ComparisonTree.Sanity.Realized g →       ComparisonTree.Sanity.Realized fun x => ite (Real.instLT.lt (x i) (x j)) (f x) (g x)",
+      "ComparisonTree.Sanity.component_attainment_nonvacuous": "Exists fun d => Exists fun x => Exists fun c => Exists fun x => Exists fun x => True",
+      "ComparisonTree.Sanity.component_bound_nonvacuous": "Exists fun d => Exists fun x => Exists fun T => Exists fun x => Exists fun x => True",
+      "ComparisonTree.Sanity.components_blocks_nonvacuous": "Exists fun d => Exists fun x => Exists fun T => Exists fun x => True",
+      "ComparisonTree.Sanity.cone_bounds_nonvacuous": "Exists fun d =>   Exists fun t =>     Exists fun N =>       Exists fun x =>         Exists fun x =>           Exists fun x =>             Exists fun A =>               Exists fun B => Exists fun Y => Exists fun hg => Exists fun T => Exists fun x => Exists fun x => True",
+      "ComparisonTree.Sanity.continuous_gated": "∀ {d t N : Nat} {A B Y : Fin N → Finset (Fin d)} (hg : ComparisonTree.DisjointGates t A B Y),   Continuous (ComparisonTree.gated t A B Y hg)",
+      "ComparisonTree.Sanity.continuous_maxTwo": "Continuous ComparisonTree.Sanity.maxTwo.eval",
+      "ComparisonTree.Sanity.convex_concave_minima_nonvacuous": "Exists fun d => Exists fun x => True",
+      "ComparisonTree.Sanity.convex_maxTwo": "ConvexOn Real Set.univ ComparisonTree.Sanity.maxTwo.eval",
+      "ComparisonTree.Sanity.cube_ne_zero": "Ne (ComparisonTree.cube ComparisonTree.Sanity.maxTwo.eval (Finset.instSingleton.singleton 0)) 0",
+      "ComparisonTree.Sanity.cube_singleton": "Eq (ComparisonTree.cube ComparisonTree.Sanity.maxTwo.eval (Finset.instSingleton.singleton 0)) 1",
+      "ComparisonTree.Sanity.decomposition_barrier_nonvacuous": "Exists fun d =>   Exists fun x =>     Exists fun k => Exists fun x => Exists fun α => Exists fun T => Exists fun x => Exists fun x => Exists fun x => True",
+      "ComparisonTree.Sanity.eval_maxTwo": "Eq ComparisonTree.Sanity.maxTwo.eval fun x => Real.instMax.max (x 0) (x 1)",
+      "ComparisonTree.Sanity.eval_nonzero": "Ne (ComparisonTree.Sanity.maxTwo.eval fun x => 1) 0",
+      "ComparisonTree.Sanity.extremizers_nonvacuous": "Exists fun d => Exists fun x => Exists fun f => Exists fun x => True",
+      "ComparisonTree.Sanity.four_gates": "ComparisonTree.DisjointGates 4 ComparisonTree.Sanity.upper ComparisonTree.Sanity.lower ComparisonTree.Sanity.groups",
+      "ComparisonTree.Sanity.gated_ne_one": "Ne   (ComparisonTree.gated 4 ComparisonTree.Sanity.upper ComparisonTree.Sanity.lower ComparisonTree.Sanity.groups     ComparisonTree.Sanity.four_gates 0)   1",
+      "ComparisonTree.Sanity.gated_zero": "Eq   (ComparisonTree.gated 4 ComparisonTree.Sanity.upper ComparisonTree.Sanity.lower ComparisonTree.Sanity.groups     ComparisonTree.Sanity.four_gates 0)   0",
+      "ComparisonTree.Sanity.graph_edge": "(ComparisonTree.interactionGraph ComparisonTree.Sanity.maxTwo.eval).Adj 0 1",
+      "ComparisonTree.Sanity.graph_no_loop": "Not ((ComparisonTree.interactionGraph ComparisonTree.Sanity.maxTwo.eval).Adj 0 0)",
+      "ComparisonTree.Sanity.kink_ne_zero": "Ne (ComparisonTree.kink ComparisonTree.Sanity.maxTwo.eval 0 1 Finset.instEmptyCollection.emptyCollection) 0",
+      "ComparisonTree.Sanity.kink_one": "Eq (ComparisonTree.kink ComparisonTree.Sanity.maxTwo.eval 0 1 Finset.instEmptyCollection.emptyCollection) 1",
+      "ComparisonTree.Sanity.lambda_bounds_nonvacuous": "Exists fun d => Exists fun x => True",
+      "ComparisonTree.Sanity.lambda_omega_nonvacuous": "Exists fun k => Exists fun x => True",
+      "ComparisonTree.Sanity.lambda_superpolylog_nonvacuous": "Exists fun d => Exists fun x => Exists fun T => Exists fun x => Exists fun x => True",
+      "ComparisonTree.Sanity.leaves_ne_one": "Ne ComparisonTree.Sanity.maxTwo.leaves 1",
+      "ComparisonTree.Sanity.leaves_two": "Eq ComparisonTree.Sanity.maxTwo.leaves 2",
+      "ComparisonTree.Sanity.minimum_le_two": "instLENat.le (ComparisonTree.leastLeaves 2 fun x => True) 2",
+      "ComparisonTree.Sanity.minimum_ne_zero": "Ne (ComparisonTree.leastLeaves 2 fun x => True) 0",
+      "ComparisonTree.Sanity.no_empty_groups": "Not   (ComparisonTree.DisjointGates 4 ComparisonTree.Sanity.upper ComparisonTree.Sanity.lower fun x =>     Finset.instEmptyCollection.emptyCollection)",
+      "ComparisonTree.Sanity.nonseparable_iff_one_block_nonvacuous": "Exists fun d => Exists fun x => Exists fun x => True",
+      "ComparisonTree.Sanity.nonseparable_maxTwo": "Not (ComparisonTree.Separable ComparisonTree.Sanity.maxTwo.eval)",
+      "ComparisonTree.Sanity.path_ne_zero": "Ne (ComparisonTree.pathVariation fun i => i.val.cast) 0",
+      "ComparisonTree.Sanity.path_one": "Eq (ComparisonTree.pathVariation fun i => i.val.cast) 1",
+      "ComparisonTree.Sanity.polynomial_construction_nonvacuous": "Exists fun d => Exists fun x => True",
+      "ComparisonTree.Sanity.realized_add": "∀ {d : Nat} {f g : (Fin d → Real) → Real},   ComparisonTree.Sanity.Realized f →     ComparisonTree.Sanity.Realized g → ComparisonTree.Sanity.Realized fun x => instHAdd.hAdd (f x) (g x)",
+      "ComparisonTree.Sanity.realized_clip": "∀ {d : Nat} {f g : (Fin d → Real) → Real},   ComparisonTree.Sanity.Selector f →     ComparisonTree.Sanity.Selector g →       ComparisonTree.Sanity.Realized fun x => Real.instMax.max 0 (instHSub.hSub (f x) (g x))",
+      "ComparisonTree.Sanity.realized_gated": "∀ {d t N : Nat} {A B Y : Fin N → Finset (Fin d)} (hg : ComparisonTree.DisjointGates t A B Y),   ComparisonTree.Sanity.Realized (ComparisonTree.gated t A B Y hg)",
+      "ComparisonTree.Sanity.realized_sum": "∀ {d : Nat} {ι : Type} (s : Finset ι) (f : ι → (Fin d → Real) → Real),   (∀ (i : ι), ComparisonTree.Sanity.Realized (f i)) → ComparisonTree.Sanity.Realized fun x => s.sum fun i => f i x",
+      "ComparisonTree.Sanity.select_coord": "∀ {d : Nat} (i : Fin d), ComparisonTree.Sanity.Selector fun x => x i",
+      "ComparisonTree.Sanity.select_inf": "∀ {d : Nat} (s : Finset (Fin d)) (hs : s.Nonempty), ComparisonTree.Sanity.Selector fun x => s.inf' hs x",
+      "ComparisonTree.Sanity.select_max": "∀ {d : Nat} {f g : (Fin d → Real) → Real},   ComparisonTree.Sanity.Selector f →     ComparisonTree.Sanity.Selector g → ComparisonTree.Sanity.Selector fun x => Real.instMax.max (f x) (g x)",
+      "ComparisonTree.Sanity.select_min": "∀ {d : Nat} {f g : (Fin d → Real) → Real},   ComparisonTree.Sanity.Selector f →     ComparisonTree.Sanity.Selector g → ComparisonTree.Sanity.Selector fun x => Real.instMin.min (f x) (g x)",
+      "ComparisonTree.Sanity.select_sup": "∀ {d : Nat} (s : Finset (Fin d)) (hs : s.Nonempty), ComparisonTree.Sanity.Selector fun x => s.sup' hs x",
+      "ComparisonTree.Sanity.separable_zero": "ComparisonTree.Separable fun x => 0",
+      "ComparisonTree.Sanity.single_private_bound_nonvacuous": "Exists fun d =>   Exists fun t =>     Exists fun N =>       Exists fun x =>         Exists fun x =>           Exists fun x =>             Exists fun A =>               Exists fun B =>                 Exists fun Y => Exists fun hg => Exists fun x => Exists fun T => Exists fun x => Exists fun x => True",
+      "ComparisonTree.Sanity.tree_leaf": "Eq (ComparisonTree.CTree.leaf 0 0).leaves 1",
+      "ComparisonTree.Sanity.tree_node_ne_leaf": "Ne ComparisonTree.Sanity.maxTwo (ComparisonTree.CTree.leaf 0 0)",
+      "ComparisonTree.absolute_tree": "∀ {d : Nat} (i j : Fin d),   Ne i j → Exists fun T => And (Eq T.eval fun x => abs (instHSub.hSub (x i) (x j))) (Eq T.leaves 2)",
+      "ComparisonTree.active_paths": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {Y X : Finset (Fin d)},       (∀ (y : Fin d), SetLike.instMembership.mem Y y → Disjoint (ComparisonTree.nbr T y) Y) →         (∀ (y : Fin d),             SetLike.instMembership.mem Y y →               Ne (ComparisonTree.marginal T.eval y (Finset.instInter.inter X (ComparisonTree.nbr T y)))                 (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection)) →           instLENat.le (instHPow.hPow 2 Y.card) T.leaves",
+      "ComparisonTree.add_tree": "∀ {d : Nat} (T U : ComparisonTree.CTree d),   Exists fun V =>     And (Eq V.eval fun x => instHAdd.hAdd (T.eval x) (U.eval x)) (Eq V.leaves (instHMul.hMul T.leaves U.leaves))",
+      "ComparisonTree.adj_iff": "∀ {d : Nat} {f : (Fin d → Real) → Real} {i j : Fin d},   Iff ((ComparisonTree.interactionGraph f).Adj i j)     (And (Ne i j)       (Exists fun S =>         And (Not (SetLike.instMembership.mem S i))           (And (Not (SetLike.instMembership.mem S j)) (Ne (ComparisonTree.kink f i j S) 0))))",
+      "ComparisonTree.all_nbr": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ (i j : Fin d),       (ComparisonTree.interactionGraph T.eval).Adj i j → SetLike.instMembership.mem (ComparisonTree.nbr T i) j",
+      "ComparisonTree.bias_estimate": "∀ {s l D : Real},   Real.instLE.le 4 s →     Eq (ComparisonTree.E l) s →       Eq (ComparisonTree.E (instHSub.hSub (instHDiv.hDiv (instHAdd.hAdd s l) 2) 1)) D →         Exists fun q =>           And (Real.instLT.lt 0 q)             (∀ (t a : Nat),               Real.instLE.le t.cast D →                 Real.instLT.lt a.cast (instHSub.hSub (instHAdd.hAdd (instHMul.hMul 2 s) (instHMul.hMul 2 l)) 3) →                   Real.instLE.le (instHPow.hPow (instHAdd.hAdd q 1) t)                     (instHMul.hMul                       (ComparisonTree.E                         (instHSub.hSub                           (instHSub.hSub (instHSub.hSub (instHPow.hPow s 2) (instHDiv.hDiv s 2))                             (instHDiv.hDiv (instHMul.hMul 5 l) 2))                           3))                       (instHPow.hPow q a)))",
+      "ComparisonTree.blocks_neg": "∀ {d : Nat} (f : (Fin d → Real) → Real), Eq (ComparisonTree.blockCount (Pi.instNeg.neg f)) (ComparisonTree.blockCount f)",
+      "ComparisonTree.both_card": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {Y S : Finset (Fin d)} {y : Fin d},       SetLike.instMembership.mem Y y →         Disjoint S Y →           Ne (ComparisonTree.marginal T.eval y S)               (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection) →             (∀ (U : Finset (Fin d)),                 Finset.instPartialOrder.lt U S →                   Eq (ComparisonTree.marginal T.eval y U)                     (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection)) →               instLENat.le (instHPow.hPow 2 (instHAdd.hAdd S.card 1))                 (instHPow.hPow (ComparisonTree.both T Y S y).card 2)",
+      "ComparisonTree.both_disjoint": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {Y S R A : Finset (Fin d)} {y v : Fin d},       SetLike.instMembership.mem Y y →         Ne y v →           Disjoint S Y →             Disjoint R Y →               Ne (ComparisonTree.marginal T.eval y S)                   (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection) →                 (∀ (j : Fin d), (ComparisonTree.interactionGraph T.eval).Adj y j → SetLike.instMembership.mem A j) →                   Disjoint A Y →                     Eq (ComparisonTree.marginal T.eval y A)                         (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection) →                       Disjoint (ComparisonTree.both T Y S y) (ComparisonTree.both T Y R v)",
+      "ComparisonTree.both_separate": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {Y S : Finset (Fin d)} {y : Fin d},       SetLike.instMembership.mem Y y →         Disjoint S Y →           Ne (ComparisonTree.marginal T.eval y S)               (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection) →             ∀ {z : Fin d → Real},               (∀ (j : Fin d), SetLike.instMembership.mem S j → Real.instLT.lt (z y) (z j)) →                 Eq ((ComparisonTree.label T z).fst y)                     (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection) →                   Not (SetLike.instMembership.mem (ComparisonTree.both T Y S y) (ComparisonTree.trace T z))",
+      "ComparisonTree.budget_bound": "∀ {d : Nat} (s r : Nat),   instLENat.le 6 d →     instLTNat.lt (instHAdd.hAdd (instHMul.hMul 5 s) (instHPow.hPow 10 s)) d →       instLENat.le r d →         Real.instLE.le           (instHAdd.hAdd (instHMul.hMul r (instHPow.hPow 32 (instHAdd.hAdd s 1)))               (instHPow.hPow 80 (instHAdd.hAdd s 1))).cast           (instHMul.hMul 48 (instHPow.hPow d.cast (Real.logb 10 320)))",
+      "ComparisonTree.card_of_edges": "∀ {d c : Nat} (G : SimpleGraph (Fin d)) (b : Fin d → Fin c),   Function.Surjective b → (∀ (i j : Fin d), G.Adj i j → Eq (b i) (b j)) → instLENat.le c (Nat.card G.ConnectedComponent)",
+      "ComparisonTree.central_sq": "∀ (n : Nat),   instLENat.le (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 n) 1) (instHPow.hPow n.centralBinom 2))     (instHPow.hPow (instHPow.hPow 2 (instHMul.hMul 2 n)) 2)",
+      "ComparisonTree.certificate": "∀ {d : Nat} {r : Fin d → Real} {p : Fin d → Fin d} (T : ComparisonTree.CTree d),   ComparisonTree.Refines p r →     ∀ (z : Fin d → Real) (C : Finset (List Bool)),       (∀ (x : Fin d → Real), ComparisonTree.region r p z x → SetLike.instMembership.mem C (ComparisonTree.trace T x)) →         Exists fun q =>           Exists fun w =>             And (ComparisonTree.Refines p q)               (And (ComparisonTree.Refines q r)                 (And                   (instLENat.le                     (instHPow.hPow 2 (instHSub.hSub (ComparisonTree.countBlocks p) (ComparisonTree.countBlocks q)))                     C.card)                   (And (∀ (x : Fin d → Real), ComparisonTree.region r q w x → ComparisonTree.region r p z x)                     (∀ (x y : Fin d → Real),                       ComparisonTree.region r q w x →                         ComparisonTree.region r q w y → Eq (ComparisonTree.trace T x) (ComparisonTree.trace T y)))))",
+      "ComparisonTree.certified_cube": "∀ {d : Nat} {r : Fin d → Real} {p : Fin d → Fin d} {T : ComparisonTree.CTree d},   Continuous T.eval →     ComparisonTree.Refines p r →       ∀ (z : Fin d → Real),         (∀ (x y : Fin d → Real),             ComparisonTree.region r p z x →               ComparisonTree.region r p z y → Eq (ComparisonTree.trace T x) (ComparisonTree.trace T y)) →           Exists fun w =>             ∀ (A : Finset (Fin d)),               (∀ (i j : Fin d),                   Real.instLT.lt (r i) (r j) → SetLike.instMembership.mem A i → SetLike.instMembership.mem A j) →                 (∀ (i j : Fin d), Eq (p i) (p j) → SetLike.instMembership.mem A i → SetLike.instMembership.mem A j) →                   Eq (ComparisonTree.cube T.eval A) (A.sum fun i => w i)",
+      "ComparisonTree.choose_sq": "∀ (s b : Nat), instLENat.le (instHMul.hMul s (instHPow.hPow (s.choose b) 2)) (instHPow.hPow (instHPow.hPow 2 s) 2)",
+      "ComparisonTree.collapsed_two": "∀ {d : Nat} {A B : Finset (Fin d)} {q : Fin d → Fin d},   Disjoint A B →     (∀ (i : Fin d), SetLike.instMembership.mem A i → ∀ (j : Fin d), SetLike.instMembership.mem A j → Eq (q i) (q j)) →       (∀ (i : Fin d), SetLike.instMembership.mem B i → ∀ (j : Fin d), SetLike.instMembership.mem B j → Eq (q i) (q j)) →         instLENat.le (instHSub.hSub (instHAdd.hAdd A.card B.card) 2) (instHSub.hSub d (ComparisonTree.countBlocks q))",
+      "ComparisonTree.common_add": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {x y p q : Fin d → Real},       Eq (ComparisonTree.trace T x) (ComparisonTree.trace T y) →         (∀ (i j : Fin d), Real.instLE.le (x i) (x j) → Real.instLE.le (p i) (p j)) →           (∀ (i j : Fin d), Real.instLE.le (y i) (y j) → Real.instLE.le (q i) (q j)) →             Eq (instHAdd.hAdd (T.eval (instHAdd.hAdd p q)) (T.eval 0)) (instHAdd.hAdd (T.eval p) (T.eval q))",
+      "ComparisonTree.component_attainment": "∀ (d : Nat),   instLENat.le 2 d →     ∀ (c : Nat),       instLENat.le 1 c →         instLENat.le c d →           And             (Exists fun T =>               And (Continuous T.eval)                 (And (ConvexOn Real Set.univ T.eval)                   (And (Eq (ComparisonTree.blockCount T.eval) c) (Eq T.leaves (instHPow.hPow 2 (instHSub.hSub d c))))))             (Exists fun T =>               And (Continuous T.eval)                 (And (ConcaveOn Real Set.univ T.eval)                   (And (Eq (ComparisonTree.blockCount T.eval) c) (Eq T.leaves (instHPow.hPow 2 (instHSub.hSub d c))))))",
+      "ComparisonTree.component_bound": "∀ (d : Nat),   instLENat.le 2 d →     ∀ (T : ComparisonTree.CTree d),       Continuous T.eval →         Or (ConvexOn Real Set.univ T.eval) (ConcaveOn Real Set.univ T.eval) →           And             (instLENat.le               (instHPow.hPow 2 (instHSub.hSub d (Nat.card (ComparisonTree.interactionGraph T.eval).ConnectedComponent)))               T.leaves)             (instLENat.le (instHPow.hPow 2 (instHSub.hSub d (ComparisonTree.blockCount T.eval))) T.leaves)",
+      "ComparisonTree.components_blocks": "∀ (d : Nat),   instLENat.le 2 d →     ∀ (T : ComparisonTree.CTree d),       Continuous T.eval →         And           (Eq (ComparisonTree.blockCount T.eval) (Nat.card (ComparisonTree.interactionGraph T.eval).ConnectedComponent))           (And (Iff (Not (ComparisonTree.Separable T.eval)) (ComparisonTree.interactionGraph T.eval).Connected)             (Iff (Not (ComparisonTree.Separable T.eval)) (Eq (ComparisonTree.blockCount T.eval) 1)))",
+      "ComparisonTree.cone_bounds": "∀ (d t N : Nat),   instLENat.le 2 t →     instLTNat.lt t d →       instLENat.le 1 N →         ∀ (A B Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (T : ComparisonTree.CTree d),           Continuous T.eval →             Eq T.eval (ComparisonTree.gated t A B Y hg) →               And                 (instLENat.le                   (Finset.univ.sum fun a =>                     instHMul.hMul (instHPow.hPow 2 (instHSub.hSub (Y a).card 1))                       (instHPow.hPow 2 (instHSub.hSub (instHAdd.hAdd (A a).card (B a).card) 2)))                   T.leaves)                 (Real.instLE.le (instHMul.hMul (2 / 9) (instHPow.hPow (instHSub.hSub d.cast t.cast) 2)) T.leaves.cast)",
+      "ComparisonTree.cone_ineq": "∀ (s b q : Nat),   instLENat.le 2 s →     instLENat.le b s →       instLENat.le 1 q →         Real.instLE.le (instHMul.hMul (instHPow.hPow q.cast 2) (s.choose b).cast)           (instHMul.hMul (9 / 2)             (instHMul.hMul (instHPow.hPow 2 (instHSub.hSub q 1)) (instHPow.hPow 2 (instHSub.hSub s 2))))",
+      "ComparisonTree.cone_term": "∀ (a b q : Nat),   instLTNat.lt 0 a →     instLTNat.lt 0 b →       instLTNat.lt 0 q →         ∀ (m : Real),           Real.instLE.le (instHMul.hMul (instHMul.hMul 2 m) q.cast)             (instHAdd.hAdd (instHMul.hMul (instHPow.hPow m 2) (ComparisonTree.mass a b))               (instHMul.hMul (9 / 2)                 (instHMul.hMul (instHPow.hPow 2 (instHSub.hSub q 1))                   (instHPow.hPow 2 (instHSub.hSub (instHAdd.hAdd a b) 2)))))",
+      "ComparisonTree.contract_tests": "∀ {d : Nat} (T : ComparisonTree.CTree d) (p : Fin d → Fin d),   Exists fun q =>     And (ComparisonTree.Refines p q)       (And         (instLENat.le (instHAdd.hAdd (ComparisonTree.countBlocks p) 1)           (instHAdd.hAdd (ComparisonTree.countBlocks q) T.leaves))         (∀ (i j : Fin d), ComparisonTree.tested T i j → Eq (q i) (q j)))",
+      "ComparisonTree.convex_concave_minima": "∀ (d : Nat),   instLENat.le 2 d →     And (Eq (ComparisonTree.leastLeaves d (ConvexOn Real Set.univ)) (instHPow.hPow 2 (instHSub.hSub d 1)))       (Eq (ComparisonTree.leastLeaves d (ConcaveOn Real Set.univ)) (instHPow.hPow 2 (instHSub.hSub d 1)))",
+      "ComparisonTree.convex_merge": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     Or (ConvexOn Real Set.univ T.eval) (ConcaveOn Real Set.univ T.eval) →       ∀ (p : Fin d → Fin d),         Exists fun q =>           And (ComparisonTree.Refines p q)             (And               (instLENat.le                 (instHPow.hPow 2 (instHSub.hSub (ComparisonTree.countBlocks p) (ComparisonTree.countBlocks q)))                 T.leaves)               (∀ (i j : Fin d), (ComparisonTree.interactionGraph T.eval).Adj i j → Eq (q i) (q j)))",
+      "ComparisonTree.coord_tree": "∀ {d : Nat} (i : Fin d), Exists fun T => And (Eq T.eval fun x => x i) (Eq T.leaves 1)",
+      "ComparisonTree.count_collapsed": "∀ {d : Nat} {S : Finset (Fin d)} {q : Fin d → Fin d},   (∀ (i : Fin d), SetLike.instMembership.mem S i → ∀ (j : Fin d), SetLike.instMembership.mem S j → Eq (q i) (q j)) →     instLENat.le (ComparisonTree.countBlocks q) (instHAdd.hAdd (instHSub.hSub d S.card) 1)",
+      "ComparisonTree.count_id": "∀ (d : Nat), Eq (ComparisonTree.countBlocks id) d",
+      "ComparisonTree.count_surj": "∀ {d : Nat} (q : Fin d → Fin d), Exists fun b => And (Function.Surjective b) (ComparisonTree.Refines q b)",
+      "ComparisonTree.cube_empty": "∀ {d : Nat} (f : (Fin d → Real) → Real), Eq (ComparisonTree.cube f Finset.instEmptyCollection.emptyCollection) 0",
+      "ComparisonTree.cube_split": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     Or (ConvexOn Real Set.univ T.eval) (ConcaveOn Real Set.univ T.eval) →       ∀ (A : Finset (Fin d)),         Eq (instHAdd.hAdd (ComparisonTree.cube T.eval A) (ComparisonTree.cube T.eval (Finset.booleanAlgebra.compl A)))             (ComparisonTree.cube T.eval Finset.univ) →           ∀ (X : Finset (Fin d)),             Eq (ComparisonTree.cube T.eval X)               (instHAdd.hAdd (ComparisonTree.cube T.eval (Finset.instInter.inter X A))                 (ComparisonTree.cube T.eval (Finset.instInter.inter X (Finset.booleanAlgebra.compl A))))",
+      "ComparisonTree.cube_upper": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ (x : Fin d → Real) (S : Finset (Fin d)),       (∀ (i : Fin d),           SetLike.instMembership.mem S i → ∀ (j : Fin d), Real.instLE.le (x i) (x j) → SetLike.instMembership.mem S j) →         Eq (ComparisonTree.cube T.eval S) (S.sum fun i => (ComparisonTree.label T x).fst i)",
+      "ComparisonTree.decomposition_barrier": "∀ (d : Nat),   instLENat.le 2 d →     ∀ (k : Nat),       instLENat.le 1 k →         ∀ (α : Fin k → Real) (T : Fin k → ComparisonTree.CTree d),           (∀ (r : Fin k), Continuous (T r).eval) →             (∀ (r : Fin k), Or (ConvexOn Real Set.univ (T r).eval) (ConcaveOn Real Set.univ (T r).eval)) →               Not (ComparisonTree.Separable fun x => Finset.univ.sum fun r => instHMul.hMul (α r) ((T r).eval x)) →                 And (instLENat.le (instHPow.hPow 2 (instHSub.hSub d 1)) (Finset.univ.prod fun r => (T r).leaves))                   (Exists fun r =>                     Real.instLE.le (instHPow.hPow 2 (instHDiv.hDiv (instHSub.hSub d.cast 1) k.cast)) (T r).leaves.cast)",
+      "ComparisonTree.edges_of_sum": "∀ {d : Nat} {f : (Fin d → Real) → Real} {c : Nat} (b : Fin d → Fin c)   (g : (r : Fin c) → ((Subtype fun i => Eq (b i) r) → Real) → Real),   (∀ (x : Fin d → Real), Eq (f x) (Finset.univ.sum fun r => g r fun i => x i.val)) →     ∀ (i j : Fin d), (ComparisonTree.interactionGraph f).Adj i j → Eq (b i) (b j)",
+      "ComparisonTree.eval_label": "∀ {d : Nat} (T : ComparisonTree.CTree d) (x : Fin d → Real),   Eq (T.eval x)     (instHAdd.hAdd (Finset.univ.sum fun i => instHMul.hMul ((ComparisonTree.label T x).fst i) (x i))       (ComparisonTree.label T x).snd)",
+      "ComparisonTree.eval_weak": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ (x y : Fin d → Real),       (∀ (i j : Fin d), Real.instLE.le (x i) (x j) → Real.instLE.le (y i) (y j)) →         Eq (T.eval y)           (instHAdd.hAdd (Finset.univ.sum fun i => instHMul.hMul ((ComparisonTree.label T x).fst i) (y i))             (ComparisonTree.label T x).snd)",
+      "ComparisonTree.exponent_lt": "Real.instLT.lt (Real.logb 10 320) 2.5052",
+      "ComparisonTree.extremizers": "∀ (d : Nat),   instLENat.le 2 d →     ∀ (f : (Fin d → Real) → Real),       Or (Eq f fun x => Real.instSupSet.sSup (Set.range x)) (Eq f ComparisonTree.pathVariation) →         And           (Exists fun T =>             And (Eq T.eval f)               (And (Continuous T.eval)                 (And (Not (ComparisonTree.Separable T.eval))                   (And (ConvexOn Real Set.univ T.eval) (Eq T.leaves (instHPow.hPow 2 (instHSub.hSub d 1)))))))           (Exists fun T =>             And (Eq T.eval (Pi.instNeg.neg f))               (And (Continuous T.eval)                 (And (Not (ComparisonTree.Separable T.eval))                   (And (ConcaveOn Real Set.univ T.eval) (Eq T.leaves (instHPow.hPow 2 (instHSub.hSub d 1)))))))",
+      "ComparisonTree.forced_test": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval → ∀ (i j : Fin d), (ComparisonTree.interactionGraph T.eval).Adj i j → ComparisonTree.tested T i j",
+      "ComparisonTree.gate_cost": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ (hg : ComparisonTree.DisjointGates t A B Y),       Eq T.eval (ComparisonTree.gated t A B Y hg) →         ∀ (a : Fin N) {P : Finset (Fin d)},           Finset.instPartialOrder.le P (Y a) →             ∀ {y : Fin d},               SetLike.instMembership.mem P y →                 instLENat.le (instHPow.hPow 2 (instHSub.hSub (instHAdd.hAdd (A a).card (B a).card) 2))                   (ComparisonTree.slice T (ComparisonTree.gateLevel t (A a) (B a) P y)).card",
+      "ComparisonTree.gate_count": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)} (hg : ComparisonTree.DisjointGates t A B Y) (a : Fin N)   {P : Finset (Fin d)},   Finset.instPartialOrder.le P (Y a) →     ∀ {x : Fin d → Real} (c : Real),       (∀ (i : Fin d), SetLike.instMembership.mem (A a) i → Eq (x i) (instHAdd.hAdd c 1)) →         (∀ (j : Fin d), SetLike.instMembership.mem (B a) j → Eq (x j) c) →           (∀ (b : Fin N) (y : Fin d),               SetLike.instMembership.mem (Y b) y →                 And (SetLike.instMembership.mem P y → Eq (x y) (instHAdd.hAdd c 1))                   (Not (SetLike.instMembership.mem P y) → Real.instLE.le (x y) c)) →             Eq (ComparisonTree.gated t A B Y hg x) P.card.cast",
+      "ComparisonTree.gate_cut": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)} (hg : ComparisonTree.DisjointGates t A B Y) (a : Fin N)   {P U : Finset (Fin d)},   Finset.instPartialOrder.le P (Y a) →     Finset.instPartialOrder.le U (ComparisonTree.hubs d t) →       Eq (ComparisonTree.gated t A B Y hg (ComparisonTree.bit (Finset.instUnion.union U P)))         (ite (And (Finset.instPartialOrder.le (A a) U) (Disjoint (B a) U)) P.card.cast 0)",
+      "ComparisonTree.gate_disjoint": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ (hg : ComparisonTree.DisjointGates t A B Y),       Eq T.eval (ComparisonTree.gated t A B Y hg) →         ∀ (a b : Fin N) (y z : Fin d) {P R : Finset (Fin d)},           Finset.instPartialOrder.le P (Y a) →             Finset.instPartialOrder.le R (Y b) →               Not (Finset.instPartialOrder.le P R) →                 Disjoint (ComparisonTree.slice T (ComparisonTree.gateLevel t (A a) (B a) P y))                   (ComparisonTree.slice T (ComparisonTree.gateLevel t (A b) (B b) R z))",
+      "ComparisonTree.gate_mass": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)},   ComparisonTree.DisjointGates t A B Y →     Real.instLE.le (Finset.univ.sum fun a => ComparisonTree.mass (A a).card (B a).card) 1",
+      "ComparisonTree.gate_pair": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)} (hg : ComparisonTree.DisjointGates t A B Y) (a : Fin N)   {P R : Finset (Fin d)},   Finset.instPartialOrder.le P (Y a) →     Disjoint (ComparisonTree.hubs d t) R →       Eq         (ComparisonTree.gated t A B Y hg           (instHAdd.hAdd (ComparisonTree.bit (Finset.instUnion.union (A a) P))             (ComparisonTree.bit (Finset.instUnion.union (ComparisonTree.hubs d t) R))))         (Finset.instInter.inter P R).card.cast",
+      "ComparisonTree.gate_sum": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ (hg : ComparisonTree.DisjointGates t A B Y),       Eq T.eval (ComparisonTree.gated t A B Y hg) →         instLENat.le           (Finset.univ.sum fun a =>             instHMul.hMul (instHPow.hPow 2 (instHSub.hSub (Y a).card 1))               (instHPow.hPow 2 (instHSub.hSub (instHAdd.hAdd (A a).card (B a).card) 2)))           T.leaves",
+      "ComparisonTree.gate_zero": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)} (hg : ComparisonTree.DisjointGates t A B Y),   Eq (ComparisonTree.gated t A B Y hg 0) 0",
+      "ComparisonTree.gate_zeros": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)} (hg : ComparisonTree.DisjointGates t A B Y) {x : Fin d → Real},   (∀ (a : Fin N) (y : Fin d),       SetLike.instMembership.mem (Y a) y →         Exists fun j =>           And (SetLike.instMembership.mem (B a) j)             (Or (Real.instLE.le (x y) (x j))               (Exists fun i => And (SetLike.instMembership.mem (A a) i) (Real.instLE.le (x i) (x j))))) →     Eq (ComparisonTree.gated t A B Y hg x) 0",
+      "ComparisonTree.group_count": "∀ {d : Nat},   instLENat.le 6 d →     Exists fun s =>       And (instLTNat.lt (instHMul.hMul 5 (instHAdd.hAdd s 1)) d)         (And           (instLENat.le d (instHAdd.hAdd (instHMul.hMul 5 (instHAdd.hAdd s 1)) (instHPow.hPow 10 (instHAdd.hAdd s 1))))           (instLTNat.lt (instHAdd.hAdd (instHMul.hMul 5 s) (instHPow.hPow 10 s)) d))",
+      "ComparisonTree.half_choose": "∀ (s b : Nat), instLENat.le 2 s → instLENat.le b s → instLENat.le (s.choose b) (instHPow.hPow 2 (instHSub.hSub s 1))",
+      "ComparisonTree.hubA": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)},   ComparisonTree.DisjointGates t A B Y → ∀ (a : Fin N), Finset.instPartialOrder.le (A a) (ComparisonTree.hubs d t)",
+      "ComparisonTree.hubB": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)},   ComparisonTree.DisjointGates t A B Y → ∀ (a : Fin N), Finset.instPartialOrder.le (B a) (ComparisonTree.hubs d t)",
+      "ComparisonTree.hub_private": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)},   ComparisonTree.DisjointGates t A B Y → ∀ (a : Fin N), Disjoint (ComparisonTree.hubs d t) (Y a)",
+      "ComparisonTree.jump_collapse": "∀ {d : Nat} {f : (Fin d → Real) → Real} {r w : Fin d → Real} {q : Fin d → Fin d},   ComparisonTree.Refines q r →     (∀ (U : Finset (Fin d)),         (∀ (i j : Fin d),             Real.instLT.lt (r i) (r j) → SetLike.instMembership.mem U i → SetLike.instMembership.mem U j) →           (∀ (i j : Fin d), Eq (q i) (q j) → SetLike.instMembership.mem U i → SetLike.instMembership.mem U j) →             Eq (ComparisonTree.cube f U) (U.sum fun i => w i)) →       ∀ (c : Real) {C W : Finset (Fin d)},         (∀ (i : Fin d), Iff (SetLike.instMembership.mem C i) (Eq (r i) c)) →           (∀ (i : Fin d), Iff (SetLike.instMembership.mem W i) (Real.instLT.lt c (r i))) →             Ne (instHAdd.hAdd (ComparisonTree.cube f (Finset.instUnion.union W C)) (ComparisonTree.cube f W)) 0 →               (∀ (U : Finset (Fin d)),                   Finset.instPartialOrder.lt U C →                     U.Nonempty → Eq (ComparisonTree.cube f (Finset.instUnion.union W U)) 0) →                 ∀ (i : Fin d),                   SetLike.instMembership.mem C i → ∀ (j : Fin d), SetLike.instMembership.mem C j → Eq (q i) (q j)",
+      "ComparisonTree.kink_difference": "∀ {d : Nat} (f : (Fin d → Real) → Real) (i j k : Fin d) (S : Finset (Fin d)),   And     (Eq (instHSub.hSub (ComparisonTree.kink f i j S) (ComparisonTree.kink f i j (Finset.instInsert.insert k S)))       (instHSub.hSub (ComparisonTree.kink f i k S) (ComparisonTree.kink f i k (Finset.instInsert.insert j S))))     (Eq (instHSub.hSub (ComparisonTree.kink f i k S) (ComparisonTree.kink f i k (Finset.instInsert.insert j S)))       (instHSub.hSub (ComparisonTree.kink f j k S) (ComparisonTree.kink f j k (Finset.instInsert.insert i S))))",
+      "ComparisonTree.label_eq": "∀ {d : Nat} {T : ComparisonTree.CTree d} {x y : Fin d → Real},   Eq (ComparisonTree.trace T x) (ComparisonTree.trace T y) → Eq (ComparisonTree.label T x) (ComparisonTree.label T y)",
+      "ComparisonTree.label_marginal": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ (x : Fin d → Real) (i : Fin d) (S : Finset (Fin d)),       (∀ (j : Fin d), Iff (SetLike.instMembership.mem S j) (Real.instLT.lt (x i) (x j))) →         (∀ (j : Fin d), Eq (x j) (x i) → Eq j i) →           Eq ((ComparisonTree.label T x).fst i) (ComparisonTree.marginal T.eval i S)",
+      "ComparisonTree.lambda_bounds": "∀ (d : Nat),   instLENat.le 2 d →     And       (Real.instLE.le         (instHMul.hMul (instHMul.hMul (instHMul.hMul (1 / 8) d.cast) (instHPow.hPow (Real.logb 2 d.cast) (1 / 4)))           (instHPow.hPow 2 (instHMul.hMul (1 / 2) (Real.logb 2 d.cast).sqrt)))         (ComparisonTree.leastLeaves d fun x => True).cast)       (Real.instLE.le (ComparisonTree.leastLeaves d fun x => True).cast         (instHMul.hMul 48 (instHPow.hPow d.cast (Real.logb 10 320))))",
+      "ComparisonTree.lambda_omega": "∀ (k : Real),   Real.instLT.lt 0 k →     Filter.Tendsto       (fun d =>         instHDiv.hDiv (ComparisonTree.leastLeaves d fun x => True).cast           (instHMul.hMul d.cast (instHPow.hPow (Real.logb 2 d.cast) k)))       Filter.atTop Filter.atTop",
+      "ComparisonTree.lambda_superpolylog": "∀ (d : Nat),   instLENat.le 2 d →     ∀ (T : ComparisonTree.CTree d),       Continuous T.eval →         Not (ComparisonTree.Separable T.eval) →           Real.instLE.le             (instHMul.hMul (instHMul.hMul (instHMul.hMul (1 / 8) d.cast) (instHPow.hPow (Real.logb 2 d.cast) (1 / 4)))               (instHPow.hPow 2 (instHMul.hMul (1 / 2) (Real.logb 2 d.cast).sqrt)))             T.leaves.cast",
+      "ComparisonTree.large_cost": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {Y : Finset (Fin d)},       (∀ (y : Fin d), SetLike.instMembership.mem Y y → Disjoint (ComparisonTree.nbr T y) Y) →         ∀ (S : Fin d → Finset (Fin d)),           (∀ (y : Fin d), Finset.instPartialOrder.le (S y) (ComparisonTree.nbr T y)) →             (∀ (y : Fin d),                 Ne (ComparisonTree.marginal T.eval y (S y))                   (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection)) →               (∀ (y : Fin d) (U : Finset (Fin d)),                   Finset.instPartialOrder.lt U (S y) →                     Eq (ComparisonTree.marginal T.eval y U)                       (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection)) →                 (∀ (y : Fin d),                     SetLike.instMembership.mem Y y →                       Eq (ComparisonTree.marginal T.eval y (ComparisonTree.nbr T y))                         (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection)) →                   ∀ {s l D : Real},                     Eq (ComparisonTree.E (instHSub.hSub (instHDiv.hDiv (instHAdd.hAdd s l) 2) 1)) D →                       (∀ (y : Fin d),                           SetLike.instMembership.mem Y y →                             Real.instLE.le (instHSub.hSub (instHAdd.hAdd (instHMul.hMul 2 s) (instHMul.hMul 2 l)) 3)                               (S y).card.cast) →                         Real.instLE.le (instHMul.hMul Y.card.cast (instHMul.hMul 2 (instHPow.hPow D 2))) T.leaves.cast",
+      "ComparisonTree.large_estimate": "∀ {s l D : Real},   Eq (ComparisonTree.E (instHSub.hSub (instHDiv.hDiv (instHAdd.hAdd s l) 2) 1)) D →     ∀ {a n : Nat},       Real.instLE.le (instHSub.hSub (instHAdd.hAdd (instHMul.hMul 2 s) (instHMul.hMul 2 l)) 3) a.cast →         instLENat.le (instHPow.hPow 2 (instHAdd.hAdd a 1)) (instHPow.hPow n 2) →           Real.instLE.le (instHMul.hMul 2 (instHPow.hPow D 2)) n.cast",
+      "ComparisonTree.least_lower": "∀ {d : Nat},   instLENat.le 2 d →     Real.instLE.le       (instHMul.hMul (instHMul.hMul (instHMul.hMul (1 / 8) d.cast) (instHPow.hPow (Real.logb 2 d.cast) (1 / 4)))         (instHPow.hPow 2 (instHMul.hMul (1 / 2) (Real.logb 2 d.cast).sqrt)))       (ComparisonTree.leastLeaves d fun x => True).cast",
+      "ComparisonTree.level_low": "∀ {d : Nat} {Y S : Finset (Fin d)} {y i : Fin d},   SetLike.instMembership.mem Y i →     Ne i y →       Disjoint S Y →         ∀ {a : Real},           Real.instLT.lt 0 a →             ∀ {x : Fin d → Real},               (∀ (i j : Fin d),                   Real.instLT.lt (ComparisonTree.level Y S y a i) (ComparisonTree.level Y S y a j) →                     Real.instLT.lt (x i) (x j)) →                 And (∀ (j : Fin d), Not (SetLike.instMembership.mem Y j) → Real.instLT.lt (x i) (x j))                   (∀ (j : Fin d), Eq (x j) (x i) → Eq j i)",
+      "ComparisonTree.level_upper": "∀ {d : Nat} {Y S : Finset (Fin d)} {y : Fin d},   Not (SetLike.instMembership.mem S y) →     ∀ {x : Fin d → Real},       (∀ (i j : Fin d),           Real.instLT.lt (ComparisonTree.level Y S y 1 i) (ComparisonTree.level Y S y 1 j) →             Real.instLT.lt (x i) (x j)) →         ∀ {T : ComparisonTree.CTree d},           Continuous T.eval → Eq ((ComparisonTree.label T x).fst y) (ComparisonTree.marginal T.eval y S)",
+      "ComparisonTree.linear_bound": "∀ {d : Nat},   instLENat.le 2 d →     ∀ (T : ComparisonTree.CTree d), Continuous T.eval → Not (ComparisonTree.Separable T.eval) → instLENat.le d T.leaves",
+      "ComparisonTree.log_estimate": "∀ {s l : Real},   Real.instLE.le 4 s → Eq (ComparisonTree.E l) s → And (Real.instLE.le 2 l) (Real.instLE.le l (instHDiv.hDiv s 2))",
+      "ComparisonTree.lower_large": "∀ {d : Nat} {T : ComparisonTree.CTree d},   instLENat.le 2 d →     Continuous T.eval →       Not (ComparisonTree.Separable T.eval) →         ∀ {s l D : Real},           Real.instLE.le 4 s →             Eq (ComparisonTree.E l) s →               Eq (ComparisonTree.E (instHSub.hSub (instHDiv.hDiv (instHAdd.hAdd s l) 2) 1)) D →                 Eq (ComparisonTree.E (instHPow.hPow s 2)) d.cast →                   Real.instLE.le (instHDiv.hDiv (instHMul.hMul d.cast D) 4) T.leaves.cast",
+      "ComparisonTree.marginal_local": "∀ {d : Nat} {f : (Fin d → Real) → Real} (i : Fin d) (A S : Finset (Fin d)),   (∀ (j : Fin d), (ComparisonTree.interactionGraph f).Adj i j → SetLike.instMembership.mem A j) →     Not (SetLike.instMembership.mem S i) →       Eq (ComparisonTree.marginal f i S) (ComparisonTree.marginal f i (Finset.instInter.inter S A))",
+      "ComparisonTree.mass_average": "∀ {d : Nat} (A B V : Finset (Fin d)),   A.Nonempty →     Disjoint A B →       Finset.instPartialOrder.le (Finset.instUnion.union A B) V →         Eq (V.sum fun i => ite (Not (SetLike.instMembership.mem B i)) (ComparisonTree.mass (A.erase i).card B.card) 0)           (instHMul.hMul V.card.cast (ComparisonTree.mass A.card B.card))",
+      "ComparisonTree.mass_step": "∀ (a b : Nat),   Eq (instHMul.hMul (instHAdd.hAdd a.cast 1) (ComparisonTree.mass a b))     (instHMul.hMul (instHAdd.hAdd (instHAdd.hAdd a.cast 1) b.cast) (ComparisonTree.mass (instHAdd.hAdd a 1) b))",
+      "ComparisonTree.max_full": "∀ {d : Nat},   instLENat.le 2 d →     Exists fun T =>       And (Eq T.eval fun x => Real.instSupSet.sSup (Set.range x))         (And (Continuous T.eval)           (And (Not (ComparisonTree.Separable T.eval))             (And (ConvexOn Real Set.univ T.eval) (Eq T.leaves (instHPow.hPow 2 (instHSub.hSub d 1))))))",
+      "ComparisonTree.maximum_blocks_le": "∀ {d : Nat} (S : Finset (Fin d)) (hS : S.Nonempty),   instLENat.le (ComparisonTree.blockCount fun x => S.sup' hS x) (instHAdd.hAdd (instHSub.hSub d S.card) 1)",
+      "ComparisonTree.maximum_edge": "∀ {d : Nat} (S : Finset (Fin d)) (hS : S.Nonempty) (i j : Fin d),   SetLike.instMembership.mem S i →     SetLike.instMembership.mem S j → Ne i j → (ComparisonTree.interactionGraph fun x => S.sup' hS x).Adj i j",
+      "ComparisonTree.maximum_properties": "∀ {d : Nat} (S : Finset (Fin d)) (hS : S.Nonempty),   And (Continuous fun x => S.sup' hS x) (ConvexOn Real Set.univ fun x => S.sup' hS x)",
+      "ComparisonTree.maximum_tree": "∀ {d : Nat} (S : Finset (Fin d)) (hS : S.Nonempty),   Exists fun T => And (Eq T.eval fun x => S.sup' hS x) (Eq T.leaves (instHPow.hPow 2 (instHSub.hSub S.card 1)))",
+      "ComparisonTree.mem_nbr": "∀ {d : Nat} {T : ComparisonTree.CTree d} {i j : Fin d},   Iff (SetLike.instMembership.mem (ComparisonTree.nbr T i) j) (ComparisonTree.tested T i j)",
+      "ComparisonTree.merge": "∀ {d : Nat} {r : Fin d → Real} {p : Fin d → Fin d},   ComparisonTree.Refines p r →     ∀ (z : Fin d → Real) (i j : Fin d),       Eq (r i) (r j) →         Ne (p i) (p j) →           Exists fun q =>             Exists fun w =>               And (ComparisonTree.Refines p q)                 (And (ComparisonTree.Refines q r)                   (And (instLENat.le (ComparisonTree.countBlocks p) (instHAdd.hAdd (ComparisonTree.countBlocks q) 1))                     (∀ (x : Fin d → Real),                       ComparisonTree.region r q w x →                         And (ComparisonTree.region r p z x) (Real.instLT.lt (x i) (x j)))))",
+      "ComparisonTree.midpoint_cube": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ (A B : Finset (Fin d)),       Eq         (instHMul.hMul 2           (T.eval             (instHAdd.hAdd (instHSMul.hSMul (1 / 2) (ComparisonTree.bit A))               (instHSMul.hSMul (1 / 2) (ComparisonTree.bit B)))))         (instHAdd.hAdd (T.eval (ComparisonTree.bit (Finset.instUnion.union A B)))           (T.eval (ComparisonTree.bit (Finset.instInter.inter A B))))",
+      "ComparisonTree.minimal_collapse": "∀ {d : Nat} {f : (Fin d → Real) → Real} {S : Finset (Fin d)} {y : Fin d} {q : Fin d → Fin d} {w : Fin d → Real},   Ne (ComparisonTree.marginal f y S) (ComparisonTree.marginal f y Finset.instEmptyCollection.emptyCollection) →     (∀ (U : Finset (Fin d)),         Finset.instPartialOrder.lt U S →           Eq (ComparisonTree.marginal f y U) (ComparisonTree.marginal f y Finset.instEmptyCollection.emptyCollection)) →       (∀ (U : Finset (Fin d)),           Finset.instPartialOrder.le U S →             (∀ (i j : Fin d), Eq (q i) (q j) → SetLike.instMembership.mem U i → SetLike.instMembership.mem U j) →               Eq (ComparisonTree.marginal f y U)                 (instHAdd.hAdd (ComparisonTree.marginal f y Finset.instEmptyCollection.emptyCollection)                   (U.sum fun i => w i))) →         (∀ (i j : Fin d), Eq (q i) (q j) → SetLike.instMembership.mem S i → SetLike.instMembership.mem S j) →           ∀ (i : Fin d), SetLike.instMembership.mem S i → ∀ (j : Fin d), SetLike.instMembership.mem S j → Eq (q i) (q j)",
+      "ComparisonTree.minimal_product": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {S : Finset (Fin d)} {y : Fin d},       Not (SetLike.instMembership.mem S y) →         Ne (ComparisonTree.marginal T.eval y S)             (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection) →           (∀ (U : Finset (Fin d)),               Finset.instPartialOrder.lt U S →                 Eq (ComparisonTree.marginal T.eval y U)                   (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection)) →             ∀ (r s : Fin d → Real),               ComparisonTree.Refines r s →                 ComparisonTree.Refines s r →                   (∀ (i : Fin d), SetLike.instMembership.mem S i → ∀ (j : Fin d), Real.instLE.le (r j) (r i)) →                     (∀ (i : Fin d),                         SetLike.instMembership.mem S i → ∀ (j : Fin d), Ne j y → Real.instLE.le (s j) (s i)) →                       (∀ (i : Fin d), Ne i y → Real.instLT.lt (s i) (s y)) →                         (∀ (i j : Fin d),                             Eq (r i) (r j) → SetLike.instMembership.mem S i → SetLike.instMembership.mem S j) →                           instLENat.le (instHPow.hPow 2 (instHSub.hSub S.card 1))                             (instHMul.hMul (ComparisonTree.slice T r).card (ComparisonTree.slice T s).card)",
+      "ComparisonTree.minimum_of_attainment": "∀ (d : Nat),   instLENat.le 2 d →     ∀ (P : ((Fin d → Real) → Real) → Prop),       (∀ (f : (Fin d → Real) → Real), P f → Or (ConvexOn Real Set.univ f) (ConcaveOn Real Set.univ f)) →         (Exists fun T =>             And (Continuous T.eval)               (And (P T.eval)                 (And (Eq (ComparisonTree.blockCount T.eval) 1) (Eq T.leaves (instHPow.hPow 2 (instHSub.hSub d 1)))))) →           Eq (ComparisonTree.leastLeaves d P) (instHPow.hPow 2 (instHSub.hSub d 1))",
+      "ComparisonTree.mixed_path": "∀ {d : Nat} {T : ComparisonTree.CTree d} {x z u : Fin d → Real},   Eq (ComparisonTree.trace T x) (ComparisonTree.trace T z) →     (∀ (i j : Fin d),         Or (Iff (Real.instLT.lt (u i) (u j)) (Real.instLT.lt (x i) (x j)))           (Iff (Real.instLT.lt (u i) (u j)) (Real.instLT.lt (z i) (z j)))) →       Eq (ComparisonTree.trace T u) (ComparisonTree.trace T x)",
+      "ComparisonTree.nbr_count": "∀ {d : Nat} (T : ComparisonTree.CTree d),   instLENat.le (instHAdd.hAdd (Finset.univ.sum fun i => (ComparisonTree.nbr T i).card) 2) (instHMul.hMul 2 T.leaves)",
+      "ComparisonTree.nbr_irrefl": "∀ {d : Nat} (T : ComparisonTree.CTree d) (i : Fin d), Not (SetLike.instMembership.mem (ComparisonTree.nbr T i) i)",
+      "ComparisonTree.negate_tree": "∀ {d : Nat} (T : ComparisonTree.CTree d), Exists fun U => And (Eq U.eval (Pi.instNeg.neg T.eval)) (Eq U.leaves T.leaves)",
+      "ComparisonTree.no_cross": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     Or (ConvexOn Real Set.univ T.eval) (ConcaveOn Real Set.univ T.eval) →       ∀ (A : Finset (Fin d)),         Eq (instHAdd.hAdd (ComparisonTree.cube T.eval A) (ComparisonTree.cube T.eval (Finset.booleanAlgebra.compl A)))             (ComparisonTree.cube T.eval Finset.univ) →           ∀ {i j : Fin d},             SetLike.instMembership.mem A i →               Not (SetLike.instMembership.mem A j) → Not ((ComparisonTree.interactionGraph T.eval).Adj i j)",
+      "ComparisonTree.nonseparable_iff_one_block": "∀ (d : Nat),   instLENat.le 2 d →     ∀ (f : (Fin d → Real) → Real), Iff (Not (ComparisonTree.Separable f)) (Eq (ComparisonTree.blockCount f) 1)",
+      "ComparisonTree.one_size": "∀ {d : Nat}, instLENat.le 1 d → ∀ (f : (Fin d → Real) → Real), Set.instMembership.mem (ComparisonTree.sizes f) 1",
+      "ComparisonTree.paths_exponent": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {Y X : Finset (Fin d)},       (∀ (y : Fin d), SetLike.instMembership.mem Y y → Disjoint (ComparisonTree.nbr T y) Y) →         (∀ (y : Fin d),             SetLike.instMembership.mem Y y →               Ne (ComparisonTree.marginal T.eval y (Finset.instInter.inter X (ComparisonTree.nbr T y)))                 (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection)) →           ∀ {m : Real}, Real.instLE.le T.leaves.cast (instHPow.hPow 2 m) → Real.instLE.le Y.card.cast m",
+      "ComparisonTree.paths_le": "∀ {d : Nat} (T : ComparisonTree.CTree d), instLENat.le (ComparisonTree.paths T).card T.leaves",
+      "ComparisonTree.plan_budget": "∀ {d : Nat} (h : Fin 5 → Fin d) (p : (Fin d → Real) → Prop) (f : (Fin d → Real) → Real)   (c : ComparisonTree.Five.Result → Nat) (P : ComparisonTree.Five.Plan),   (∀ (o : ComparisonTree.Five.Result),       ComparisonTree.Budget (fun x => And (p x) (Eq (ComparisonTree.Five.run (Function.comp x h) P) o)) (c o) f) →     ComparisonTree.Budget p (ComparisonTree.Five.price c P) f",
+      "ComparisonTree.polynomial_construction": "∀ (d : Nat),   instLENat.le 2 d →     Exists fun T =>       And (Continuous T.eval)         (And (Not (ComparisonTree.Separable T.eval))           (And (Real.instLE.le T.leaves.cast (instHMul.hMul 48 (instHPow.hPow d.cast (Real.logb 10 320))))             (Real.instLT.lt (instHMul.hMul 48 (instHPow.hPow d.cast (Real.logb 10 320)))               (instHMul.hMul 48 (instHPow.hPow d.cast 2.5052)))))",
+      "ComparisonTree.private_card": "∀ {d N t : Nat} {A B Y : Fin N → Finset (Fin d)},   instLTNat.lt t d → ComparisonTree.DisjointGates t A B Y → Eq (Finset.univ.sum fun a => (Y a).card) (instHSub.hSub d t)",
+      "ComparisonTree.private_sq": "∀ (q : Nat),   instLENat.le 1 q →     instLENat.le (instHMul.hMul 4 (instHPow.hPow q 2)) (instHMul.hMul 9 (instHPow.hPow 2 (instHSub.hSub q 1)))",
+      "ComparisonTree.raw_budget": "∀ {d : Nat} (s : Nat),   instLENat.le 6 d →     instLTNat.lt (instHAdd.hAdd (instHMul.hMul 5 s) (instHPow.hPow 10 s)) d →       instLENat.le (instHPow.hPow 80 (instHAdd.hAdd s 1)) (instHMul.hMul (instHMul.hMul 16 d) (instHPow.hPow 32 s))",
+      "ComparisonTree.refine_order": "∀ {d : Nat} (x y : Fin d → Real),   Filter.Eventually     (fun t =>       ∀ (i j : Fin d),         Iff (Real.instLT.lt (instHAdd.hAdd (x i) (instHMul.hMul t (y i))) (instHAdd.hAdd (x j) (instHMul.hMul t (y j))))           (Or (Real.instLT.lt (x i) (x j)) (And (Eq (x i) (x j)) (Real.instLT.lt (y i) (y j)))))     (nhdsWithin 0 (Set.Ioi 0))",
+      "ComparisonTree.refine_trace": "∀ {d : Nat} (T : ComparisonTree.CTree d) (x p : Fin d → Real),   (∀ (i j : Fin d), Real.instLE.le (x i) (x j) → Real.instLE.le (p i) (p j)) →     Filter.Eventually       (fun t =>         Eq (ComparisonTree.trace T fun i => instHAdd.hAdd (p i) (instHMul.hMul t (x i))) (ComparisonTree.trace T x))       (nhdsWithin 0 (Set.Ioi 0))",
+      "ComparisonTree.region_exists": "∀ {d : Nat} {r : Fin d → Real} {p : Fin d → Fin d},   ComparisonTree.Refines p r → ∀ (z : Fin d → Real), Exists fun x => ComparisonTree.region r p z x",
+      "ComparisonTree.representation": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ (x : Fin d → Real),       Eq (T.eval x)         (instHAdd.hAdd           (Finset.univ.sum fun i => instHMul.hMul (ComparisonTree.marginal T.eval i (ComparisonTree.above x i)) (x i))           (T.eval 0))",
+      "ComparisonTree.sep_of_local": "∀ {d : Nat} (f : (Fin d → Real) → Real) (A : Finset (Fin d)),   A.Nonempty →     (Finset.booleanAlgebra.compl A).Nonempty →       ∀ (g h : (Fin d → Real) → Real),         (∀ (x y : Fin d → Real), (∀ (i : Fin d), SetLike.instMembership.mem A i → Eq (x i) (y i)) → Eq (g x) (g y)) →           (∀ (x y : Fin d → Real),               (∀ (i : Fin d), SetLike.instMembership.mem (Finset.booleanAlgebra.compl A) i → Eq (x i) (y i)) →                 Eq (h x) (h y)) →             (∀ (x : Fin d → Real), Eq (f x) (instHAdd.hAdd (g x) (h x))) → ComparisonTree.Separable f",
+      "ComparisonTree.sep_of_size": "∀ {d : Nat} {f : (Fin d → Real) → Real} {c : Nat},   instLENat.le 2 c → Set.instMembership.mem (ComparisonTree.sizes f) c → ComparisonTree.Separable f",
+      "ComparisonTree.sep_two": "∀ {d : Nat} {f : (Fin d → Real) → Real}, ComparisonTree.Separable f → Set.instMembership.mem (ComparisonTree.sizes f) 2",
+      "ComparisonTree.signed_submodular": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     Or (ConvexOn Real Set.univ T.eval) (ConcaveOn Real Set.univ T.eval) →       Exists fun s =>         And (Ne s 0)           (∀ (A B : Finset (Fin d)),             Real.instLE.le               (instHAdd.hAdd (instHMul.hMul s (ComparisonTree.cube T.eval (Finset.instUnion.union A B)))                 (instHMul.hMul s (ComparisonTree.cube T.eval (Finset.instInter.inter A B))))               (instHAdd.hAdd (instHMul.hMul s (ComparisonTree.cube T.eval A))                 (instHMul.hMul s (ComparisonTree.cube T.eval B))))",
+      "ComparisonTree.simultaneous_merge": "∀ {d k : Nat} (T : Fin k → ComparisonTree.CTree d),   (∀ (r : Fin k), Continuous (T r).eval) →     (∀ (r : Fin k), Or (ConvexOn Real Set.univ (T r).eval) (ConcaveOn Real Set.univ (T r).eval)) →       ∀ (S : Finset (Fin k)),         Exists fun q =>           And             (instLENat.le (instHPow.hPow 2 (instHSub.hSub d (ComparisonTree.countBlocks q)))               (S.prod fun r => (T r).leaves))             (∀ (r : Fin k),               SetLike.instMembership.mem S r →                 ∀ (i j : Fin d), (ComparisonTree.interactionGraph (T r).eval).Adj i j → Eq (q i) (q j))",
+      "ComparisonTree.single_private_bound": "∀ (d t N : Nat),   instLENat.le 2 t →     instLTNat.lt t d →       instLENat.le 4 N →         ∀ (A B Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y),           (∀ (a : Fin N), Eq (Y a).card 1) →             ∀ (T : ComparisonTree.CTree d),               Continuous T.eval →                 Eq T.eval (ComparisonTree.gated t A B Y hg) →                   And (Eq N (instHSub.hSub d t))                     (Real.instLE.le                       (instHMul.hMul (instHMul.hMul (1 / 16) (instHPow.hPow N.cast 2))                         (Real.logb 2 (instHDiv.hDiv N.cast 2)).sqrt)                       T.leaves.cast)",
+      "ComparisonTree.single_term": "∀ (a b : Nat),   instLTNat.lt 0 a →     instLTNat.lt 0 b →       ∀ {m : Real},         Real.instLT.lt 0 m →           Real.instLE.le m ((instHAdd.hAdd a b).choose b).cast →             Real.instLE.le (instHMul.hMul m (Real.logb 2 m).sqrt)               (instHMul.hMul 4 (instHPow.hPow 2 (instHSub.hSub (instHAdd.hAdd a b) 2)))",
+      "ComparisonTree.size_of_edges": "∀ {d : Nat} {T : ComparisonTree.CTree d} {c : Nat},   instLENat.le 1 d →     Continuous T.eval →       ∀ (b : Fin d → Fin c),         Function.Surjective b →           (∀ (i j : Fin d), (ComparisonTree.interactionGraph T.eval).Adj i j → Eq (b i) (b j)) →             Set.instMembership.mem (ComparisonTree.sizes T.eval) c",
+      "ComparisonTree.size_of_local": "∀ {d c : Nat},   instLENat.le 1 c →     ∀ (b : Fin d → Fin c),       Function.Surjective b →         ∀ (g : Fin c → (Fin d → Real) → Real),           (∀ (r : Fin c) (x y : Fin d → Real), (∀ (i : Fin d), Eq (b i) r → Eq (x i) (y i)) → Eq (g r x) (g r y)) →             ∀ (f : (Fin d → Real) → Real),               (∀ (x : Fin d → Real), Eq (f x) (Finset.univ.sum fun r => g r x)) →                 Set.instMembership.mem (ComparisonTree.sizes f) c",
+      "ComparisonTree.size_of_sum": "∀ {d k c : Nat},   instLENat.le 1 d →     ∀ (α : Fin k → Real) (T : Fin k → ComparisonTree.CTree d),       (∀ (r : Fin k), Continuous (T r).eval) →         ∀ (b : Fin d → Fin c),           Function.Surjective b →             (∀ (r : Fin k) (i j : Fin d), (ComparisonTree.interactionGraph (T r).eval).Adj i j → Eq (b i) (b j)) →               Set.instMembership.mem                 (ComparisonTree.sizes fun x => Finset.univ.sum fun r => instHMul.hMul (α r) ((T r).eval x)) c",
+      "ComparisonTree.sizes_bdd": "∀ {d : Nat} (f : (Fin d → Real) → Real), BddAbove (ComparisonTree.sizes f)",
+      "ComparisonTree.sizes_neg": "∀ {d : Nat} {f : (Fin d → Real) → Real} {c : Nat},   Set.instMembership.mem (ComparisonTree.sizes f) c → Set.instMembership.mem (ComparisonTree.sizes (Pi.instNeg.neg f)) c",
+      "ComparisonTree.slice_certificate": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {p : Fin d → Fin d} {r : Fin d → Real},       ComparisonTree.Refines p r →         Exists fun q =>           And (ComparisonTree.Refines p q)             (And (ComparisonTree.Refines q r)               (And                 (instLENat.le                   (instHPow.hPow 2 (instHSub.hSub (ComparisonTree.countBlocks p) (ComparisonTree.countBlocks q)))                   (ComparisonTree.slice T r).card)                 (Exists fun w =>                   ∀ (A : Finset (Fin d)),                     (∀ (i j : Fin d),                         Real.instLT.lt (r i) (r j) → SetLike.instMembership.mem A i → SetLike.instMembership.mem A j) →                       (∀ (i j : Fin d),                           Eq (q i) (q j) → SetLike.instMembership.mem A i → SetLike.instMembership.mem A j) →                         Eq (ComparisonTree.cube T.eval A) (A.sum fun i => w i))))",
+      "ComparisonTree.slice_mem": "∀ {d : Nat} (T : ComparisonTree.CTree d) (r x : Fin d → Real),   (∀ (i j : Fin d), Real.instLT.lt (r i) (r j) → Real.instLT.lt (x i) (x j)) →     SetLike.instMembership.mem (ComparisonTree.slice T r) (ComparisonTree.trace T x)",
+      "ComparisonTree.sparse": "∀ {d : Nat} {T : ComparisonTree.CTree d} {D : Real},   Real.instLT.lt 0 D →     Real.instLT.lt T.leaves.cast (instHDiv.hDiv (instHMul.hMul d.cast D) 4) →       Exists fun Y =>         And (Real.instLE.le d.cast (instHMul.hMul (instHMul.hMul 2 (instHAdd.hAdd D 1)) Y.card.cast))           (∀ (y : Fin d),             SetLike.instMembership.mem Y y →               And (Real.instLE.le (ComparisonTree.nbr T y).card.cast D) (Disjoint (ComparisonTree.nbr T y) Y))",
+      "ComparisonTree.tested_symm": "∀ {d : Nat} (T : ComparisonTree.CTree d) (i j : Fin d), ComparisonTree.tested T i j → ComparisonTree.tested T j i",
+      "ComparisonTree.top_separate": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {S : Finset (Fin d)} {y : Fin d},       Not (SetLike.instMembership.mem S y) →         Ne (ComparisonTree.marginal T.eval y S)             (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection) →           ∀ {x z : Fin d → Real},             (∀ (i : Fin d), Ne i y → Real.instLT.lt (x i) (x y)) →               (∀ (i : Fin d),                   SetLike.instMembership.mem S i →                     ∀ (j : Fin d), Ne j y → Not (SetLike.instMembership.mem S j) → Real.instLT.lt (x j) (x i)) →                 (∀ (i : Fin d), SetLike.instMembership.mem S i → Real.instLT.lt (z y) (z i)) →                   Ne (ComparisonTree.trace T x) (ComparisonTree.trace T z)",
+      "ComparisonTree.trace_add": "∀ {d : Nat} {T : ComparisonTree.CTree d} {x y : Fin d → Real},   Eq (ComparisonTree.trace T x) (ComparisonTree.trace T y) →     Eq (ComparisonTree.trace T (instHAdd.hAdd x y)) (ComparisonTree.trace T x)",
+      "ComparisonTree.trace_mem": "∀ {d : Nat} (T : ComparisonTree.CTree d) (x : Fin d → Real),   SetLike.instMembership.mem (ComparisonTree.paths T) (ComparisonTree.trace T x)",
+      "ComparisonTree.trace_order": "∀ {d : Nat} (T : ComparisonTree.CTree d) {x y : Fin d → Real},   (∀ (i j : Fin d), Iff (Real.instLT.lt (x i) (x j)) (Real.instLT.lt (y i) (y j))) →     Eq (ComparisonTree.trace T x) (ComparisonTree.trace T y)",
+      "ComparisonTree.trace_tests": "∀ {d : Nat} (T : ComparisonTree.CTree d) (x y : Fin d → Real),   (∀ (i j : Fin d), ComparisonTree.tested T i j → Iff (Real.instLT.lt (x i) (x j)) (Real.instLT.lt (y i) (y j))) →     Eq (ComparisonTree.trace T x) (ComparisonTree.trace T y)",
+      "ComparisonTree.two_families": "∀ {d N : Nat} (V : Finset (Fin d)) (I : Finset (Fin N)) (A B : Fin N → Finset (Fin d)),   (∀ (a : Fin N), SetLike.instMembership.mem I a → Finset.instPartialOrder.le (Finset.instUnion.union (A a) (B a)) V) →     (∀ (a : Fin N), SetLike.instMembership.mem I a → Disjoint (A a) (B a)) →       (∀ (a : Fin N),           SetLike.instMembership.mem I a →             ∀ (b : Fin N), SetLike.instMembership.mem I b → Ne a b → Not (Disjoint (A a) (B b))) →         Real.instLE.le (I.sum fun a => ComparisonTree.mass (A a).card (B a).card) 1",
+      "ComparisonTree.variation_nonsep": "∀ (d : Nat), Not (ComparisonTree.Separable ComparisonTree.pathVariation)",
+      "ComparisonTree.variation_properties": "∀ (d : Nat), And (Continuous ComparisonTree.pathVariation) (ConvexOn Real Set.univ ComparisonTree.pathVariation)",
+      "ComparisonTree.variation_tree": "∀ {d : Nat},   instLENat.le 2 d →     Exists fun T => And (Eq T.eval ComparisonTree.pathVariation) (Eq T.leaves (instHPow.hPow 2 (instHSub.hSub d 1)))",
+      "ComparisonTree.weight_event": "∀ {d : Nat} {A S : Finset (Fin d)},   Finset.instPartialOrder.le S A →     ∀ {q B : Real},       Real.instLT.lt 0 q →         Real.instLE.le (instHPow.hPow (instHAdd.hAdd q 1) A.card) (instHMul.hMul B (instHPow.hPow q S.card)) →           Real.instLT.lt 0 B →             Real.instLE.le (instHPow.hPow (instHAdd.hAdd q 1) d)               (instHMul.hMul B                 (Finset.univ.powerset.sum fun X => ite (Eq (Finset.instInter.inter X A) S) (instHPow.hPow q X.card) 0))",
+      "ComparisonTree.weight_sum": "∀ {α : Type} (U : Finset α) (q : Real),   Eq (U.powerset.sum fun X => instHPow.hPow q X.card) (instHPow.hPow (instHAdd.hAdd q 1) U.card)",
+      "ComparisonTree.weighted_bound": "∀ {d : Nat} {T : ComparisonTree.CTree d},   Continuous T.eval →     ∀ {Y : Finset (Fin d)},       (∀ (y : Fin d), SetLike.instMembership.mem Y y → Disjoint (ComparisonTree.nbr T y) Y) →         ∀ (S : Fin d → Finset (Fin d)),           (∀ (y : Fin d), SetLike.instMembership.mem Y y → Finset.instPartialOrder.le (S y) (ComparisonTree.nbr T y)) →             (∀ (y : Fin d),                 SetLike.instMembership.mem Y y →                   Ne (ComparisonTree.marginal T.eval y (S y))                     (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection)) →               ∀ {m q B : Real},                 Real.instLE.le T.leaves.cast (instHPow.hPow 2 m) →                   Real.instLT.lt 0 q →                     Real.instLT.lt 0 B →                       (∀ (y : Fin d),                           SetLike.instMembership.mem Y y →                             Real.instLE.le (instHPow.hPow (instHAdd.hAdd q 1) (ComparisonTree.nbr T y).card)                               (instHMul.hMul B (instHPow.hPow q (S y).card))) →                         Real.instLE.le Y.card.cast (instHMul.hMul B m)",
+      "ComparisonTree.winner_tree": "∀ {d : Nat} (S : Finset (Fin d)) (i : Fin d),   Not (SetLike.instMembership.mem S i) →     Exists fun T =>       And (Eq T.eval fun x => (Finset.instInsert.insert i S).sup' ⋯ x) (Eq T.leaves (instHPow.hPow 2 S.card))",
+      "ComparisonTree.witness_set": "∀ {d : Nat} {T : ComparisonTree.CTree d},   instLENat.le 2 d →     Continuous T.eval →       Not (ComparisonTree.Separable T.eval) →         ∀ (y : Fin d),           Exists fun S =>             And (Finset.instPartialOrder.le S (ComparisonTree.nbr T y))               (And                 (Ne (ComparisonTree.marginal T.eval y S)                   (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection))                 (∀ (U : Finset (Fin d)),                   Finset.instPartialOrder.lt U S →                     Eq (ComparisonTree.marginal T.eval y U)                       (ComparisonTree.marginal T.eval y Finset.instEmptyCollection.emptyCollection)))"
+    },
+    "trusted_definition_surface": [
+      "ComparisonTree.Budget (SuperPolylogarithmicLeafLowerBoundNonseparable.Budget)",
+      "ComparisonTree.CTree (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.below (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.brecOn (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.brecOn.go (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.casesOn (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.eval (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.eval._f (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.eval.match_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.leaf (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.leaves (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.leaves._f (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.leaves.match_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.node (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.CTree.rec (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.DisjointGates (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.E (SuperPolylogarithmicLeafLowerBoundNonseparable.Estimates)",
+      "ComparisonTree.E._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Estimates)",
+      "ComparisonTree.Five.Covers (SuperPolylogarithmicLeafLowerBoundNonseparable.Selection)",
+      "ComparisonTree.Five.Good (SuperPolylogarithmicLeafLowerBoundNonseparable.Selection)",
+      "ComparisonTree.Five.Plan (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Plan.ask (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Plan.below (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Plan.brecOn (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Plan.brecOn.go (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Plan.casesOn (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Plan.out (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Plan.rec (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Result (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Result.mk (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Result.pair (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Result.u (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Result.v (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.Result.w (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.duel (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.duel._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.finish (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.plan (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.price (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.price._f (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.run (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.run._f (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.run.match_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Five.second (SuperPolylogarithmicLeafLowerBoundNonseparable.Selector)",
+      "ComparisonTree.Layout (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.addr (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.high (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.hub (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.low (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.lower (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.priv (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.term (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.top (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.total (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.upper (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Layout.upper._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Words)",
+      "ComparisonTree.Refines (SuperPolylogarithmicLeafLowerBoundNonseparable.Certificate)",
+      "ComparisonTree.Sanity.Realized (SuperPolylogarithmicLeafLowerBoundNonseparable.GateExample)",
+      "ComparisonTree.Sanity.Selector (SuperPolylogarithmicLeafLowerBoundNonseparable.GateExample)",
+      "ComparisonTree.Sanity.groups (SuperPolylogarithmicLeafLowerBoundNonseparable.Sanity)",
+      "ComparisonTree.Sanity.lower (SuperPolylogarithmicLeafLowerBoundNonseparable.Sanity)",
+      "ComparisonTree.Sanity.lower._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Sanity)",
+      "ComparisonTree.Sanity.maxTwo (SuperPolylogarithmicLeafLowerBoundNonseparable.Sanity)",
+      "ComparisonTree.Sanity.maxTwo._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Sanity)",
+      "ComparisonTree.Sanity.maxTwo._proof_2 (SuperPolylogarithmicLeafLowerBoundNonseparable.Sanity)",
+      "ComparisonTree.Sanity.upper (SuperPolylogarithmicLeafLowerBoundNonseparable.Sanity)",
+      "ComparisonTree.Sanity.upper._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Sanity)",
+      "ComparisonTree.Separable (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.above (SuperPolylogarithmicLeafLowerBoundNonseparable.Components)",
+      "ComparisonTree.bit (SuperPolylogarithmicLeafLowerBoundNonseparable.Chambers)",
+      "ComparisonTree.blockCount (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.both (SuperPolylogarithmicLeafLowerBoundNonseparable.Slices)",
+      "ComparisonTree.both._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Slices)",
+      "ComparisonTree.countBlocks (SuperPolylogarithmicLeafLowerBoundNonseparable.Certificate)",
+      "ComparisonTree.cube (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.gateLevel (SuperPolylogarithmicLeafLowerBoundNonseparable.GateCuts)",
+      "ComparisonTree.gateLevel._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.GateCuts)",
+      "ComparisonTree.gateLevel._proof_2 (SuperPolylogarithmicLeafLowerBoundNonseparable.GateCuts)",
+      "ComparisonTree.gateLevel._proof_3 (SuperPolylogarithmicLeafLowerBoundNonseparable.GateCuts)",
+      "ComparisonTree.gateLevel._proof_4 (SuperPolylogarithmicLeafLowerBoundNonseparable.GateCuts)",
+      "ComparisonTree.gated (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.gated._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.gated._proof_2 (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.hubs (SuperPolylogarithmicLeafLowerBoundNonseparable.GateValues)",
+      "ComparisonTree.interactionGraph (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.kink (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.label (SuperPolylogarithmicLeafLowerBoundNonseparable.Chambers)",
+      "ComparisonTree.label._f (SuperPolylogarithmicLeafLowerBoundNonseparable.Chambers)",
+      "ComparisonTree.leastLeaves (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.level (SuperPolylogarithmicLeafLowerBoundNonseparable.Slices)",
+      "ComparisonTree.level._proof_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Slices)",
+      "ComparisonTree.marginal (SuperPolylogarithmicLeafLowerBoundNonseparable.Chambers)",
+      "ComparisonTree.mass (SuperPolylogarithmicLeafLowerBoundNonseparable.Families)",
+      "ComparisonTree.nbr (SuperPolylogarithmicLeafLowerBoundNonseparable.Sparse)",
+      "ComparisonTree.pathVariation (SuperPolylogarithmicLeafLowerBoundNonseparable.Definitions)",
+      "ComparisonTree.paths (SuperPolylogarithmicLeafLowerBoundNonseparable.Certificate)",
+      "ComparisonTree.paths._f (SuperPolylogarithmicLeafLowerBoundNonseparable.Certificate)",
+      "ComparisonTree.paths.match_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Certificate)",
+      "ComparisonTree.region (SuperPolylogarithmicLeafLowerBoundNonseparable.Certificate)",
+      "ComparisonTree.sizes (SuperPolylogarithmicLeafLowerBoundNonseparable.Blocks)",
+      "ComparisonTree.slice (SuperPolylogarithmicLeafLowerBoundNonseparable.Minimal)",
+      "ComparisonTree.tested (SuperPolylogarithmicLeafLowerBoundNonseparable.Forced)",
+      "ComparisonTree.tested._f (SuperPolylogarithmicLeafLowerBoundNonseparable.Forced)",
+      "ComparisonTree.tested.match_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Forced)",
+      "ComparisonTree.trace (SuperPolylogarithmicLeafLowerBoundNonseparable.Chambers)",
+      "ComparisonTree.trace._f (SuperPolylogarithmicLeafLowerBoundNonseparable.Chambers)",
+      "ComparisonTree.trace.match_1 (SuperPolylogarithmicLeafLowerBoundNonseparable.Chambers)"
+    ],
+    "verify_axiom_queries_count": 220
+  },
+  "kernel_fidelity": {
+    "binders": {
+      "ComparisonTree.component_attainment": 5,
+      "ComparisonTree.component_bound": 5,
+      "ComparisonTree.components_blocks": 4,
+      "ComparisonTree.cone_bounds": 13,
+      "ComparisonTree.convex_concave_minima": 2,
+      "ComparisonTree.decomposition_barrier": 9,
+      "ComparisonTree.extremizers": 4,
+      "ComparisonTree.lambda_bounds": 2,
+      "ComparisonTree.lambda_omega": 2,
+      "ComparisonTree.lambda_superpolylog": 5,
+      "ComparisonTree.nonseparable_iff_one_block": 3,
+      "ComparisonTree.polynomial_construction": 2,
+      "ComparisonTree.single_private_bound": 14
+    },
+    "definition_tests": {
+      "affirmative": [
+        "ComparisonTree.Sanity.blocks_zero",
+        "ComparisonTree.Sanity.continuous_maxTwo",
+        "ComparisonTree.Sanity.convex_maxTwo",
+        "ComparisonTree.Sanity.cube_singleton",
+        "ComparisonTree.Sanity.eval_maxTwo",
+        "ComparisonTree.Sanity.four_gates",
+        "ComparisonTree.Sanity.gated_zero",
+        "ComparisonTree.Sanity.graph_edge",
+        "ComparisonTree.Sanity.kink_one",
+        "ComparisonTree.Sanity.leaves_two",
+        "ComparisonTree.Sanity.minimum_le_two",
+        "ComparisonTree.Sanity.path_one",
+        "ComparisonTree.Sanity.separable_zero",
+        "ComparisonTree.Sanity.tree_leaf"
+      ],
+      "negative": [
+        "ComparisonTree.Sanity.blocks_ne_one",
+        "ComparisonTree.Sanity.cube_ne_zero",
+        "ComparisonTree.Sanity.eval_nonzero",
+        "ComparisonTree.Sanity.gated_ne_one",
+        "ComparisonTree.Sanity.graph_no_loop",
+        "ComparisonTree.Sanity.kink_ne_zero",
+        "ComparisonTree.Sanity.leaves_ne_one",
+        "ComparisonTree.Sanity.minimum_ne_zero",
+        "ComparisonTree.Sanity.no_empty_groups",
+        "ComparisonTree.Sanity.nonseparable_maxTwo",
+        "ComparisonTree.Sanity.path_ne_zero",
+        "ComparisonTree.Sanity.tree_node_ne_leaf"
+      ]
+    },
+    "domain_model_surface": [
+      "ComparisonTree.CTree.leaves",
+      "ComparisonTree.CTree",
+      "ComparisonTree.Separable",
+      "ComparisonTree.CTree.eval",
+      "ComparisonTree.leastLeaves",
+      "ComparisonTree.interactionGraph",
+      "ComparisonTree.kink",
+      "ComparisonTree.cube",
+      "ComparisonTree.blockCount",
+      "ComparisonTree.pathVariation",
+      "ComparisonTree.gated",
+      "ComparisonTree.DisjointGates"
+    ],
+    "errors": [],
+    "footguns": [
+      {
+        "declaration": "ComparisonTree.blockCount",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.component_attainment",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.component_bound",
+        "details": [
+          "Nat.card"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.component_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.components_blocks",
+        "details": [
+          "Nat.card"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.cone_bounds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.cone_bounds",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.convex_concave_minima",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.decomposition_barrier",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.decomposition_barrier",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.extremizers",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.extremizers",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_bounds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_bounds",
+        "details": [
+          "Real.logb",
+          "Real.sqrt"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_omega",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_omega",
+        "details": [
+          "Real.logb"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_superpolylog",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.lambda_superpolylog",
+        "details": [
+          "Real.logb",
+          "Real.sqrt"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.leastLeaves",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.polynomial_construction",
+        "details": [
+          "Real.logb"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.single_private_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.single_private_bound",
+        "details": [
+          "Real.logb",
+          "Real.sqrt"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "ComparisonTree.single_private_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      }
+    ],
+    "nonvacuity": {
+      "ComparisonTree.component_attainment": "∃ (d : ℕ) (_ : 2 ≤ d) (c : ℕ) (_ : 1 ≤ c) (_ : c ≤ d), True",
+      "ComparisonTree.component_bound": "∃ (d : ℕ) (_ : 2 ≤ d) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : ConvexOn ℝ Set.univ T.eval ∨ ConcaveOn ℝ Set.univ T.eval), True",
+      "ComparisonTree.components_blocks": "∃ (d : ℕ) (_ : 2 ≤ d) (T : ComparisonTree.CTree d) (_ : Continuous T.eval), True",
+      "ComparisonTree.cone_bounds": "∃ (d : ℕ) (t : ℕ) (N : ℕ) (_ : 2 ≤ t) (_ : t < d) (_ : 1 ≤ N) (A : Fin N → Finset (Fin d)) (B : Fin N → Finset (Fin d)) (Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : T.eval = ComparisonTree.gated t A B Y hg), True",
+      "ComparisonTree.convex_concave_minima": "∃ (d : ℕ) (_ : 2 ≤ d), True",
+      "ComparisonTree.decomposition_barrier": "∃ (d : ℕ) (_ : 2 ≤ d) (k : ℕ) (_ : 1 ≤ k) (α : Fin k → ℝ) (T : Fin k → ComparisonTree.CTree d) (_ : ∀ (r : Fin k), Continuous (T r).eval) (_ : ∀ (r : Fin k), ConvexOn ℝ Set.univ (T r).eval ∨ ConcaveOn ℝ Set.univ (T r).eval) (_ : ¬ComparisonTree.Separable fun (x : Fin d → ℝ) => ∑ r : Fin k, α r * (T r).eval x), True",
+      "ComparisonTree.extremizers": "∃ (d : ℕ) (_ : 2 ≤ d) (f : (Fin d → ℝ) → ℝ) (_ : (f = fun (x : Fin d → ℝ) => sSup (Set.range x)) ∨ f = ComparisonTree.pathVariation), True",
+      "ComparisonTree.lambda_bounds": "∃ (d : ℕ) (_ : 2 ≤ d), True",
+      "ComparisonTree.lambda_omega": "∃ (k : ℝ) (_ : 0 < k), True",
+      "ComparisonTree.lambda_superpolylog": "∃ (d : ℕ) (_ : 2 ≤ d) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : ¬ComparisonTree.Separable T.eval), True",
+      "ComparisonTree.nonseparable_iff_one_block": "∃ (d : ℕ) (_ : 2 ≤ d) (f : (Fin d → ℝ) → ℝ), True",
+      "ComparisonTree.polynomial_construction": "∃ (d : ℕ) (_ : 2 ≤ d), True",
+      "ComparisonTree.single_private_bound": "∃ (d : ℕ) (t : ℕ) (N : ℕ) (_ : 2 ≤ t) (_ : t < d) (_ : 4 ≤ N) (A : Fin N → Finset (Fin d)) (B : Fin N → Finset (Fin d)) (Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (_ : ∀ (a : Fin N), (Y a).card = 1) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : T.eval = ComparisonTree.gated t A B Y hg), True"
+    },
+    "ok": true,
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.Separable"
+        ],
+        "name": "ComparisonTree.Sanity.separable_zero",
+        "statement": "ComparisonTree.Separable fun (x : Fin 2 → ℝ) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComparisonTree.Sanity.nonseparable_iff_one_block_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d) (x : (Fin d → ℝ) → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.interactionGraph",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.graph_no_loop",
+        "statement": "¬(ComparisonTree.interactionGraph ComparisonTree.Sanity.maxTwo.eval).Adj 0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.CTree",
+          "ComparisonTree.CTree.eval"
+        ],
+        "name": "ComparisonTree.Sanity.components_blocks_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d) (T : ComparisonTree.CTree d) (_ : Continuous T.eval), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.CTree",
+          "ComparisonTree.Sanity.maxTwo",
+          "ComparisonTree.CTree.leaf"
+        ],
+        "name": "ComparisonTree.Sanity.tree_node_ne_leaf",
+        "statement": "ComparisonTree.Sanity.maxTwo ≠ ComparisonTree.CTree.leaf 0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.kink",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.kink_one",
+        "statement": "ComparisonTree.kink ComparisonTree.Sanity.maxTwo.eval 0 1 ∅ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.DisjointGates",
+          "ComparisonTree.CTree",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.gated"
+        ],
+        "name": "ComparisonTree.Sanity.single_private_bound_nonvacuous",
+        "statement": "∃ (d : ℕ) (t : ℕ) (N : ℕ) (_ : 2 ≤ t) (_ : t < d) (_ : 4 ≤ N) (A : Fin N → Finset (Fin d)) (B : Fin N → Finset (Fin d)) (Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (_ : ∀ (a : Fin N), (Y a).card = 1) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : T.eval = ComparisonTree.gated t A B Y hg), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.CTree",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Separable"
+        ],
+        "name": "ComparisonTree.Sanity.lambda_superpolylog_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : ¬ComparisonTree.Separable T.eval), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComparisonTree.Sanity.component_attainment_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d) (c : ℕ) (_ : 1 ≤ c) (_ : c ≤ d), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComparisonTree.Sanity.polynomial_construction_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.pathVariation"
+        ],
+        "name": "ComparisonTree.Sanity.path_one",
+        "statement": "(ComparisonTree.pathVariation fun (i : Fin 2) => ↑↑i) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.convex_maxTwo",
+        "statement": "ConvexOn ℝ Set.univ ComparisonTree.Sanity.maxTwo.eval"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.Separable",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.nonseparable_maxTwo",
+        "statement": "¬ComparisonTree.Separable ComparisonTree.Sanity.maxTwo.eval"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.DisjointGates",
+          "ComparisonTree.Sanity.upper",
+          "ComparisonTree.Sanity.lower",
+          "ComparisonTree.Sanity.groups"
+        ],
+        "name": "ComparisonTree.Sanity.four_gates",
+        "statement": "ComparisonTree.DisjointGates 4 ComparisonTree.Sanity.upper ComparisonTree.Sanity.lower ComparisonTree.Sanity.groups"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.CTree.leaves",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.leaves_ne_one",
+        "statement": "ComparisonTree.Sanity.maxTwo.leaves ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.eval_maxTwo",
+        "statement": "ComparisonTree.Sanity.maxTwo.eval = fun (x : Fin 2 → ℝ) => max (x 0) (x 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.blockCount"
+        ],
+        "name": "ComparisonTree.Sanity.blocks_zero",
+        "statement": "(ComparisonTree.blockCount fun (x : Fin 2 → ℝ) => 0) = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.leastLeaves"
+        ],
+        "name": "ComparisonTree.Sanity.minimum_le_two",
+        "statement": "(ComparisonTree.leastLeaves 2 fun (x : (Fin 2 → ℝ) → ℝ) => True) ≤ 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComparisonTree.Sanity.lambda_bounds_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.blockCount"
+        ],
+        "name": "ComparisonTree.Sanity.blocks_ne_one",
+        "statement": "(ComparisonTree.blockCount fun (x : Fin 2 → ℝ) => 0) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComparisonTree.Sanity.lambda_omega_nonvacuous",
+        "statement": "∃ (k : ℝ) (_ : 0 < k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.DisjointGates",
+          "ComparisonTree.CTree",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.gated"
+        ],
+        "name": "ComparisonTree.Sanity.cone_bounds_nonvacuous",
+        "statement": "∃ (d : ℕ) (t : ℕ) (N : ℕ) (_ : 2 ≤ t) (_ : t < d) (_ : 1 ≤ N) (A : Fin N → Finset (Fin d)) (B : Fin N → Finset (Fin d)) (Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : T.eval = ComparisonTree.gated t A B Y hg), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.continuous_maxTwo",
+        "statement": "Continuous ComparisonTree.Sanity.maxTwo.eval"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.CTree.leaves",
+          "ComparisonTree.CTree.leaf"
+        ],
+        "name": "ComparisonTree.Sanity.tree_leaf",
+        "statement": "(ComparisonTree.CTree.leaf 0 0).leaves = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.pathVariation"
+        ],
+        "name": "ComparisonTree.Sanity.extremizers_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d) (f : (Fin d → ℝ) → ℝ) (_ : (f = fun (x : Fin d → ℝ) => sSup (Set.range x)) ∨ f = ComparisonTree.pathVariation), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.gated",
+          "ComparisonTree.Sanity.upper",
+          "ComparisonTree.Sanity.lower",
+          "ComparisonTree.Sanity.groups",
+          "ComparisonTree.Sanity.four_gates"
+        ],
+        "name": "ComparisonTree.Sanity.gated_zero",
+        "statement": "ComparisonTree.gated 4 ComparisonTree.Sanity.upper ComparisonTree.Sanity.lower ComparisonTree.Sanity.groups ComparisonTree.Sanity.four_gates 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.CTree.leaves",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.leaves_two",
+        "statement": "ComparisonTree.Sanity.maxTwo.leaves = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.eval_nonzero",
+        "statement": "(ComparisonTree.Sanity.maxTwo.eval fun (x : Fin 2) => 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.pathVariation"
+        ],
+        "name": "ComparisonTree.Sanity.path_ne_zero",
+        "statement": "(ComparisonTree.pathVariation fun (i : Fin 2) => ↑↑i) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.leastLeaves"
+        ],
+        "name": "ComparisonTree.Sanity.minimum_ne_zero",
+        "statement": "(ComparisonTree.leastLeaves 2 fun (x : (Fin 2 → ℝ) → ℝ) => True) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.cube",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.cube_singleton",
+        "statement": "ComparisonTree.cube ComparisonTree.Sanity.maxTwo.eval {0} = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.DisjointGates",
+          "ComparisonTree.Sanity.upper",
+          "ComparisonTree.Sanity.lower"
+        ],
+        "name": "ComparisonTree.Sanity.no_empty_groups",
+        "statement": "¬ComparisonTree.DisjointGates 4 ComparisonTree.Sanity.upper ComparisonTree.Sanity.lower fun (x : Fin 4) => ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.interactionGraph",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.graph_edge",
+        "statement": "(ComparisonTree.interactionGraph ComparisonTree.Sanity.maxTwo.eval).Adj 0 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComparisonTree.Sanity.convex_concave_minima_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.CTree",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Separable"
+        ],
+        "name": "ComparisonTree.Sanity.decomposition_barrier_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d) (k : ℕ) (_ : 1 ≤ k) (α : Fin k → ℝ) (T : Fin k → ComparisonTree.CTree d) (_ : ∀ (r : Fin k), Continuous (T r).eval) (_ : ∀ (r : Fin k), ConvexOn ℝ Set.univ (T r).eval ∨ ConcaveOn ℝ Set.univ (T r).eval) (_ : ¬ComparisonTree.Separable fun (x : Fin d → ℝ) => ∑ r : Fin k, α r * (T r).eval x), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.gated",
+          "ComparisonTree.Sanity.upper",
+          "ComparisonTree.Sanity.lower",
+          "ComparisonTree.Sanity.groups",
+          "ComparisonTree.Sanity.four_gates"
+        ],
+        "name": "ComparisonTree.Sanity.gated_ne_one",
+        "statement": "ComparisonTree.gated 4 ComparisonTree.Sanity.upper ComparisonTree.Sanity.lower ComparisonTree.Sanity.groups ComparisonTree.Sanity.four_gates 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.kink",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.kink_ne_zero",
+        "statement": "ComparisonTree.kink ComparisonTree.Sanity.maxTwo.eval 0 1 ∅ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComparisonTree.cube",
+          "ComparisonTree.CTree.eval",
+          "ComparisonTree.Sanity.maxTwo"
+        ],
+        "name": "ComparisonTree.Sanity.cube_ne_zero",
+        "statement": "ComparisonTree.cube ComparisonTree.Sanity.maxTwo.eval {0} ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComparisonTree.CTree",
+          "ComparisonTree.CTree.eval"
+        ],
+        "name": "ComparisonTree.Sanity.component_bound_nonvacuous",
+        "statement": "∃ (d : ℕ) (_ : 2 ≤ d) (T : ComparisonTree.CTree d) (_ : Continuous T.eval) (_ : ConvexOn ℝ Set.univ T.eval ∨ ConcaveOn ℝ Set.univ T.eval), True"
+      }
+    ],
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "ComparisonTree.component_attainment": "18dd08dd9e5c6c3ddfa1f49ce070339e1192500258d9009b86bbea84c2133a1d",
+      "ComparisonTree.component_bound": "bd94176ccbb8c772beabe315f6a0e82c90def8e81a906bb185d1b1d4695fa01e",
+      "ComparisonTree.components_blocks": "115a4964b8aea30a6d19039b7995a27d10a0b050ab3027b5bcff59cc9f96a39c",
+      "ComparisonTree.cone_bounds": "dbcb54a29cf739bf40d29ffda9d8cdf5469d2f8a916e0f8baa49f39b5a3eac85",
+      "ComparisonTree.convex_concave_minima": "2cc9e0a403fa3da7da6b416b42488358a976acaf47c03d5afd9ad5274aa44048",
+      "ComparisonTree.decomposition_barrier": "9572516c5a74691ccdb7c06a914873b4ba715464a27ffb35e1fbe064b8dd2bd9",
+      "ComparisonTree.extremizers": "a1a61a2ab52b813baa61ef248da20776267f982f24a08ff0f87c6268cc475d04",
+      "ComparisonTree.lambda_bounds": "52d8a7a920ef4e8c74a0e136a98a96ba10f354a485ab919169cb315baad11683",
+      "ComparisonTree.lambda_omega": "b0727e07bf243f2be9ae2e46107316f654665f29ea05c0d0c83d073431207217",
+      "ComparisonTree.lambda_superpolylog": "8d6f3ba831c58677b26531818df070bab406e849c53f98fcd5706aae6336fa97",
+      "ComparisonTree.nonseparable_iff_one_block": "97961dd43d97e8f92e763967e22aa176f644b1ed4f8dc18acbf4ba584abe4ad6",
+      "ComparisonTree.polynomial_construction": "bdc033b43e88c7751340de34f594fc9815f51dfe06cfab9a20b7d453b83cae9e",
+      "ComparisonTree.single_private_bound": "5105694c58ff500e7cdadc2cfd63159c3ec595ad5499804eb20fe973dba8d73e"
+    },
+    "statements": {
+      "ComparisonTree.component_attainment": "∀ (d : ℕ), 2 ≤ d → ∀ (c : ℕ), 1 ≤ c → c ≤ d → (∃ (T : ComparisonTree.CTree d), Continuous T.eval ∧ ConvexOn ℝ Set.univ T.eval ∧ ComparisonTree.blockCount T.eval = c ∧ T.leaves = 2 ^ (d - c)) ∧ ∃ (T : ComparisonTree.CTree d), Continuous T.eval ∧ ConcaveOn ℝ Set.univ T.eval ∧ ComparisonTree.blockCount T.eval = c ∧ T.leaves = 2 ^ (d - c)",
+      "ComparisonTree.component_bound": "∀ (d : ℕ), 2 ≤ d → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → ConvexOn ℝ Set.univ T.eval ∨ ConcaveOn ℝ Set.univ T.eval → 2 ^ (d - Nat.card (ComparisonTree.interactionGraph T.eval).ConnectedComponent) ≤ T.leaves ∧ 2 ^ (d - ComparisonTree.blockCount T.eval) ≤ T.leaves",
+      "ComparisonTree.components_blocks": "∀ (d : ℕ), 2 ≤ d → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → ComparisonTree.blockCount T.eval = Nat.card (ComparisonTree.interactionGraph T.eval).ConnectedComponent ∧ (¬ComparisonTree.Separable T.eval ↔ (ComparisonTree.interactionGraph T.eval).Connected) ∧ (¬ComparisonTree.Separable T.eval ↔ ComparisonTree.blockCount T.eval = 1)",
+      "ComparisonTree.cone_bounds": "∀ (d t N : ℕ), 2 ≤ t → t < d → 1 ≤ N → ∀ (A B Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y) (T : ComparisonTree.CTree d), Continuous T.eval → T.eval = ComparisonTree.gated t A B Y hg → ∑ a : Fin N, 2 ^ ((Y a).card - 1) * 2 ^ ((A a).card + (B a).card - 2) ≤ T.leaves ∧ 2 / 9 * (↑d - ↑t) ^ 2 ≤ ↑T.leaves",
+      "ComparisonTree.convex_concave_minima": "∀ (d : ℕ), 2 ≤ d → ComparisonTree.leastLeaves d (ConvexOn ℝ Set.univ) = 2 ^ (d - 1) ∧ ComparisonTree.leastLeaves d (ConcaveOn ℝ Set.univ) = 2 ^ (d - 1)",
+      "ComparisonTree.decomposition_barrier": "∀ (d : ℕ), 2 ≤ d → ∀ (k : ℕ), 1 ≤ k → ∀ (α : Fin k → ℝ) (T : Fin k → ComparisonTree.CTree d), (∀ (r : Fin k), Continuous (T r).eval) → (∀ (r : Fin k), ConvexOn ℝ Set.univ (T r).eval ∨ ConcaveOn ℝ Set.univ (T r).eval) → (¬ComparisonTree.Separable fun (x : Fin d → ℝ) => ∑ r : Fin k, α r * (T r).eval x) → 2 ^ (d - 1) ≤ ∏ r : Fin k, (T r).leaves ∧ ∃ (r : Fin k), 2 ^ ((↑d - 1) / ↑k) ≤ ↑(T r).leaves",
+      "ComparisonTree.extremizers": "∀ (d : ℕ), 2 ≤ d → ∀ (f : (Fin d → ℝ) → ℝ), (f = fun (x : Fin d → ℝ) => sSup (Set.range x)) ∨ f = ComparisonTree.pathVariation → (∃ (T : ComparisonTree.CTree d), T.eval = f ∧ Continuous T.eval ∧ ¬ComparisonTree.Separable T.eval ∧ ConvexOn ℝ Set.univ T.eval ∧ T.leaves = 2 ^ (d - 1)) ∧ ∃ (T : ComparisonTree.CTree d), T.eval = -f ∧ Continuous T.eval ∧ ¬ComparisonTree.Separable T.eval ∧ ConcaveOn ℝ Set.univ T.eval ∧ T.leaves = 2 ^ (d - 1)",
+      "ComparisonTree.lambda_bounds": "∀ (d : ℕ), 2 ≤ d → 1 / 8 * ↑d * Real.logb 2 ↑d ^ (1 / 4) * 2 ^ (1 / 2 * √(Real.logb 2 ↑d)) ≤ ↑(ComparisonTree.leastLeaves d fun (x : (Fin d → ℝ) → ℝ) => True) ∧ ↑(ComparisonTree.leastLeaves d fun (x : (Fin d → ℝ) → ℝ) => True) ≤ 48 * ↑d ^ Real.logb 10 320",
+      "ComparisonTree.lambda_omega": "∀ (k : ℝ), 0 < k → Filter.Tendsto (fun (d : ℕ) => ↑(ComparisonTree.leastLeaves d fun (x : (Fin d → ℝ) → ℝ) => True) / (↑d * Real.logb 2 ↑d ^ k)) Filter.atTop Filter.atTop",
+      "ComparisonTree.lambda_superpolylog": "∀ (d : ℕ), 2 ≤ d → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → ¬ComparisonTree.Separable T.eval → 1 / 8 * ↑d * Real.logb 2 ↑d ^ (1 / 4) * 2 ^ (1 / 2 * √(Real.logb 2 ↑d)) ≤ ↑T.leaves",
+      "ComparisonTree.nonseparable_iff_one_block": "∀ (d : ℕ), 2 ≤ d → ∀ (f : (Fin d → ℝ) → ℝ), ¬ComparisonTree.Separable f ↔ ComparisonTree.blockCount f = 1",
+      "ComparisonTree.polynomial_construction": "∀ (d : ℕ), 2 ≤ d → ∃ (T : ComparisonTree.CTree d), Continuous T.eval ∧ ¬ComparisonTree.Separable T.eval ∧ ↑T.leaves ≤ 48 * ↑d ^ Real.logb 10 320 ∧ 48 * ↑d ^ Real.logb 10 320 < 48 * ↑d ^ 2.5052",
+      "ComparisonTree.single_private_bound": "∀ (d t N : ℕ), 2 ≤ t → t < d → 4 ≤ N → ∀ (A B Y : Fin N → Finset (Fin d)) (hg : ComparisonTree.DisjointGates t A B Y), (∀ (a : Fin N), (Y a).card = 1) → ∀ (T : ComparisonTree.CTree d), Continuous T.eval → T.eval = ComparisonTree.gated t A B Y hg → N = d - t ∧ 1 / 16 * ↑N ^ 2 * √(Real.logb 2 (↑N / 2)) ≤ ↑T.leaves"
+    },
+    "surface": [
+      "ComparisonTree.CTree.leaves",
+      "ComparisonTree.CTree.node",
+      "ComparisonTree.CTree",
+      "ComparisonTree.CTree.leaf",
+      "ComparisonTree.CTree.rec",
+      "ComparisonTree.Separable",
+      "ComparisonTree.CTree.eval",
+      "ComparisonTree.leastLeaves",
+      "ComparisonTree.interactionGraph",
+      "ComparisonTree.kink",
+      "ComparisonTree.cube",
+      "ComparisonTree.blockCount",
+      "ComparisonTree.pathVariation",
+      "ComparisonTree.gated",
+      "ComparisonTree.DisjointGates"
+    ],
+    "witness_coverage": {
+      "ComparisonTree.component_attainment": "required",
+      "ComparisonTree.component_bound": "required",
+      "ComparisonTree.components_blocks": "required",
+      "ComparisonTree.cone_bounds": "required",
+      "ComparisonTree.convex_concave_minima": "required",
+      "ComparisonTree.decomposition_barrier": "required",
+      "ComparisonTree.extremizers": "required",
+      "ComparisonTree.lambda_bounds": "required",
+      "ComparisonTree.lambda_omega": "required",
+      "ComparisonTree.lambda_superpolylog": "required",
+      "ComparisonTree.nonseparable_iff_one_block": "required",
+      "ComparisonTree.polynomial_construction": "required",
+      "ComparisonTree.single_private_bound": "required"
+    },
+    "witnesses": {
+      "ComparisonTree.component_attainment": [
+        "ComparisonTree.Sanity.component_attainment_nonvacuous"
+      ],
+      "ComparisonTree.component_bound": [
+        "ComparisonTree.Sanity.component_bound_nonvacuous"
+      ],
+      "ComparisonTree.components_blocks": [
+        "ComparisonTree.Sanity.components_blocks_nonvacuous"
+      ],
+      "ComparisonTree.cone_bounds": [
+        "ComparisonTree.Sanity.cone_bounds_nonvacuous"
+      ],
+      "ComparisonTree.convex_concave_minima": [
+        "ComparisonTree.Sanity.convex_concave_minima_nonvacuous",
+        "ComparisonTree.Sanity.lambda_bounds_nonvacuous",
+        "ComparisonTree.Sanity.polynomial_construction_nonvacuous"
+      ],
+      "ComparisonTree.decomposition_barrier": [
+        "ComparisonTree.Sanity.decomposition_barrier_nonvacuous"
+      ],
+      "ComparisonTree.extremizers": [
+        "ComparisonTree.Sanity.extremizers_nonvacuous"
+      ],
+      "ComparisonTree.lambda_bounds": [
+        "ComparisonTree.Sanity.convex_concave_minima_nonvacuous",
+        "ComparisonTree.Sanity.lambda_bounds_nonvacuous",
+        "ComparisonTree.Sanity.polynomial_construction_nonvacuous"
+      ],
+      "ComparisonTree.lambda_omega": [
+        "ComparisonTree.Sanity.lambda_omega_nonvacuous"
+      ],
+      "ComparisonTree.lambda_superpolylog": [
+        "ComparisonTree.Sanity.lambda_superpolylog_nonvacuous"
+      ],
+      "ComparisonTree.nonseparable_iff_one_block": [
+        "ComparisonTree.Sanity.nonseparable_iff_one_block_nonvacuous"
+      ],
+      "ComparisonTree.polynomial_construction": [
+        "ComparisonTree.Sanity.convex_concave_minima_nonvacuous",
+        "ComparisonTree.Sanity.lambda_bounds_nonvacuous",
+        "ComparisonTree.Sanity.polynomial_construction_nonvacuous"
+      ],
+      "ComparisonTree.single_private_bound": [
+        "ComparisonTree.Sanity.single_private_bound_nonvacuous"
+      ]
+    }
+  }
+}
