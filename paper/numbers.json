@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "selector",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pair_distribution",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exponent",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "multiplicity": {
+      "auxiliary": true,
+      "key": "multiplicity",
+      "note": "Paths for each specified pair",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "paths": {
+      "auxiliary": true,
+      "key": "paths",
+      "note": "Selector leaves",
+      "ratio": null,
+      "raw": "80",
+      "tex": "80",
+      "word": "eighty"
+    },
+    "sevenpaths": {
+      "auxiliary": false,
+      "key": "sevenpaths",
+      "note": "Seven-hub selector leaves",
+      "ratio": null,
+      "raw": "1136",
+      "tex": "1136",
+      "word": "one thousand one hundred thirty-six"
+    },
+    "sixpaths": {
+      "auxiliary": false,
+      "key": "sixpaths",
+      "note": "Six-hub selector leaves",
+      "ratio": null,
+      "raw": "320",
+      "tex": "320",
+      "word": "three hundred twenty"
+    }
+  }
+}
